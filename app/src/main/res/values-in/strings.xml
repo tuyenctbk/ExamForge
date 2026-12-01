@@ -84,15 +84,15 @@
     <string name="forge_step_notes">2. Audio Kuliah, Catatan &amp; Opsi</string>
     <string name="forge_camerax_scan">Pindai CameraX</string>
     <string name="forge_gallery">Galeri</string>
-    <string name="forge_dictate_start">Dikte (Rp0)</string>
+    <string name="forge_dictate_start">Dikte</string>
     <string name="forge_dictate_stop">Stop Mikrofon</string>
     <string name="forge_notes_label">Tempel atau diktekan catatan kuliah, Q:/A:, atau Istilah: Definisi</string>
     <string name="forge_subject_label">Topik Pelajaran (opsional)</string>
     <string name="forge_cards_count">Kartu:</string>
     <string name="forge_generate_gemini">Buat Flashcard dengan Gemini</string>
     <string name="forge_generate_eco_lite">Buat dengan Eco Lite AI</string>
-    <string name="forge_generate_offline">Buat Kartu Offline (Rp0)</string>
-    <string name="forge_instant_offline_btn">Parser Offline Instan (Rp0 · Hemat Kuota AI)</string>
+    <string name="forge_generate_offline">Buat Kartu Offline</string>
+    <string name="forge_instant_offline_btn">Parser Offline Instan (Hemat Kuota AI)</string>
     <string name="forge_open_deck">Buka Dek</string>
     <string name="forge_scan_another">Pindai Lagi</string>
 
@@ -128,10 +128,10 @@
     <string name="ai_plan_title">Paket AI &amp; Kunci BYOK</string>
     <string name="ai_plan_eco_lite_title">Mode Eco Lite AI (Hemat Kuota 3×)</string>
     <string name="ai_plan_offline_title">Utamakan Parser Offline Instan</string>
-    <string name="ai_plan_claim_grace">Klaim +3 Kredit Bonus Harian</string>
+    <string name="ai_plan_claim_grace">Klaim +3 Kredit Tambahan Harian</string>
     <string name="ai_plan_byok_title">Gunakan Kunci API Gemini Sendiri (BYOK)</string>
     <string name="ai_plan_test_save">Uji &amp; Simpan</string>
-    <string name="ai_plan_get_key">Dapatkan Kunci</string>
+    <string name="ai_plan_get_key">Dapatkan Kunci API</string>
     <string name="ai_plan_remove_key">Hapus</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -323,7 +323,7 @@
     <string name="fact_check_verifying_body">Memeriksa silang \"%1$s\" untuk akurasi akademik dan kutipan.</string>
     <string name="fact_check_quota_title">Batas Harian Cek Fakta Tercapai</string>
     <string name="fact_check_error_title">Cek Fakta Tidak Tersedia</string>
-    <string name="fact_check_add_byok">Tambah Kunci BYOK Pribadi</string>
+    <string name="fact_check_add_byok">Tambah Kunci BYOK</string>
     <string name="fact_check_ok">OK</string>
     <string name="fact_check_later">Nanti</string>
     <string name="fact_check_suggested_answer">SARAN JAWABAN TERVERIFIKASI</string>
@@ -336,9 +336,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI aktif — memakai tingkat ringan cepat demi menjaga sisa kredit.</string>
     <string name="quota_recovery_subtitle">Sedang fokus belajar? Pilih opsi instan di bawah agar progres tetap jalan:</string>
-    <string name="quota_recovery_claim_grace">Klaim +3 Kredit Bonus (Sekali Sehari)</string>
+    <string name="quota_recovery_claim_grace">Klaim +3 Kredit Tambahan (1×/Hari)</string>
     <string name="quota_recovery_retry_eco">Coba Ulang dengan Eco Lite AI (Cepat &amp; Hemat)</string>
-    <string name="quota_recovery_connect_byok">Hubungkan Kunci BYOK Sendiri (Tanpa Batas)</string>
+    <string name="quota_recovery_connect_byok">Hubungkan Kunci BYOK (Tanpa Batas)</string>
     <string name="sm2_next_review_pill">SM-2 · Ulasan berikut %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">DALAM 10M</string>
 
@@ -386,14 +386,14 @@
     <string name="auth_err_unable_launch">Tidak dapat membuka Google Sign-In dari konteks ini.</string>
     <string name="auth_err_unexpected_credential">Jenis kredensial yang diterima tidak terduga.</string>
     <string name="auth_err_sign_in_failed">Gagal masuk. Anda juga dapat Lanjut Offline kapan saja.</string>
-    <string name="ai_tier_offline">Mode Offline Tanpa Biaya</string>
+    <string name="ai_tier_offline">Mode Lokal Offline</string>
     <string name="ai_tier_byok">BYOK Tanpa Batas (Kunci Anda)</string>
     <string name="ai_tier_eco_lite">Eco Lite AI (Kuota 3×)</string>
-    <string name="ai_tier_smart_free">Paket Smart Free</string>
+    <string name="ai_tier_smart_free">Paket Harian Standar</string>
     <string name="ai_quota_resets_hm">Reset dalam %1$dj %2$dm</string>
     <string name="ai_quota_resets_m">Reset dalam %1$dm</string>
     <string name="ai_plan_badge_unlimited">TANPA BATAS</string>
-    <string name="ai_plan_badge_smart_free">SMART FREE</string>
+    <string name="ai_plan_badge_smart_free">STANDAR</string>
     <string name="ai_plan_value_receipt_title">STRUK NILAI AI HARI INI</string>
     <string name="ai_plan_receipt_summary">%1$d Forge • %2$d Giliran Kuis • %3$d Cek Fakta</string>
     <string name="ai_plan_receipt_grace_suffix">• +%1$d Kredit Tambahan tersisa</string>
@@ -401,8 +401,8 @@
     <string name="ai_plan_meter_quiz">Giliran Kuis Lisan</string>
     <string name="ai_plan_meter_fact_check">Cek Fakta Kartu</string>
     <string name="ai_plan_eco_lite_desc">Menggunakan Gemini Flash-Lite ultra-cepat untuk menghemat kuota harian dan mengurangi batas laju.</string>
-    <string name="ai_plan_offline_desc">Buat kartu secara lokal dari teks &amp; rekaman suara kuliah dengan biaya API $0 — hemat kuota AI untuk foto papan tulis.</string>
-    <string name="ai_plan_byok_desc">Hubungkan kunci API Gemini gratis milik Anda sendiri untuk membuka Forge tanpa batas, Kuis Lisan, dan kutipan Cek Fakta Google Search langsung.</string>
+    <string name="ai_plan_offline_desc">Buat kartu langsung di perangkat dari teks &amp; dikte suara — hemat kuota AI untuk foto papan tulis.</string>
+    <string name="ai_plan_byok_desc">Hubungkan kunci Gemini API milikmu untuk membuka pembuatan tanpa batas, Quizmaster Lisan, dan cek fakta Google.</string>
     <string name="ai_plan_personal_key_active">Kunci Pribadi Aktif</string>
     <string name="ai_plan_paste_key_label">Tempel Kunci API Gemini</string>
     <string name="ai_plan_cd_hide_key">Sembunyikan kunci API</string>
@@ -463,14 +463,14 @@
     <string name="deck_add_option_plain">Opsi %1$s</string>
     <string name="forge_dictation_listening">Mendengarkan kuliah… ucapkan definisi, rumus, atau poin penting.</string>
     <string name="forge_dictation_paused">Mikrofon kuliah dijeda — ketuk Dikte lagi untuk melanjutkan.</string>
-    <string name="forge_dictation_appended">Cuplikan ucapan kuliah ditambahkan (suara di perangkat $0).</string>
+    <string name="forge_dictation_appended">Cuplikan dikte suara ditambahkan (di perangkat).</string>
     <string name="forge_dictation_unavailable">Pengenalan suara di perangkat tidak tersedia pada perangkat ini.</string>
     <string name="forge_dictation_mic_error">Tidak dapat memulai mikrofon saat ini.</string>
     <string name="forge_dictation_permission_denied">Izin mikrofon ditolak. Anda masih bisa mengetik atau menempel catatan di bawah.</string>
-    <string name="forge_badge_offline">Offline ($0)</string>
+    <string name="forge_badge_offline">Mode Offline</string>
     <string name="forge_badge_byok">BYOK Tanpa Batas</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · sisa %1$d</string>
-    <string name="forge_badge_free_ai_left">AI Gratis · sisa %1$d</string>
+    <string name="forge_badge_free_ai_left">AI Harian · sisa %1$d</string>
     <string name="forge_feature_label">AI Forge</string>
     <string name="forge_saving_deck">Menyimpan dek ke Room SQLite &amp; Firestore…</string>
     <string name="forge_saved_count_title">%1$d Kartu Berhasil Dibuat!</string>
@@ -482,13 +482,13 @@
     <string name="forge_save_new_deck_btn">Simpan Dek Baru (%1$d kartu)</string>
     <string name="forge_append_cards_btn">Tambahkan %1$d Kartu</string>
     <string name="forge_quota_complete_headline">Jatah AI Forge standar hari ini sudah habis</string>
-    <string name="forge_quota_local_fallback_btn">Buat Kartu Offline (Parser Lokal $0)</string>
+    <string name="forge_quota_local_fallback_btn">Buat Kartu Offline (Parser Lokal)</string>
     <string name="forge_cd_selected_snapshot">Snapshot belajar terpilih</string>
     <string name="forge_cd_remove_photo">Hapus foto</string>
     <string name="forge_live_transcript">Transkrip langsung: \"%1$s\"</string>
     <string name="forge_notes_placeholder">Tempel catatan, Istilah: Definisi, atau pasangan T:/J:…</string>
     <string name="forge_subject_placeholder">Mata kuliah atau mata pelajaran (opsional)</string>
-    <string name="forge_generating_offline">Mengurai catatan belajar secara lokal ($0)…</string>
+    <string name="forge_generating_offline">Memproses catatan secara lokal…</string>
     <string name="forge_generating_gemini">Gemini sedang mengurai materi belajar Anda…</string>
     <string name="forge_generating_sub">Mengekstrak persamaan, diagram, dan konsep kunci menjadi kartu Pilihan Ganda, Isian, dan Penjelasan Konsep.</string>
     <string name="forge_cd_remove_card">Hapus kartu yang dibuat</string>
@@ -497,7 +497,7 @@
     <string name="match_blitz_gain_pts">+%1$d poin</string>
     <string name="match_blitz_gain_pts_streak">+%1$d poin (beruntun x%2$d!)</string>
     <string name="match_blitz_mismatch">Tidak cocok · penalti −2d</string>
-    <string name="match_blitz_subtitle">%1$s · Game Belajar Offline $0</string>
+    <string name="match_blitz_subtitle">%1$s · Permainan Belajar Offline</string>
     <string name="match_blitz_need_cards_title">Butuh minimal 3 kartu belajar</string>
     <string name="match_blitz_need_cards_body">Buat atau tambahkan beberapa kartu lagi untuk membuka latihan cepat Cocok Cepat.</string>
     <string name="match_blitz_back_to_deck">Kembali ke Dek</string>
@@ -521,7 +521,7 @@
     <string name="quiz_cd_restart">Ulangi kuis</string>
     <string name="quiz_empty_body">Foto papan tulis atau tempel catatan kuliah di tab Buat terlebih dahulu.</string>
     <string name="quiz_feature_label">Kuis Lisan Cloud</string>
-    <string name="quiz_offline_coach_title">Pelatih Refleks Offline Aktif (Kuota $0)</string>
+    <string name="quiz_offline_coach_title">Pelatih Refleks Offline Aktif</string>
     <string name="quiz_offline_coach_sub">Penilaian instan di perangkat aktif • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 Cloud</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -556,7 +556,7 @@
     <string name="vm_synced_offline_reviews">Menyinkronkan %1$d ulasan offline ke Firestore.</string>
     <string name="vm_all_cards_synced">Semua kartu belajar sudah tersinkronisasi dengan cloud.</string>
     <string name="vm_sync_deferred">Sinkronisasi ditunda — tetap dalam mode offline.</string>
-    <string name="vm_forge_quota_reached">Batas AI gratis harian telah tercapai.</string>
+    <string name="vm_forge_quota_reached">Batas harian AI telah tercapai.</string>
     <string name="vm_forge_timeout">Gemini memerlukan waktu lebih dari 60 detik. Coba potong gambar lebih dekat atau Mode Instan Offline.</string>
     <string name="vm_forge_parse_error">Tidak dapat mengurai catatan menjadi kartu belajar.</string>
     <string name="vm_forge_keep_one_card">Sisakan setidaknya satu kartu sebelum menyimpan.</string>
@@ -576,7 +576,7 @@
     <string name="vm_quiz_select_deck_first">Pilih atau buat dek belajar terlebih dahulu.</string>
     <string name="vm_quiz_timeout">Waktu Kuis Lisan habis. Ketuk coba lagi atau periksa koneksi Anda.</string>
     <string name="vm_quiz_unavailable">Kuis Lisan tidak tersedia saat ini.</string>
-    <string name="vm_fact_check_quota_reached">Kuota Cek Fakta gratis harian tercapai.</string>
+    <string name="vm_fact_check_quota_reached">Kuota harian cek fakta telah tercapai.</string>
     <string name="vm_fact_check_timeout">Waktu cek fakta habis. Silakan coba lagi.</string>
     <string name="vm_fact_check_unavailable">Tidak dapat memverifikasi kartu ini saat ini.</string>
     <string name="vm_fact_check_updated_banner">Kartu diperbarui dengan jawaban terverifikasi.</string>
@@ -584,10 +584,10 @@
     <string name="vm_byok_paste_first">Tempel kunci API Gemini Anda terlebih dahulu.</string>
     <string name="vm_byok_connected_banner">BYOK Tanpa Batas terhubung dengan aman di perangkat.</string>
     <string name="vm_byok_validate_failed">Tidak dapat memvalidasi kunci API ini.</string>
-    <string name="vm_byok_removed_banner">Kunci API pribadi dihapus. Beralih ke Paket Smart Free.</string>
-    <string name="vm_eco_lite_enabled">Eco Lite AI aktif — model ringan memperpanjang kuota gratis Anda 3× lebih hemat.</string>
+    <string name="vm_byok_removed_banner">Kunci API pribadi dihapus. Beralih ke Paket Harian Standar.</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI aktif — model ringan memperpanjang kuota harianmu 3× lebih hemat.</string>
     <string name="vm_eco_lite_disabled">Tingkat AI standar dipulihkan.</string>
-    <string name="vm_grace_added">+3 Kredit Tambahan Gratis ditambahkan untuk hari ini! Lanjutkan belajar Anda.</string>
+    <string name="vm_grace_added">+3 Kredit Tambahan hari ini telah ditambahkan! Lanjutkan belajarmu.</string>
     <string name="vm_grace_already_claimed">+3 Kredit Tambahan hari ini sudah diklaim. Reset pada tengah malam.</string>
     <string name="vm_donation_reminders_off">Pengingat donasi dimatikan. Dukungan tetap tersedia kapan saja di Pengaturan.</string>
     <string name="vm_fc_load_error">Tidak dapat memuat kartu tersimpan.</string>

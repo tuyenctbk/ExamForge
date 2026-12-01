@@ -56,10 +56,10 @@ data class AiUsagePlanState(
 ) {
     val activeTierLabel: String
         get() = when {
-            preferOfflineParser -> "Offline Zero-Cost Mode"
+            preferOfflineParser -> "Offline Local Mode"
             hasByokKey -> "BYOK Unlimited (Your Key)"
             ecoLiteMode -> "Eco Lite AI (3× Quota)"
-            else -> "Smart Free Plan"
+            else -> "Standard Daily Plan"
         }
 
     @StringRes

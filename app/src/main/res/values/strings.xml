@@ -89,15 +89,15 @@
     <string name="forge_step_notes">2. Lecture Audio, Notes &amp; Options</string>
     <string name="forge_camerax_scan">Scan Photo</string>
     <string name="forge_gallery">Gallery</string>
-    <string name="forge_dictate_start">Dictate ($0)</string>
+    <string name="forge_dictate_start">Dictate</string>
     <string name="forge_dictate_stop">Stop Mic</string>
     <string name="forge_notes_label">Paste or dictate lecture notes, Q:/A:, or Term: Definition</string>
     <string name="forge_subject_label">Subject Hint (optional)</string>
     <string name="forge_cards_count">Cards:</string>
     <string name="forge_generate_gemini">Forge Flashcards with Gemini</string>
     <string name="forge_generate_eco_lite">Forge with Eco Lite AI</string>
-    <string name="forge_generate_offline">Forge Cards Offline ($0)</string>
-    <string name="forge_instant_offline_btn">Instant Offline Parser ($0 · Saves AI Quota)</string>
+    <string name="forge_generate_offline">Forge Cards Offline</string>
+    <string name="forge_instant_offline_btn">Instant Offline Parser (Saves AI Quota)</string>
     <string name="forge_open_deck">Open Deck</string>
     <string name="forge_scan_another">Scan Another</string>
 
@@ -135,10 +135,10 @@
     <string name="ai_plan_title">AI Usage Plan &amp; BYOK Key</string>
     <string name="ai_plan_eco_lite_title">Eco Lite AI Mode (3× Quota Stretch)</string>
     <string name="ai_plan_offline_title">Prefer Offline Instant Parser</string>
-    <string name="ai_plan_claim_grace">Claim +3 Free Daily Grace Credits</string>
+    <string name="ai_plan_claim_grace">Claim +3 Daily Grace Credits</string>
     <string name="ai_plan_byok_title">Bring Your Own Gemini API Key (BYOK)</string>
     <string name="ai_plan_test_save">Test &amp; Save</string>
-    <string name="ai_plan_get_key">Get Free Key</string>
+    <string name="ai_plan_get_key">Get API Key</string>
     <string name="ai_plan_remove_key">Remove</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -336,7 +336,7 @@
     <string name="fact_check_verifying_body">Cross-checking \"%1$s\" for academic accuracy and citations.</string>
     <string name="fact_check_quota_title">Daily Fact-Check Limit Reached</string>
     <string name="fact_check_error_title">Fact-Check Unavailable</string>
-    <string name="fact_check_add_byok">Add Free BYOK Key</string>
+    <string name="fact_check_add_byok">Add BYOK Key</string>
     <string name="fact_check_ok">OK</string>
     <string name="fact_check_later">Later</string>
     <string name="fact_check_suggested_answer">SUGGESTED VERIFIED ANSWER</string>
@@ -349,9 +349,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI is active — using our lightweight fast tier to preserve your remaining credits.</string>
     <string name="quota_recovery_subtitle">Mid-study? Pick a zero-wait option below to keep moving without losing progress:</string>
-    <string name="quota_recovery_claim_grace">Claim +3 Free Grace Credits (Once Daily)</string>
+    <string name="quota_recovery_claim_grace">Claim +3 Grace Credits (Once Daily)</string>
     <string name="quota_recovery_retry_eco">Retry with Eco Lite AI (Fast &amp; Lightweight)</string>
-    <string name="quota_recovery_connect_byok">Connect Free BYOK Key (Unlimited)</string>
+    <string name="quota_recovery_connect_byok">Connect BYOK Key (Unlimited)</string>
     <string name="sm2_next_review_pill">SM-2 · Next review %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">IN 10M</string>
 
@@ -396,14 +396,14 @@
     <string name="auth_err_sign_in_failed">Sign-in failed. You can also Continue Offline anytime.</string>
 
     <!-- AI Plan, Quota Meters & BYOK -->
-    <string name="ai_tier_offline">Offline Zero-Cost Mode</string>
+    <string name="ai_tier_offline">Offline Local Mode</string>
     <string name="ai_tier_byok">BYOK Unlimited (Your Key)</string>
     <string name="ai_tier_eco_lite">Eco Lite AI (3× Quota)</string>
-    <string name="ai_tier_smart_free">Smart Free Plan</string>
+    <string name="ai_tier_smart_free">Standard Daily Plan</string>
     <string name="ai_quota_resets_hm">Resets in %1$dh %2$dm</string>
     <string name="ai_quota_resets_m">Resets in %1$dm</string>
     <string name="ai_plan_badge_unlimited">UNLIMITED</string>
-    <string name="ai_plan_badge_smart_free">SMART FREE</string>
+    <string name="ai_plan_badge_smart_free">STANDARD</string>
     <string name="ai_plan_value_receipt_title">TODAY\'S AI VALUE RECEIPT</string>
     <string name="ai_plan_receipt_summary">%1$d Forges • %2$d Quiz Turns • %3$d Fact-Checks</string>
     <string name="ai_plan_receipt_grace_suffix"> • +%1$d Grace left</string>
@@ -411,8 +411,8 @@
     <string name="ai_plan_meter_quiz">Oral Quizmaster Turns</string>
     <string name="ai_plan_meter_fact_check">Card Fact-Checks</string>
     <string name="ai_plan_eco_lite_desc">Uses ultra-fast lightweight Gemini Flash-Lite to preserve daily quota and reduce rate limits.</string>
-    <string name="ai_plan_offline_desc">Build cards locally from text &amp; voice lectures at $0 API cost — saves AI quota for whiteboard photos.</string>
-    <string name="ai_plan_byok_desc">Connect your own free-tier Gemini API key to unlock unlimited Forges, Oral Quizmaster, and live Google Search Fact-Check citations.</string>
+    <string name="ai_plan_offline_desc">Build cards locally from text &amp; voice lectures on-device — saves AI quota for whiteboard photos.</string>
+    <string name="ai_plan_byok_desc">Connect your own Gemini API key to unlock unlimited Forges, Oral Quizmaster, and live Google Search Fact-Check citations.</string>
     <string name="ai_plan_personal_key_active">Personal Key Active</string>
     <string name="ai_plan_paste_key_label">Paste Gemini API Key</string>
     <string name="ai_plan_cd_hide_key">Hide API key</string>
@@ -479,14 +479,14 @@
     <!-- Snapshot Forge Extended -->
     <string name="forge_dictation_listening">Listening to lecture… speak definitions, formulas, or key points.</string>
     <string name="forge_dictation_paused">Lecture mic paused — tap Dictate again to continue.</string>
-    <string name="forge_dictation_appended">Appended spoken lecture snippet ($0 on-device speech).</string>
+    <string name="forge_dictation_appended">Appended spoken lecture snippet (on-device speech).</string>
     <string name="forge_dictation_unavailable">On-device speech recognition is unavailable on this device.</string>
     <string name="forge_dictation_mic_error">Unable to start microphone right now.</string>
     <string name="forge_dictation_permission_denied">Microphone permission denied. You can still type or paste notes below.</string>
-    <string name="forge_badge_offline">Offline ($0)</string>
+    <string name="forge_badge_offline">Offline Mode</string>
     <string name="forge_badge_byok">BYOK Unlimited</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · %1$d left</string>
-    <string name="forge_badge_free_ai_left">Free AI · %1$d left</string>
+    <string name="forge_badge_free_ai_left">Daily AI · %1$d left</string>
     <string name="forge_feature_label">AI Forge</string>
     <string name="forge_saving_deck">Saving deck to Room SQLite &amp; Firestore…</string>
     <string name="forge_saved_count_title">%1$d Flashcards Forged!</string>
@@ -498,13 +498,13 @@
     <string name="forge_save_new_deck_btn">Save New Deck (%1$d cards)</string>
     <string name="forge_append_cards_btn">Append %1$d Cards</string>
     <string name="forge_quota_complete_headline">Today\'s standard AI Forge allowance is complete</string>
-    <string name="forge_quota_local_fallback_btn">Build Cards Offline ($0 Local Parser)</string>
+    <string name="forge_quota_local_fallback_btn">Build Cards Offline (Local Parser)</string>
     <string name="forge_cd_selected_snapshot">Selected study snapshot</string>
     <string name="forge_cd_remove_photo">Remove photo</string>
     <string name="forge_live_transcript">Live transcript: \"%1$s\"</string>
     <string name="forge_notes_placeholder">Paste notes, Term: Definition, or Q:/A: pairs…</string>
     <string name="forge_subject_placeholder">Course or subject (optional)</string>
-    <string name="forge_generating_offline">Parsing study notes locally ($0)…</string>
+    <string name="forge_generating_offline">Parsing study notes locally…</string>
     <string name="forge_generating_gemini">Gemini is parsing your study material…</string>
     <string name="forge_generating_sub">Extracting equations, diagrams, and key concepts into Multiple Choice, Fill-in-the-Blank, and Concept Explanation cards.</string>
     <string name="forge_cd_remove_card">Remove generated card</string>
@@ -515,7 +515,7 @@
     <string name="match_blitz_gain_pts">+%1$d pts</string>
     <string name="match_blitz_gain_pts_streak">+%1$d pts (x%2$d streak!)</string>
     <string name="match_blitz_mismatch">Mismatch · −2s penalty</string>
-    <string name="match_blitz_subtitle">%1$s · Offline $0 Study Game</string>
+    <string name="match_blitz_subtitle">%1$s · Offline Study Game</string>
     <string name="match_blitz_need_cards_title">Need at least 3 flashcards</string>
     <string name="match_blitz_need_cards_body">Forge or add a few more cards to unlock Match Blitz speed training.</string>
     <string name="match_blitz_back_to_deck">Back to Deck</string>
@@ -541,7 +541,7 @@
     <string name="quiz_cd_restart">Restart quiz</string>
     <string name="quiz_empty_body">Snap a whiteboard or paste lecture notes in the Forge tab first.</string>
     <string name="quiz_feature_label">Cloud Quizmaster</string>
-    <string name="quiz_offline_coach_title">Offline Reflex Coach Active ($0 Quota)</string>
+    <string name="quiz_offline_coach_title">Offline Reflex Coach Active</string>
     <string name="quiz_offline_coach_sub">Instant on-device grading active • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 Cloud</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -582,7 +582,7 @@
     <string name="vm_synced_offline_reviews">Synced %1$d offline review(s) to Firestore.</string>
     <string name="vm_all_cards_synced">All flashcards are synced with the cloud.</string>
     <string name="vm_sync_deferred">Sync deferred — staying in offline mode.</string>
-    <string name="vm_forge_quota_reached">Daily free AI limit reached.</string>
+    <string name="vm_forge_quota_reached">Daily AI limit reached.</string>
     <string name="vm_forge_timeout">Gemini took longer than 60 seconds. Try a closer crop or Offline Instant Mode.</string>
     <string name="vm_forge_parse_error">Could not parse notes into flashcards.</string>
     <string name="vm_forge_keep_one_card">Keep at least one flashcard before saving.</string>
@@ -602,7 +602,7 @@
     <string name="vm_quiz_select_deck_first">Select or forge a study deck first.</string>
     <string name="vm_quiz_timeout">Quizmaster timed out. Tap retry or check your connection.</string>
     <string name="vm_quiz_unavailable">Quizmaster unavailable right now.</string>
-    <string name="vm_fact_check_quota_reached">Daily free Fact-Check quota reached.</string>
+    <string name="vm_fact_check_quota_reached">Daily Fact-Check quota reached.</string>
     <string name="vm_fact_check_timeout">Fact-check timed out. Please try again.</string>
     <string name="vm_fact_check_unavailable">Unable to verify this flashcard right now.</string>
     <string name="vm_fact_check_updated_banner">Updated flashcard with verified answer.</string>
@@ -610,10 +610,10 @@
     <string name="vm_byok_paste_first">Paste your Gemini API key first.</string>
     <string name="vm_byok_connected_banner">BYOK Unlimited connected securely on device.</string>
     <string name="vm_byok_validate_failed">Could not validate this API key.</string>
-    <string name="vm_byok_removed_banner">Removed personal API key. Switched to Smart Free Plan.</string>
-    <string name="vm_eco_lite_enabled">Eco Lite AI enabled — lightweight model stretches your free quota 3× further.</string>
+    <string name="vm_byok_removed_banner">Removed personal API key. Switched to Standard Daily Plan.</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI enabled — lightweight model stretches your daily quota 3× further.</string>
     <string name="vm_eco_lite_disabled">Standard AI tier restored.</string>
-    <string name="vm_grace_added">+3 Free Grace Credits added for today! Continue right where you left off.</string>
+    <string name="vm_grace_added">+3 Grace Credits added for today! Continue right where you left off.</string>
     <string name="vm_grace_already_claimed">Today\'s +3 Grace Credits were already claimed. Resets at midnight.</string>
     <string name="vm_donation_reminders_off">Donation reminders turned off. Support remains available anytime in Settings.</string>
     <string name="vm_fc_load_error">Unable to load saved flashcards.</string>

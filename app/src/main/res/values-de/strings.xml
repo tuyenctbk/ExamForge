@@ -78,15 +78,15 @@
     <string name="forge_step_notes">2. Vorlesungs-Audio, Notizen &amp; Optionen</string>
     <string name="forge_camerax_scan">Kamera-Scan</string>
     <string name="forge_gallery">Galerie</string>
-    <string name="forge_dictate_start">Diktieren (0$)</string>
+    <string name="forge_dictate_start">Diktieren</string>
     <string name="forge_dictate_stop">Mikro stoppen</string>
     <string name="forge_notes_label">Notizen einfügen oder diktieren (Q:/A: oder Begriff: Definition)</string>
     <string name="forge_subject_label">Fachbereich (optional)</string>
     <string name="forge_cards_count">Karten:</string>
     <string name="forge_generate_gemini">Karten mit Gemini erstellen</string>
     <string name="forge_generate_eco_lite">Mit Eco Lite AI erstellen</string>
-    <string name="forge_generate_offline">Offline erstellen (0$)</string>
-    <string name="forge_instant_offline_btn">Offline-Parser (0$ · Spart Kontingent)</string>
+    <string name="forge_generate_offline">Karten offline erstellen</string>
+    <string name="forge_instant_offline_btn">Offline-Sofortparser (spart KI-Kontingent)</string>
     <string name="forge_open_deck">Stapel öffnen</string>
     <string name="forge_scan_another">Weiteres scannen</string>
 
@@ -119,10 +119,10 @@
     <string name="ai_plan_title">KI-Plan &amp; BYOK-Schlüssel</string>
     <string name="ai_plan_eco_lite_title">Eco Lite KI-Modus (3× Reichweite)</string>
     <string name="ai_plan_offline_title">Offline-Sofortparser bevorzugen</string>
-    <string name="ai_plan_claim_grace">+3 tägliche Bonus-Credits sichern</string>
+    <string name="ai_plan_claim_grace">+3 Tages-Bonuscredits abholen</string>
     <string name="ai_plan_byok_title">Eigenen Gemini API-Schlüssel nutzen (BYOK)</string>
     <string name="ai_plan_test_save">Prüfen &amp; Speichern</string>
-    <string name="ai_plan_get_key">Schlüssel holen</string>
+    <string name="ai_plan_get_key">API-Schlüssel holen</string>
     <string name="ai_plan_remove_key">Entfernen</string>
 
     <string name="popup_update_title">Update verfügbar</string>
@@ -325,9 +325,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI ist aktiv — nutzt die schlanke Stufe zum Sparen deiner Credits.</string>
     <string name="quota_recovery_subtitle">Mitten im Lernen? Wähle eine sofortige Option ohne Fortschrittsverlust:</string>
-    <string name="quota_recovery_claim_grace">+3 Gratis-Bonuscredits abholen (1× täglich)</string>
+    <string name="quota_recovery_claim_grace">+3 Bonuscredits abholen (1× täglich)</string>
     <string name="quota_recovery_retry_eco">Mit Eco Lite AI wiederholen (Schnell &amp; Schlank)</string>
-    <string name="quota_recovery_connect_byok">Eigenen BYOK-Schlüssel verbinden (Unbegrenzt)</string>
+    <string name="quota_recovery_connect_byok">BYOK-Schlüssel verbinden (Unbegrenzt)</string>
     <string name="sm2_next_review_pill">SM-2 · Nächste Wiederholung %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">IN 10M</string>
 
@@ -375,14 +375,14 @@
     <string name="auth_err_unable_launch">Google-Anmeldung kann in diesem Kontext nicht gestartet werden.</string>
     <string name="auth_err_unexpected_credential">Unerwarteter Anmeldeinformationen-Typ zurückgegeben.</string>
     <string name="auth_err_sign_in_failed">Anmeldung fehlgeschlagen. Du kannst jederzeit auch offline fortfahren.</string>
-    <string name="ai_tier_offline">Offline-Nullkosten-Modus</string>
+    <string name="ai_tier_offline">Lokaler Offline-Modus</string>
     <string name="ai_tier_byok">BYOK Unbegrenzt (eigener Schlüssel)</string>
     <string name="ai_tier_eco_lite">Eco Lite KI (3× Kontingent)</string>
-    <string name="ai_tier_smart_free">Smart Free Tarif</string>
+    <string name="ai_tier_smart_free">Standard-Tagesplan</string>
     <string name="ai_quota_resets_hm">Zurückgesetzt in %1$dh %2$dm</string>
     <string name="ai_quota_resets_m">Zurückgesetzt in %1$dm</string>
     <string name="ai_plan_badge_unlimited">UNBEGRENZT</string>
-    <string name="ai_plan_badge_smart_free">SMART FREE</string>
+    <string name="ai_plan_badge_smart_free">STANDARD</string>
     <string name="ai_plan_value_receipt_title">HEUTIGER KI-NUTZUNGSBELEG</string>
     <string name="ai_plan_receipt_summary">%1$d Erstellungen • %2$d Quiz-Runden • %3$d Faktenchecks</string>
     <string name="ai_plan_receipt_grace_suffix">• +%1$d Kulanz übrig</string>
@@ -390,8 +390,8 @@
     <string name="ai_plan_meter_quiz">Mündliche Quizmaster-Runden</string>
     <string name="ai_plan_meter_fact_check">Karten-Faktenchecks</string>
     <string name="ai_plan_eco_lite_desc">Nutzt das ultraschnelle, schlanke Gemini Flash-Lite, um dein Tageskontingent zu schonen und Limits zu reduzieren.</string>
-    <string name="ai_plan_offline_desc">Erstelle Karten lokal aus Texten &amp; Sprachaufnahmen zu $0 API-Kosten — spart KI-Kontingent für Tafel-Fotos.</string>
-    <string name="ai_plan_byok_desc">Verbinde deinen eigenen kostenlosen Gemini API-Schlüssel für unbegrenzte Erstellungen, Mündlichen Quizmaster und Live-Faktenchecks mit Google-Suche.</string>
+    <string name="ai_plan_offline_desc">Erstelle Karten direkt auf dem Gerät aus Text- &amp; Sprachnotizen — spart KI-Kontingent für Tafelfotos.</string>
+    <string name="ai_plan_byok_desc">Verbinde deinen eigenen Gemini-API-Schlüssel für unbegrenztes Erstellen, Quizmaster und Google-Quellenprüfung.</string>
     <string name="ai_plan_personal_key_active">Persönlicher Schlüssel aktiv</string>
     <string name="ai_plan_paste_key_label">Gemini API-Schlüssel einfügen</string>
     <string name="ai_plan_cd_hide_key">API-Schlüssel ausblenden</string>
@@ -452,14 +452,14 @@
     <string name="deck_add_option_plain">Option %1$s</string>
     <string name="forge_dictation_listening">Höre der Vorlesung zu… sprich Definitionen, Formeln oder Kernpunkte ein.</string>
     <string name="forge_dictation_paused">Mikrofon pausiert — tippe erneut auf Diktieren, um fortzufahren.</string>
-    <string name="forge_dictation_appended">Gesprochener Abschnitt hinzugefügt ($0 lokale Spracherkennung).</string>
+    <string name="forge_dictation_appended">Gesprochene Vorlesungsnotiz angehängt (lokale Spracherkennung).</string>
     <string name="forge_dictation_unavailable">Lokale Spracherkennung ist auf diesem Gerät nicht verfügbar.</string>
     <string name="forge_dictation_mic_error">Mikrofon konnte gerade nicht gestartet werden.</string>
     <string name="forge_dictation_permission_denied">Mikrofonberechtigung verweigert. Du kannst Notizen trotzdem unten eintippen oder einfügen.</string>
-    <string name="forge_badge_offline">Offline ($0)</string>
+    <string name="forge_badge_offline">Offline-Modus</string>
     <string name="forge_badge_byok">BYOK Unbegrenzt</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · %1$d übrig</string>
-    <string name="forge_badge_free_ai_left">Gratis-KI · %1$d übrig</string>
+    <string name="forge_badge_free_ai_left">Tages-KI · %1$d übrig</string>
     <string name="forge_feature_label">KI-Schmiede</string>
     <string name="forge_saving_deck">Speichere Stapel in Room SQLite &amp; Firestore…</string>
     <string name="forge_saved_count_title">%1$d Lernkarten erstellt!</string>
@@ -471,13 +471,13 @@
     <string name="forge_save_new_deck_btn">Neuen Stapel speichern (%1$d Karten)</string>
     <string name="forge_append_cards_btn">%1$d Karten anhängen</string>
     <string name="forge_quota_complete_headline">Das heutige Standard-Kontingent für die KI-Schmiede ist aufgebraucht</string>
-    <string name="forge_quota_local_fallback_btn">Karten offline erstellen ($0 lokaler Parser)</string>
+    <string name="forge_quota_local_fallback_btn">Karten offline erstellen (Lokaler Parser)</string>
     <string name="forge_cd_selected_snapshot">Ausgewählte Lernaufnahme</string>
     <string name="forge_cd_remove_photo">Foto entfernen</string>
     <string name="forge_live_transcript">Live-Transkript: „%1$s“</string>
     <string name="forge_notes_placeholder">Notizen, Begriff: Definition oder F:/A:-Paare einfügen…</string>
     <string name="forge_subject_placeholder">Kurs oder Fach (optional)</string>
-    <string name="forge_generating_offline">Lernnotizen werden lokal verarbeitet ($0)…</string>
+    <string name="forge_generating_offline">Notizen werden lokal verarbeitet…</string>
     <string name="forge_generating_gemini">Gemini verarbeitet dein Lernmaterial…</string>
     <string name="forge_generating_sub">Extrahiert Gleichungen, Diagramme und Schlüsselkonzepte in Multiple-Choice-, Lückentext- und Erklärungskarten.</string>
     <string name="forge_cd_remove_card">Erstellte Karte entfernen</string>
@@ -486,7 +486,7 @@
     <string name="match_blitz_gain_pts">+%1$d Pkt.</string>
     <string name="match_blitz_gain_pts_streak">+%1$d Pkt. (×%2$d Serie!)</string>
     <string name="match_blitz_mismatch">Falsch · −2s Strafe</string>
-    <string name="match_blitz_subtitle">%1$s · Offline $0 Lernspiel</string>
+    <string name="match_blitz_subtitle">%1$s · Offline-Lernspiel</string>
     <string name="match_blitz_need_cards_title">Mindestens 3 Lernkarten nötig</string>
     <string name="match_blitz_need_cards_body">Erstelle oder füge ein paar weitere Karten hinzu, um das Match-Blitz-Temporeview freizuschalten.</string>
     <string name="match_blitz_back_to_deck">Zurück zum Stapel</string>
@@ -510,7 +510,7 @@
     <string name="quiz_cd_restart">Quiz neu starten</string>
     <string name="quiz_empty_body">Fotografiere zuerst eine Tafel oder füge Vorlesungsnotizen im Tab „Erstellen“ ein.</string>
     <string name="quiz_feature_label">Cloud-Quizmaster</string>
-    <string name="quiz_offline_coach_title">Offline-Reflex-Coach aktiv ($0 Kontingent)</string>
+    <string name="quiz_offline_coach_title">Offline-Reflex-Coach aktiv</string>
     <string name="quiz_offline_coach_sub">Sofortige lokale Bewertung aktiv • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 Cloud</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -545,7 +545,7 @@
     <string name="vm_synced_offline_reviews">%1$d Offline-Wiederholung(en) mit Firestore synchronisiert.</string>
     <string name="vm_all_cards_synced">Alle Lernkarten sind mit der Cloud synchronisiert.</string>
     <string name="vm_sync_deferred">Synchronisierung verschoben — bleibe im Offline-Modus.</string>
-    <string name="vm_forge_quota_reached">Tägliches Gratis-KI-Limit erreicht.</string>
+    <string name="vm_forge_quota_reached">Tägliches KI-Limit erreicht.</string>
     <string name="vm_forge_timeout">Gemini hat länger als 60 Sekunden gebraucht. Versuche einen engeren Zuschnitt oder den Offline-Sofortmodus.</string>
     <string name="vm_forge_parse_error">Notizen konnten nicht in Lernkarten umgewandelt werden.</string>
     <string name="vm_forge_keep_one_card">Behalte vor dem Speichern mindestens eine Lernkarte.</string>
@@ -565,7 +565,7 @@
     <string name="vm_quiz_select_deck_first">Wähle oder erstelle zuerst einen Lernstapel.</string>
     <string name="vm_quiz_timeout">Zeitüberschreitung beim Quizmaster. Tippe auf Wiederholen oder prüfe deine Verbindung.</string>
     <string name="vm_quiz_unavailable">Quizmaster ist derzeit nicht verfügbar.</string>
-    <string name="vm_fact_check_quota_reached">Tägliches Gratis-Kontingent für Faktenchecks erreicht.</string>
+    <string name="vm_fact_check_quota_reached">Tägliches Faktenprüfungs-Limit erreicht.</string>
     <string name="vm_fact_check_timeout">Zeitüberschreitung beim Faktencheck. Bitte versuche es erneut.</string>
     <string name="vm_fact_check_unavailable">Diese Lernkarte kann gerade nicht überprüft werden.</string>
     <string name="vm_fact_check_updated_banner">Lernkarte mit geprüfter Antwort aktualisiert.</string>
@@ -573,10 +573,10 @@
     <string name="vm_byok_paste_first">Füge zuerst deinen Gemini API-Schlüssel ein.</string>
     <string name="vm_byok_connected_banner">BYOK Unbegrenzt sicher auf dem Gerät verbunden.</string>
     <string name="vm_byok_validate_failed">Dieser API-Schlüssel konnte nicht validiert werden.</string>
-    <string name="vm_byok_removed_banner">Persönlicher API-Schlüssel entfernt. Zum Smart Free Tarif gewechselt.</string>
-    <string name="vm_eco_lite_enabled">Eco Lite KI aktiviert — das schlanke Modell streckt dein Gratis-Kontingent auf das 3-Fache.</string>
+    <string name="vm_byok_removed_banner">Persönlicher API-Schlüssel entfernt. Zurück zum Standard-Tagesplan.</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI aktiviert — das schlanke Modell streckt dein Tageskontingent um das 3-Fache.</string>
     <string name="vm_eco_lite_disabled">Standard-KI-Stufe wiederhergestellt.</string>
-    <string name="vm_grace_added">+3 kostenlose Kulanz-Credits für heute hinzugefügt! Mach direkt weiter.</string>
+    <string name="vm_grace_added">+3 Bonuscredits für heute hinzugefügt! Mach direkt weiter.</string>
     <string name="vm_grace_already_claimed">Die heutigen +3 Kulanz-Credits wurden bereits eingelöst. Reset um Mitternacht.</string>
     <string name="vm_donation_reminders_off">Spenden-Erinnerungen deaktiviert. Unterstützung bleibt jederzeit in den Einstellungen möglich.</string>
     <string name="vm_fc_load_error">Gespeicherte Lernkarten konnten nicht geladen werden.</string>

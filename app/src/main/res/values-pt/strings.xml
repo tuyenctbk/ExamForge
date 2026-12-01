@@ -78,15 +78,15 @@
     <string name="forge_step_notes">2. Áudio da aula, notas e opções</string>
     <string name="forge_camerax_scan">Scan Câmera</string>
     <string name="forge_gallery">Galeria</string>
-    <string name="forge_dictate_start">Ditar ($0)</string>
+    <string name="forge_dictate_start">Ditar</string>
     <string name="forge_dictate_stop">Parar mic</string>
     <string name="forge_notes_label">Cole ou dite anotações, Q:/A: ou Termo: Definição</string>
     <string name="forge_subject_label">Matéria (opcional)</string>
     <string name="forge_cards_count">Cartões:</string>
     <string name="forge_generate_gemini">Criar cartões com Gemini</string>
     <string name="forge_generate_eco_lite">Criar com Eco Lite AI</string>
-    <string name="forge_generate_offline">Criar offline ($0)</string>
-    <string name="forge_instant_offline_btn">Analisador offline ($0 · Economiza cota)</string>
+    <string name="forge_generate_offline">Criar cartões offline</string>
+    <string name="forge_instant_offline_btn">Analisador offline instantâneo (Poupa cota IA)</string>
     <string name="forge_open_deck">Abrir baralho</string>
     <string name="forge_scan_another">Escanear outro</string>
 
@@ -119,10 +119,10 @@
     <string name="ai_plan_title">Plano de IA e Chave BYOK</string>
     <string name="ai_plan_eco_lite_title">Modo Eco Lite AI (3× mais cota)</string>
     <string name="ai_plan_offline_title">Preferir analisador offline</string>
-    <string name="ai_plan_claim_grace">Resgatar +3 créditos diários de cortesia</string>
+    <string name="ai_plan_claim_grace">Resgatar +3 créditos extras diários</string>
     <string name="ai_plan_byok_title">Usar sua própria chave API Gemini (BYOK)</string>
     <string name="ai_plan_test_save">Testar e Salvar</string>
-    <string name="ai_plan_get_key">Obter chave</string>
+    <string name="ai_plan_get_key">Obter chave API</string>
     <string name="ai_plan_remove_key">Remover</string>
 
     <string name="popup_update_title">Atualização disponível</string>
@@ -325,9 +325,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI ativo — usando o nível leve e rápido para preservar créditos.</string>
     <string name="quota_recovery_subtitle">No meio dos estudos? Escolha uma opção rápida abaixo sem perder progresso:</string>
-    <string name="quota_recovery_claim_grace">Resgatar +3 créditos bônus (1× por dia)</string>
+    <string name="quota_recovery_claim_grace">Resgatar +3 créditos extras (1× por dia)</string>
     <string name="quota_recovery_retry_eco">Tentar novamente com Eco Lite AI (Rápido)</string>
-    <string name="quota_recovery_connect_byok">Conectar chave BYOK própria (Ilimitado)</string>
+    <string name="quota_recovery_connect_byok">Conectar chave BYOK (Ilimitado)</string>
     <string name="sm2_next_review_pill">SM-2 · Próxima revisão %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">EM 10M</string>
 
@@ -375,14 +375,14 @@
     <string name="auth_err_unable_launch">Não foi possível iniciar o Login com Google neste contexto.</string>
     <string name="auth_err_unexpected_credential">Tipo de credencial inesperado retornado.</string>
     <string name="auth_err_sign_in_failed">Falha ao entrar. Você também pode Continuar offline a qualquer momento.</string>
-    <string name="ai_tier_offline">Modo offline custo zero</string>
+    <string name="ai_tier_offline">Modo local offline</string>
     <string name="ai_tier_byok">BYOK Ilimitado (Sua chave)</string>
     <string name="ai_tier_eco_lite">Eco Lite AI (3× cota)</string>
-    <string name="ai_tier_smart_free">Plano Smart Gratuito</string>
+    <string name="ai_tier_smart_free">Plano diário padrão</string>
     <string name="ai_quota_resets_hm">Renova em %1$dh %2$dm</string>
     <string name="ai_quota_resets_m">Renova em %1$dm</string>
     <string name="ai_plan_badge_unlimited">ILIMITADO</string>
-    <string name="ai_plan_badge_smart_free">SMART GRATUITO</string>
+    <string name="ai_plan_badge_smart_free">PADRÃO</string>
     <string name="ai_plan_value_receipt_title">RESUMO DE USO DE IA HOJE</string>
     <string name="ai_plan_receipt_summary">%1$d Forjas • %2$d Turnos de Quiz • %3$d Checagens</string>
     <string name="ai_plan_receipt_grace_suffix">• +%1$d bônus restantes</string>
@@ -390,8 +390,8 @@
     <string name="ai_plan_meter_quiz">Turnos do Tutor Oral</string>
     <string name="ai_plan_meter_fact_check">Checagens de cartões</string>
     <string name="ai_plan_eco_lite_desc">Usa o modelo ultrarrápido e leve Gemini Flash-Lite para economizar cota diária e evitar limites.</string>
-    <string name="ai_plan_offline_desc">Crie cartões localmente de texto e áudio de aulas com $0 de custo de API — guarde a cota de IA para fotos do quadro.</string>
-    <string name="ai_plan_byok_desc">Conecte sua própria chave gratuita da API Gemini para liberar Forjas ilimitadas, Tutor Oral e citações de checagem via Busca Google.</string>
+    <string name="ai_plan_offline_desc">Crie cartões localmente no aparelho a partir de texto e ditado — economiza cota de IA para fotos.</string>
+    <string name="ai_plan_byok_desc">Conecte sua chave Gemini API para liberar criações ilimitadas, Quizmaster Oral e checagem com o Google.</string>
     <string name="ai_plan_personal_key_active">Chave pessoal ativa</string>
     <string name="ai_plan_paste_key_label">Cole a chave da API Gemini</string>
     <string name="ai_plan_cd_hide_key">Ocultar chave de API</string>
@@ -452,14 +452,14 @@
     <string name="deck_add_option_plain">Opção %1$s</string>
     <string name="forge_dictation_listening">Ouvindo a aula… fale definições, fórmulas ou pontos-chave.</string>
     <string name="forge_dictation_paused">Microfone pausado — toque em Ditar novamente para continuar.</string>
-    <string name="forge_dictation_appended">Trecho falado adicionado ($0 reconhecimento local).</string>
+    <string name="forge_dictation_appended">Trecho ditado adicionado (voz no dispositivo).</string>
     <string name="forge_dictation_unavailable">Reconhecimento de voz local indisponível neste dispositivo.</string>
     <string name="forge_dictation_mic_error">Não foi possível iniciar o microfone agora.</string>
     <string name="forge_dictation_permission_denied">Permissão de microfone negada. Você ainda pode digitar ou colar notas abaixo.</string>
-    <string name="forge_badge_offline">Offline ($0)</string>
+    <string name="forge_badge_offline">Modo offline</string>
     <string name="forge_badge_byok">BYOK Ilimitado</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · %1$d rest.</string>
-    <string name="forge_badge_free_ai_left">IA Gratuita · %1$d rest.</string>
+    <string name="forge_badge_free_ai_left">IA diária · %1$d rest.</string>
     <string name="forge_feature_label">Forja de IA</string>
     <string name="forge_saving_deck">Salvando baralho no Room SQLite e Firestore…</string>
     <string name="forge_saved_count_title">%1$d cartões forjados!</string>
@@ -471,13 +471,13 @@
     <string name="forge_save_new_deck_btn">Salvar novo baralho (%1$d cartões)</string>
     <string name="forge_append_cards_btn">Anexar %1$d cartões</string>
     <string name="forge_quota_complete_headline">A cota diária padrão da Forja de IA terminou</string>
-    <string name="forge_quota_local_fallback_btn">Criar cartões offline (Analisador local $0)</string>
+    <string name="forge_quota_local_fallback_btn">Criar cartões offline (Parser local)</string>
     <string name="forge_cd_selected_snapshot">Captura de estudo selecionada</string>
     <string name="forge_cd_remove_photo">Remover foto</string>
     <string name="forge_live_transcript">Transcrição ao vivo: \"%1$s\"</string>
     <string name="forge_notes_placeholder">Cole notas, Termo: Definição ou pares P:/R:…</string>
     <string name="forge_subject_placeholder">Disciplina ou matéria (opcional)</string>
-    <string name="forge_generating_offline">Analisando notas localmente ($0)…</string>
+    <string name="forge_generating_offline">Processando anotações localmente…</string>
     <string name="forge_generating_gemini">O Gemini está analisando seu material…</string>
     <string name="forge_generating_sub">Extraindo equações, diagramas e conceitos-chave em cartões de Múltipla Escolha, Lacuna e Explicação.</string>
     <string name="forge_cd_remove_card">Remover cartão gerado</string>
@@ -486,7 +486,7 @@
     <string name="match_blitz_gain_pts">+%1$d pts</string>
     <string name="match_blitz_gain_pts_streak">+%1$d pts (seq. x%2$d!)</string>
     <string name="match_blitz_mismatch">Erro · −2s penalidade</string>
-    <string name="match_blitz_subtitle">%1$s · Jogo de estudo offline $0</string>
+    <string name="match_blitz_subtitle">%1$s · Jogo de estudo offline</string>
     <string name="match_blitz_need_cards_title">Precisa de pelo menos 3 cartões</string>
     <string name="match_blitz_need_cards_body">Forje ou adicione mais alguns cartões para liberar o treino rápido Match Blitz.</string>
     <string name="match_blitz_back_to_deck">Voltar ao baralho</string>
@@ -510,7 +510,7 @@
     <string name="quiz_cd_restart">Reiniciar quiz</string>
     <string name="quiz_empty_body">Fotografe um quadro ou cole notas de aula na aba Forjar primeiro.</string>
     <string name="quiz_feature_label">Tutor Oral na Nuvem</string>
-    <string name="quiz_offline_coach_title">Treinador Reflexo Offline ativo (cota $0)</string>
+    <string name="quiz_offline_coach_title">Treinador offline ativo</string>
     <string name="quiz_offline_coach_sub">Avaliação instantânea no dispositivo ativa • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 Nuvem</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -545,7 +545,7 @@
     <string name="vm_synced_offline_reviews">%1$d revisão(ões) offline sincronizada(s) com o Firestore.</string>
     <string name="vm_all_cards_synced">Todos os cartões estão sincronizados com a nuvem.</string>
     <string name="vm_sync_deferred">Sincronização adiada — mantendo modo offline.</string>
-    <string name="vm_forge_quota_reached">Limite diário gratuito de IA atingido.</string>
+    <string name="vm_forge_quota_reached">Limite diário de IA atingido.</string>
     <string name="vm_forge_timeout">O Gemini demorou mais de 60 segundos. Tente um recorte menor ou o Modo Instantâneo Offline.</string>
     <string name="vm_forge_parse_error">Não foi possível converter as notas em cartões.</string>
     <string name="vm_forge_keep_one_card">Mantenha pelo menos um cartão antes de salvar.</string>
@@ -565,7 +565,7 @@
     <string name="vm_quiz_select_deck_first">Selecione ou forje um baralho primeiro.</string>
     <string name="vm_quiz_timeout">Tempo esgotado no Tutor Oral. Toque para tentar de novo ou verifique sua conexão.</string>
     <string name="vm_quiz_unavailable">Tutor Oral indisponível no momento.</string>
-    <string name="vm_fact_check_quota_reached">Cota diária gratuita de checagem de fatos atingida.</string>
+    <string name="vm_fact_check_quota_reached">Limite diário de verificação atingido.</string>
     <string name="vm_fact_check_timeout">A checagem de fatos expirou. Tente novamente.</string>
     <string name="vm_fact_check_unavailable">Não foi possível verificar este cartão agora.</string>
     <string name="vm_fact_check_updated_banner">Cartão atualizado com a resposta verificada.</string>
@@ -573,10 +573,10 @@
     <string name="vm_byok_paste_first">Cole sua chave da API Gemini primeiro.</string>
     <string name="vm_byok_connected_banner">BYOK Ilimitado conectado com segurança no dispositivo.</string>
     <string name="vm_byok_validate_failed">Não foi possível validar esta chave de API.</string>
-    <string name="vm_byok_removed_banner">Chave de API pessoal removida. Alternado para o Plano Smart Gratuito.</string>
-    <string name="vm_eco_lite_enabled">Eco Lite AI ativado — modelo leve estende sua cota gratuita em 3×.</string>
+    <string name="vm_byok_removed_banner">Chave API pessoal removida. Alterado para o Plano diário padrão.</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI ativado — modelo leve estende sua cota diária em 3×.</string>
     <string name="vm_eco_lite_disabled">Nível de IA padrão restaurado.</string>
-    <string name="vm_grace_added">+3 Créditos de bônus adicionados para hoje! Continue de onde parou.</string>
+    <string name="vm_grace_added">+3 créditos extras adicionados hoje! Continue de onde parou.</string>
     <string name="vm_grace_already_claimed">Os +3 Créditos de bônus de hoje já foram resgatados. Renova à meia-noite.</string>
     <string name="vm_donation_reminders_off">Lembretes de doação desativados. O apoio continua disponível nas Configurações.</string>
     <string name="vm_fc_load_error">Não foi possível carregar os cartões salvos.</string>

@@ -351,7 +351,7 @@ class FlashcardAiService(
                 if (bitmap == null && rawNotes.isNotBlank()) {
                     Log.w(TAG, "BYOK call failed; gracefully falling back to OfflineNoteParser", e)
                     OfflineNoteParser.parseNotesOffline(rawNotes, safeCount, subjectHint).copy(
-                        summary = "Cloud AI unavailable (${e.localizedMessage?.take(60) ?: "offline"}) — built locally at $0 cost.",
+                        summary = "Cloud AI unavailable (${e.localizedMessage?.take(60) ?: "offline"}) — built locally on-device.",
                         generatedOffline = true
                     )
                 } else {
@@ -360,11 +360,11 @@ class FlashcardAiService(
             }
         }
 
-        // Layer 2: Built-in Smart Free Plan (Firebase AI Logic with daily quota + grace credits)
+        // Layer 2: Built-in Daily Plan (Firebase AI Logic with daily quota + grace credits)
         if (plan != null && plan.remainingForges <= 0 && !forceEcoLite) {
             if (bitmap == null && rawNotes.isNotBlank()) {
                 return OfflineNoteParser.parseNotesOffline(rawNotes, safeCount, subjectHint).copy(
-                    summary = "Daily free AI quota (${AiUsagePlanState.FREE_DAILY_FORGE_LIMIT}/day) reached — built via Offline Mode. Claim +3 Grace Credits or add a free BYOK key in Settings.",
+                    summary = "Daily AI quota (${AiUsagePlanState.FREE_DAILY_FORGE_LIMIT}/day) reached — built via Offline Mode. Claim +3 Grace Credits or connect a BYOK key in Settings.",
                     generatedOffline = true
                 )
             }
@@ -385,12 +385,12 @@ class FlashcardAiService(
         if (runCatching { com.google.firebase.FirebaseApp.getInstance() }.isFailure) {
             if (bitmap == null && rawNotes.isNotBlank()) {
                 return OfflineNoteParser.parseNotesOffline(rawNotes, safeCount, subjectHint).copy(
-                    summary = "Built locally via Offline Instant Parser ($0 cost). Add a free Gemini BYOK key in Settings for cloud AI.",
+                    summary = "Built locally via Offline Instant Parser. Connect a Gemini BYOK key in Settings for cloud AI.",
                     generatedOffline = true
                 )
             }
             throw IllegalStateException(
-                "Add your free Gemini API key (BYOK) in Settings to scan photos with Gemini, or paste/dictate notes to forge offline at \$0 cost."
+                "Connect your Gemini API key (BYOK) in Settings to scan photos with Gemini, or paste/dictate notes to forge offline."
             )
         }
 
@@ -426,7 +426,7 @@ class FlashcardAiService(
             if (bitmap == null && rawNotes.isNotBlank()) {
                 Log.w(TAG, "Cloud AI forge failed; gracefully falling back to OfflineNoteParser", e)
                 OfflineNoteParser.parseNotesOffline(rawNotes, safeCount, subjectHint).copy(
-                    summary = "Switched to Offline Instant Parser ($0 cost) while cloud AI is unreachable.",
+                    summary = "Switched to Offline Instant Parser while cloud AI is unreachable.",
                     generatedOffline = true
                 )
             } else {

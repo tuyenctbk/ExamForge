@@ -84,15 +84,15 @@
     <string name="forge_step_notes">2. เสียงเลกเชอร์ โน้ต และตัวเลือก</string>
     <string name="forge_camerax_scan">สแกน CameraX</string>
     <string name="forge_gallery">แกลเลอรี</string>
-    <string name="forge_dictate_start">พูดบันทึก (฿0)</string>
+    <string name="forge_dictate_start">พูดบันทึก</string>
     <string name="forge_dictate_stop">หยุดไมค์</string>
     <string name="forge_notes_label">วางหรือพูดโน้ตเลกเชอร์ Q:/A: หรือ คำศัพท์: ความหมาย</string>
     <string name="forge_subject_label">คำใบ้วิชา (ไม่บังคับ)</string>
     <string name="forge_cards_count">จำนวนการ์ด:</string>
     <string name="forge_generate_gemini">สร้างแฟลชการ์ดด้วย Gemini</string>
     <string name="forge_generate_eco_lite">สร้างด้วย Eco Lite AI</string>
-    <string name="forge_generate_offline">สร้างการ์ดออฟไลน์ (฿0)</string>
-    <string name="forge_instant_offline_btn">ตัวแยกออฟไลน์ทันที (฿0 · ประหยัดโควตา AI)</string>
+    <string name="forge_generate_offline">สร้างการ์ดแบบออฟไลน์</string>
+    <string name="forge_instant_offline_btn">ตัวแยกโน้ตออฟไลน์ทันที (ประหยัดโควตา AI)</string>
     <string name="forge_open_deck">เปิดชุดการ์ด</string>
     <string name="forge_scan_another">สแกนเพิ่มเติม</string>
 
@@ -128,10 +128,10 @@
     <string name="ai_plan_title">แผนการใช้ AI และคีย์ BYOK</string>
     <string name="ai_plan_eco_lite_title">โหมด Eco Lite AI (ประหยัดโควตา 3×)</string>
     <string name="ai_plan_offline_title">ให้ความสำคัญกับตัวแยกออฟไลน์ทันที</string>
-    <string name="ai_plan_claim_grace">รับโควตาเสริม +3 ครั้งสำหรับวันนี้</string>
+    <string name="ai_plan_claim_grace">รับโควตาเสริมรายวัน +3 สิทธิ์</string>
     <string name="ai_plan_byok_title">ใช้คีย์ Gemini API ของคุณเอง (BYOK)</string>
     <string name="ai_plan_test_save">ทดสอบและบันทึก</string>
-    <string name="ai_plan_get_key">รับคีย์</string>
+    <string name="ai_plan_get_key">รับคีย์ API</string>
     <string name="ai_plan_remove_key">ลบออก</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -336,9 +336,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI กำลังทำงาน — ใช้โหมดประหยัดเร็วเพื่อรักษาเครดิตที่เหลือ</string>
     <string name="quota_recovery_subtitle">กำลังเรียนค้างอยู่ใช่ไหม? เลือกวิธีด้านล่างเพื่อไปต่อทันที:</string>
-    <string name="quota_recovery_claim_grace">รับโควตาสำรอง +3 (วันละ 1 ครั้ง)</string>
+    <string name="quota_recovery_claim_grace">รับโควตาเสริม +3 สิทธิ์ (วันละ 1 ครั้ง)</string>
     <string name="quota_recovery_retry_eco">ลองใหม่ด้วย Eco Lite AI (เร็วและเบา)</string>
-    <string name="quota_recovery_connect_byok">เชื่อมคีย์ BYOK ของคุณ (ไม่จำกัด)</string>
+    <string name="quota_recovery_connect_byok">เชื่อมต่อคีย์ BYOK (ไม่จำกัด)</string>
     <string name="sm2_next_review_pill">SM-2 · ทบทวนถัดไป %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">ใน 10 นาที</string>
 
@@ -386,14 +386,14 @@
     <string name="auth_err_unable_launch">ไม่สามารถเปิดการลงชื่อเข้าใช้ Google จากหน้านี้ได้</string>
     <string name="auth_err_unexpected_credential">ได้รับข้อมูลรับรองประเภทที่ไม่คาดคิด</string>
     <string name="auth_err_sign_in_failed">ลงชื่อเข้าใช้ไม่สำเร็จ คุณสามารถเลือกใช้งานแบบออฟไลน์ได้ทุกเมื่อ</string>
-    <string name="ai_tier_offline">โหมดออฟไลน์ไร้ค่าใช้จ่าย</string>
+    <string name="ai_tier_offline">โหมดออฟไลน์ในเครื่อง</string>
     <string name="ai_tier_byok">BYOK ไม่จำกัด (คีย์ของคุณ)</string>
     <string name="ai_tier_eco_lite">Eco Lite AI (โควตา 3×)</string>
-    <string name="ai_tier_smart_free">แผนฟรีอัจฉริยะ</string>
+    <string name="ai_tier_smart_free">แผนรายวันมาตรฐาน</string>
     <string name="ai_quota_resets_hm">รีเซ็ตใน %1$d ชม. %2$d นาที</string>
     <string name="ai_quota_resets_m">รีเซ็ตใน %1$d นาที</string>
     <string name="ai_plan_badge_unlimited">ไม่จำกัด</string>
-    <string name="ai_plan_badge_smart_free">ฟรีอัจฉริยะ</string>
+    <string name="ai_plan_badge_smart_free">มาตรฐาน</string>
     <string name="ai_plan_value_receipt_title">สรุปการใช้งาน AI วันนี้</string>
     <string name="ai_plan_receipt_summary">สร้าง %1$d ครั้ง • สอบ %2$d รอบ • ตรวจข้อเท็จจริง %3$d ครั้ง</string>
     <string name="ai_plan_receipt_grace_suffix">• เหลือสิทธิ์พิเศษ +%1$d</string>
@@ -401,8 +401,8 @@
     <string name="ai_plan_meter_quiz">รอบสอบปากเปล่า</string>
     <string name="ai_plan_meter_fact_check">ตรวจข้อเท็จจริงการ์ด</string>
     <string name="ai_plan_eco_lite_desc">ใช้ Gemini Flash-Lite ที่เบาและเร็วเป็นพิเศษ เพื่อประหยัดโควตารายวันและลดการติดลิมิต</string>
-    <string name="ai_plan_offline_desc">สร้างการ์ดในเครื่องจากข้อความและเสียงบรรยายด้วยต้นทุน API $0 — เก็บโควตา AI ไว้ใช้กับภาพถ่ายกระดาน</string>
-    <string name="ai_plan_byok_desc">เชื่อมต่อ Gemini API Key ระดับฟรีของคุณเองเพื่อปลดล็อกการสร้างไม่จำกัด ผู้คุมสอบปากเปล่า และการอ้างอิงตรวจข้อเท็จจริงจาก Google Search แบบสด</string>
+    <string name="ai_plan_offline_desc">สร้างการ์ดในเครื่องจากข้อความและเสียงพูด เพื่อเก็บโควตา AI ไว้ใช้กับภาพกระดาน</string>
+    <string name="ai_plan_byok_desc">เชื่อมต่อคีย์ Gemini API ของคุณเองเพื่อปลดล็อกการสร้างการ์ด คุมสอบปากเปล่า และตรวจสอบข้อเท็จจริงแบบไม่จำกัด</string>
     <string name="ai_plan_personal_key_active">เปิดใช้คีย์ส่วนตัวแล้ว</string>
     <string name="ai_plan_paste_key_label">วาง Gemini API Key</string>
     <string name="ai_plan_cd_hide_key">ซ่อน API key</string>
@@ -463,14 +463,14 @@
     <string name="deck_add_option_plain">ตัวเลือก %1$s</string>
     <string name="forge_dictation_listening">กำลังฟังการบรรยาย… พูดนิยาม สูตร หรือประเด็นสำคัญได้เลย</string>
     <string name="forge_dictation_paused">พักไมค์บรรยายแล้ว — แตะพูดตามเสียงอีกครั้งเพื่อต่อ</string>
-    <string name="forge_dictation_appended">เพิ่มข้อความจากการบรรยายด้วยเสียงแล้ว (รู้จำเสียงบนเครื่อง $0)</string>
+    <string name="forge_dictation_appended">เพิ่มข้อความจากการพูดบันทึกแล้ว (ประมวลผลในเครื่อง)</string>
     <string name="forge_dictation_unavailable">อุปกรณ์นี้ไม่รองรับการรู้จำเสียงบนเครื่อง</string>
     <string name="forge_dictation_mic_error">ไม่สามารถเปิดไมโครโฟนได้ในขณะนี้</string>
     <string name="forge_dictation_permission_denied">ถูกปฏิเสธสิทธิ์ไมโครโฟน คุณยังสามารถพิมพ์หรือวางโน้ตด้านล่างได้</string>
-    <string name="forge_badge_offline">ออฟไลน์ ($0)</string>
+    <string name="forge_badge_offline">โหมดออฟไลน์</string>
     <string name="forge_badge_byok">BYOK ไม่จำกัด</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · เหลือ %1$d</string>
-    <string name="forge_badge_free_ai_left">AI ฟรี · เหลือ %1$d</string>
+    <string name="forge_badge_free_ai_left">AI รายวัน · เหลือ %1$d</string>
     <string name="forge_feature_label">สตูดิโอ AI</string>
     <string name="forge_saving_deck">กำลังบันทึกชุดการ์ดลง Room SQLite &amp; Firestore…</string>
     <string name="forge_saved_count_title">สร้างแฟลชการ์ด %1$d ใบแล้ว!</string>
@@ -482,13 +482,13 @@
     <string name="forge_save_new_deck_btn">บันทึกเป็นชุดการ์ดใหม่ (%1$d ใบ)</string>
     <string name="forge_append_cards_btn">เพิ่ม %1$d การ์ด</string>
     <string name="forge_quota_complete_headline">ใช้โควตา AI สร้างการ์ดมาตรฐานของวันนี้ครบแล้ว</string>
-    <string name="forge_quota_local_fallback_btn">สร้างการ์ดแบบออฟไลน์ (ตัวแปลงในเครื่อง $0)</string>
+    <string name="forge_quota_local_fallback_btn">สร้างการ์ดออฟไลน์ (ตัวแยกในเครื่อง)</string>
     <string name="forge_cd_selected_snapshot">ภาพโน้ตที่เลือก</string>
     <string name="forge_cd_remove_photo">ลบรูปภาพ</string>
     <string name="forge_live_transcript">ถอดเสียงสด: \"%1$s\"</string>
     <string name="forge_notes_placeholder">วางโน้ต คำศัพท์: นิยาม หรือคู่คำถาม/คำตอบ…</string>
     <string name="forge_subject_placeholder">วิชาหรือหัวข้อ (ไม่บังคับ)</string>
-    <string name="forge_generating_offline">กำลังแปลงโน้ตการเรียนในเครื่อง ($0)…</string>
+    <string name="forge_generating_offline">กำลังแยกโน้ตในเครื่อง…</string>
     <string name="forge_generating_gemini">Gemini กำลังวิเคราะห์เนื้อหาการเรียนของคุณ…</string>
     <string name="forge_generating_sub">กำลังแยกสมการ แผนภาพ และแนวคิดสำคัญเป็นการ์ดปรนัย เติมคำ และอธิบายแนวคิด</string>
     <string name="forge_cd_remove_card">ลบการ์ดที่สร้าง</string>
@@ -497,7 +497,7 @@
     <string name="match_blitz_gain_pts">+%1$d คะแนน</string>
     <string name="match_blitz_gain_pts_streak">+%1$d คะแนน (ต่อเนื่อง x%2$d!)</string>
     <string name="match_blitz_mismatch">ไม่ตรงกัน · หักเวลา −2 วินาที</string>
-    <string name="match_blitz_subtitle">%1$s · เกมทบทวนออฟไลน์ $0</string>
+    <string name="match_blitz_subtitle">%1$s · เกมทบทวนออฟไลน์</string>
     <string name="match_blitz_need_cards_title">ต้องมีแฟลชการ์ดอย่างน้อย 3 ใบ</string>
     <string name="match_blitz_need_cards_body">สร้างหรือเพิ่มการ์ดอีกเล็กน้อยเพื่อปลดล็อกโหมดฝึกความเร็วเกมจับคู่ไว</string>
     <string name="match_blitz_back_to_deck">กลับไปที่ชุดการ์ด</string>
@@ -521,7 +521,7 @@
     <string name="quiz_cd_restart">เริ่มสอบใหม่</string>
     <string name="quiz_empty_body">ถ่ายภาพกระดานหรือวางโน้ตบรรยายในแท็บสร้างก่อน</string>
     <string name="quiz_feature_label">ผู้คุมสอบบนคลาวด์</string>
-    <string name="quiz_offline_coach_title">เปิดใช้โค้ชทบทวนออฟไลน์แล้ว (โควตา $0)</string>
+    <string name="quiz_offline_coach_title">โค้ชฝึกตอบออฟไลน์ทำงานอยู่</string>
     <string name="quiz_offline_coach_sub">เปิดใช้การให้คะแนนทันทีบนอุปกรณ์ • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 คลาวด์</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -556,7 +556,7 @@
     <string name="vm_synced_offline_reviews">ซิงค์การทบทวนออฟไลน์ %1$d รายการไปยัง Firestore แล้ว</string>
     <string name="vm_all_cards_synced">แฟลชการ์ดทั้งหมดซิงค์กับคลาวด์เรียบร้อยแล้ว</string>
     <string name="vm_sync_deferred">เลื่อนการซิงค์ — ใช้งานในโหมดออฟไลน์ต่อ</string>
-    <string name="vm_forge_quota_reached">ถึงขีดจำกัด AI ฟรีประจำวันแล้ว</string>
+    <string name="vm_forge_quota_reached">ใช้โควตา AI รายวันครบแล้ว</string>
     <string name="vm_forge_timeout">Gemini ใช้เวลานานเกิน 60 วินาที ลองครอปภาพให้ใกล้ขึ้นหรือใช้โหมดออฟไลน์ทันที</string>
     <string name="vm_forge_parse_error">ไม่สามารถแปลงโน้ตเป็นแฟลชการ์ดได้</string>
     <string name="vm_forge_keep_one_card">กรุณาเก็บแฟลชการ์ดไว้อย่างน้อย 1 ใบก่อนบันทึก</string>
@@ -576,7 +576,7 @@
     <string name="vm_quiz_select_deck_first">เลือกหรือสร้างชุดการ์ดก่อน</string>
     <string name="vm_quiz_timeout">ผู้คุมสอบหมดเวลาการเชื่อมต่อ แตะลองใหม่หรือตรวจสอบอินเทอร์เน็ต</string>
     <string name="vm_quiz_unavailable">ผู้คุมสอบไม่พร้อมใช้งานในขณะนี้</string>
-    <string name="vm_fact_check_quota_reached">ถึงโควตาตรวจข้อเท็จจริงฟรีประจำวันแล้ว</string>
+    <string name="vm_fact_check_quota_reached">ใช้โควตาตรวจสอบข้อเท็จจริงรายวันครบแล้ว</string>
     <string name="vm_fact_check_timeout">การตรวจข้อเท็จจริงหมดเวลา โปรดลองอีกครั้ง</string>
     <string name="vm_fact_check_unavailable">ไม่สามารถตรวจสอบแฟลชการ์ดนี้ได้ในขณะนี้</string>
     <string name="vm_fact_check_updated_banner">อัปเดตแฟลชการ์ดด้วยคำตอบที่ตรวจสอบแล้ว</string>
@@ -584,10 +584,10 @@
     <string name="vm_byok_paste_first">วาง Gemini API key ของคุณก่อน</string>
     <string name="vm_byok_connected_banner">เชื่อมต่อ BYOK ไม่จำกัดบนอุปกรณ์อย่างปลอดภัยแล้ว</string>
     <string name="vm_byok_validate_failed">ไม่สามารถตรวจสอบความถูกต้องของ API key นี้ได้</string>
-    <string name="vm_byok_removed_banner">ลบ API key ส่วนตัวแล้ว สลับกลับเป็นแผนฟรีอัจฉริยะ</string>
-    <string name="vm_eco_lite_enabled">เปิดใช้ Eco Lite AI แล้ว — โมเดลขนาดเบาช่วยขยายโควตาฟรีของคุณได้ 3×</string>
+    <string name="vm_byok_removed_banner">ลบคีย์ API ส่วนตัวแล้ว เปลี่ยนกลับเป็นแผนรายวันมาตรฐาน</string>
+    <string name="vm_eco_lite_enabled">เปิดใช้ Eco Lite AI แล้ว — โมเดลขนาดเล็กช่วยขยายโควตารายวันได้ 3 เท่า</string>
     <string name="vm_eco_lite_disabled">กู้คืนระดับ AI มาตรฐานแล้ว</string>
-    <string name="vm_grace_added">เพิ่มเครดิตพิเศษฟรี +3 สำหรับวันนี้แล้ว! เรียนต่อจากเดิมได้เลย</string>
+    <string name="vm_grace_added">เพิ่มโควตาเสริม +3 สิทธิ์สำหรับวันนี้แล้ว! เรียนต่อได้ทันที</string>
     <string name="vm_grace_already_claimed">รับเครดิตพิเศษ +3 ของวันนี้ไปแล้ว รีเซ็ตตอนเที่ยงคืน</string>
     <string name="vm_donation_reminders_off">ปิดการแจ้งเตือนการสนับสนุนแล้ว ยังสามารถสนับสนุนได้ทุกเมื่อในการตั้งค่า</string>
     <string name="vm_fc_load_error">ไม่สามารถโหลดแฟลชการ์ดที่บันทึกไว้ได้</string>

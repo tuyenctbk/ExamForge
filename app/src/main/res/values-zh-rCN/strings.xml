@@ -84,15 +84,15 @@
     <string name="forge_step_notes">2. 语音听写、笔记与选项</string>
     <string name="forge_camerax_scan">CameraX 扫描</string>
     <string name="forge_gallery">相册</string>
-    <string name="forge_dictate_start">语音听写 (¥0)</string>
+    <string name="forge_dictate_start">语音听写</string>
     <string name="forge_dictate_stop">停止录音</string>
     <string name="forge_notes_label">粘贴或听写课堂笔记、Q:/A: 或 术语: 定义</string>
     <string name="forge_subject_label">学科提示（可选）</string>
     <string name="forge_cards_count">卡片数量：</string>
     <string name="forge_generate_gemini">使用 Gemini 生成卡片</string>
     <string name="forge_generate_eco_lite">使用 Eco Lite AI 生成</string>
-    <string name="forge_generate_offline">离线生成卡片 (¥0)</string>
-    <string name="forge_instant_offline_btn">即时离线解析器 (¥0 · 节省 AI 额度)</string>
+    <string name="forge_generate_offline">离线生成卡片</string>
+    <string name="forge_instant_offline_btn">本地离线解析（节省 AI 额度）</string>
     <string name="forge_open_deck">打开卡组</string>
     <string name="forge_scan_another">继续扫描</string>
 
@@ -128,10 +128,10 @@
     <string name="ai_plan_title">AI 使用方案与自带密钥 (BYOK)</string>
     <string name="ai_plan_eco_lite_title">Eco Lite AI 模式（额度延长 3 倍）</string>
     <string name="ai_plan_offline_title">优先使用离线即时解析器</string>
-    <string name="ai_plan_claim_grace">领取今日 +3 次额外赠送额度</string>
+    <string name="ai_plan_claim_grace">领取每日 +3 额外额度</string>
     <string name="ai_plan_byok_title">使用您自己的 Gemini API 密钥 (BYOK)</string>
     <string name="ai_plan_test_save">测试并保存</string>
-    <string name="ai_plan_get_key">获取密钥</string>
+    <string name="ai_plan_get_key">获取 API 密钥</string>
     <string name="ai_plan_remove_key">移除</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -323,7 +323,7 @@
     <string name="fact_check_verifying_body">正在交叉核查“%1$s”的学术准确性与来源。</string>
     <string name="fact_check_quota_title">已达每日核查上限</string>
     <string name="fact_check_error_title">事实核查不可用</string>
-    <string name="fact_check_add_byok">添加自有 BYOK 密钥</string>
+    <string name="fact_check_add_byok">添加 BYOK 密钥</string>
     <string name="fact_check_ok">确定</string>
     <string name="fact_check_later">稍后</string>
     <string name="fact_check_suggested_answer">建议的已核验答案</string>
@@ -336,9 +336,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI 已启用 — 使用轻量高速模式为您节省额度。</string>
     <string name="quota_recovery_subtitle">学习中途？请选择以下即时方案继续而不错失进度：</string>
-    <string name="quota_recovery_claim_grace">领取 +3 免费备用额度（每日限 1 次）</string>
+    <string name="quota_recovery_claim_grace">领取 +3 额外额度（每日一次）</string>
     <string name="quota_recovery_retry_eco">使用 Eco Lite AI 重试（快速轻量）</string>
-    <string name="quota_recovery_connect_byok">连接自有 BYOK 密钥（不限次数）</string>
+    <string name="quota_recovery_connect_byok">绑定 BYOK 密钥（不限量）</string>
     <string name="sm2_next_review_pill">SM-2 · 下次复习 %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">10分钟后</string>
 
@@ -386,14 +386,14 @@
     <string name="auth_err_unable_launch">无法从当前页面启动 Google 登录。</string>
     <string name="auth_err_unexpected_credential">返回了意外的凭据类型。</string>
     <string name="auth_err_sign_in_failed">登录失败。您也可以随时选择离线继续。</string>
-    <string name="ai_tier_offline">离线零成本模式</string>
+    <string name="ai_tier_offline">本地离线模式</string>
     <string name="ai_tier_byok">BYOK 无限版（自有密钥）</string>
     <string name="ai_tier_eco_lite">Eco Lite AI（3 倍额度）</string>
-    <string name="ai_tier_smart_free">智能免费方案</string>
+    <string name="ai_tier_smart_free">每日标准方案</string>
     <string name="ai_quota_resets_hm">%1$d小时%2$d分钟后重置</string>
     <string name="ai_quota_resets_m">%1$d分钟后重置</string>
     <string name="ai_plan_badge_unlimited">无限制</string>
-    <string name="ai_plan_badge_smart_free">智能免费</string>
+    <string name="ai_plan_badge_smart_free">标准</string>
     <string name="ai_plan_value_receipt_title">今日 AI 用量回执</string>
     <string name="ai_plan_receipt_summary">%1$d 次生成 • %2$d 轮考官 • %3$d 次事实核查</string>
     <string name="ai_plan_receipt_grace_suffix">• 剩余 +%1$d 次额外额度</string>
@@ -401,8 +401,8 @@
     <string name="ai_plan_meter_quiz">口语考官轮次</string>
     <string name="ai_plan_meter_fact_check">卡片事实核查</string>
     <string name="ai_plan_eco_lite_desc">使用超快轻量级 Gemini Flash-Lite，节省每日额度并减少速率限制。</string>
-    <string name="ai_plan_offline_desc">以 $0 API 成本从文本和语音讲座本地制作卡片——将 AI 额度留给白板照片。</string>
-    <string name="ai_plan_byok_desc">连接您自己的免费层级 Gemini API 密钥，解锁无限次生成、口语考官和实时 Google 搜索事实核查引用。</string>
+    <string name="ai_plan_offline_desc">直接从文本和语音听写在设备本地生成记忆卡，把 AI 额度留给白板照片。</string>
+    <string name="ai_plan_byok_desc">绑定您自己的 Gemini API 密钥，即可解锁不限量卡片生成、口语考官与 Google 搜索事实核查。</string>
     <string name="ai_plan_personal_key_active">个人密钥已启用</string>
     <string name="ai_plan_paste_key_label">粘贴 Gemini API 密钥</string>
     <string name="ai_plan_cd_hide_key">隐藏 API 密钥</string>
@@ -463,14 +463,14 @@
     <string name="deck_add_option_plain">选项 %1$s</string>
     <string name="forge_dictation_listening">正在聆听讲座…请说出定义、公式或要点。</string>
     <string name="forge_dictation_paused">讲座麦克风已暂停——再次点击听写即可继续。</string>
-    <string name="forge_dictation_appended">已追加语音讲座片段（$0 本地语音识别）。</string>
+    <string name="forge_dictation_appended">已追加语音听写片段（设备端识别）。</string>
     <string name="forge_dictation_unavailable">此设备不支持本地语音识别。</string>
     <string name="forge_dictation_mic_error">暂时无法启动麦克风。</string>
     <string name="forge_dictation_permission_denied">麦克风权限被拒绝。您仍可在下方输入或粘贴笔记。</string>
-    <string name="forge_badge_offline">离线 ($0)</string>
+    <string name="forge_badge_offline">离线模式</string>
     <string name="forge_badge_byok">BYOK 无限版</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · 剩余 %1$d 次</string>
-    <string name="forge_badge_free_ai_left">免费 AI · 剩余 %1$d 次</string>
+    <string name="forge_badge_free_ai_left">每日 AI · 剩 %1$d 次</string>
     <string name="forge_feature_label">AI 生成</string>
     <string name="forge_saving_deck">正在保存卡组至 Room SQLite 与 Firestore…</string>
     <string name="forge_saved_count_title">已生成 %1$d 张闪卡！</string>
@@ -482,13 +482,13 @@
     <string name="forge_save_new_deck_btn">保存为新卡组（%1$d 张）</string>
     <string name="forge_append_cards_btn">追加 %1$d 张卡片</string>
     <string name="forge_quota_complete_headline">今日标准 AI 生成额度已用完</string>
-    <string name="forge_quota_local_fallback_btn">离线制作卡片（$0 本地解析）</string>
+    <string name="forge_quota_local_fallback_btn">离线生成卡片（本地解析器）</string>
     <string name="forge_cd_selected_snapshot">已选学习快照</string>
     <string name="forge_cd_remove_photo">移除照片</string>
     <string name="forge_live_transcript">实时转写：“%1$s”</string>
     <string name="forge_notes_placeholder">粘贴笔记、“术语：定义”或“问：/答：”配对…</string>
     <string name="forge_subject_placeholder">课程或学科（可选）</string>
-    <string name="forge_generating_offline">正在本地解析学习笔记 ($0)…</string>
+    <string name="forge_generating_offline">正在本地解析学习笔记…</string>
     <string name="forge_generating_gemini">Gemini 正在解析你的学习资料…</string>
     <string name="forge_generating_sub">正在提取公式、图表与核心概念，生成选择题、填空题和概念解析卡。</string>
     <string name="forge_cd_remove_card">移除生成的卡片</string>
@@ -497,7 +497,7 @@
     <string name="match_blitz_gain_pts">+%1$d 分</string>
     <string name="match_blitz_gain_pts_streak">+%1$d 分（%2$d 连击！）</string>
     <string name="match_blitz_mismatch">配对错误 · −2秒惩罚</string>
-    <string name="match_blitz_subtitle">%1$s · 离线 $0 学习游戏</string>
+    <string name="match_blitz_subtitle">%1$s · 离线学习游戏</string>
     <string name="match_blitz_need_cards_title">至少需要 3 张闪卡</string>
     <string name="match_blitz_need_cards_body">生成或添加更多卡片以解锁极速配对速记训练。</string>
     <string name="match_blitz_back_to_deck">返回卡组</string>
@@ -521,7 +521,7 @@
     <string name="quiz_cd_restart">重新开始测验</string>
     <string name="quiz_empty_body">请先在“生成”页面拍摄白板或粘贴课堂笔记。</string>
     <string name="quiz_feature_label">云端考官</string>
-    <string name="quiz_offline_coach_title">离线反射教练已激活（$0 额度）</string>
+    <string name="quiz_offline_coach_title">离线反应教练已启用</string>
     <string name="quiz_offline_coach_sub">设备端即时评分已启用 • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 云端</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -556,7 +556,7 @@
     <string name="vm_synced_offline_reviews">已将 %1$d 条离线复习同步至 Firestore。</string>
     <string name="vm_all_cards_synced">所有闪卡均已与云端同步。</string>
     <string name="vm_sync_deferred">已暂缓同步——继续保持离线模式。</string>
-    <string name="vm_forge_quota_reached">今日免费 AI 额度已达上限。</string>
+    <string name="vm_forge_quota_reached">今日 AI 额度已用完。</string>
     <string name="vm_forge_timeout">Gemini 响应超过 60 秒。请尝试更紧凑的裁剪或使用离线即时模式。</string>
     <string name="vm_forge_parse_error">无法将笔记解析为闪卡。</string>
     <string name="vm_forge_keep_one_card">保存前请至少保留一张闪卡。</string>
@@ -576,7 +576,7 @@
     <string name="vm_quiz_select_deck_first">请先选择或生成一个学习卡组。</string>
     <string name="vm_quiz_timeout">考官响应超时。请点击重试或检查网络连接。</string>
     <string name="vm_quiz_unavailable">考官暂时不可用。</string>
-    <string name="vm_fact_check_quota_reached">今日免费事实核查额度已用完。</string>
+    <string name="vm_fact_check_quota_reached">今日事实核查额度已用完。</string>
     <string name="vm_fact_check_timeout">事实核查超时，请重试。</string>
     <string name="vm_fact_check_unavailable">暂时无法核查此闪卡。</string>
     <string name="vm_fact_check_updated_banner">已使用核实后的答案更新闪卡。</string>
@@ -584,10 +584,10 @@
     <string name="vm_byok_paste_first">请先粘贴你的 Gemini API 密钥。</string>
     <string name="vm_byok_connected_banner">BYOK 无限版已在设备端安全连接。</string>
     <string name="vm_byok_validate_failed">无法验证此 API 密钥。</string>
-    <string name="vm_byok_removed_banner">已移除个人 API 密钥，切换回智能免费方案。</string>
-    <string name="vm_eco_lite_enabled">已启用 Eco Lite AI —— 轻量模型让免费额度延长 3 倍。</string>
+    <string name="vm_byok_removed_banner">已移除个人 API 密钥，已切换为每日标准方案。</string>
+    <string name="vm_eco_lite_enabled">已启用 Eco Lite AI — 轻量模型可将每日额度延长至 3 倍。</string>
     <string name="vm_eco_lite_disabled">已恢复标准 AI 层级。</string>
-    <string name="vm_grace_added">今日已领取 +3 次免费额外额度！可继续刚才的进度。</string>
+    <string name="vm_grace_added">今日已添加 +3 额外额度！请继续复习。</string>
     <string name="vm_grace_already_claimed">今日的 +3 次额外额度已领取，将于午夜重置。</string>
     <string name="vm_donation_reminders_off">已关闭赞助提醒。你仍可随时在“设置”中支持我们。</string>
     <string name="vm_fc_load_error">无法加载已保存的闪卡。</string>

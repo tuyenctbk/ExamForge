@@ -84,15 +84,15 @@
     <string name="forge_step_notes">2. 講義音声・ノートと設定</string>
     <string name="forge_camerax_scan">CameraXスキャン</string>
     <string name="forge_gallery">ギャラリー</string>
-    <string name="forge_dictate_start">音声入力 (¥0)</string>
+    <string name="forge_dictate_start">音声入力</string>
     <string name="forge_dictate_stop">録音停止</string>
     <string name="forge_notes_label">講義ノート、Q:/A:、または 用語: 定義 を入力・音声入力</string>
     <string name="forge_subject_label">科目ヒント（任意）</string>
     <string name="forge_cards_count">枚数:</string>
     <string name="forge_generate_gemini">Geminiでカード作成</string>
     <string name="forge_generate_eco_lite">Eco Lite AIで作成</string>
-    <string name="forge_generate_offline">オフラインで作成 (¥0)</string>
-    <string name="forge_instant_offline_btn">即時オフライン解析 (¥0 · AI枠を節約)</string>
+    <string name="forge_generate_offline">オフラインでカード作成</string>
+    <string name="forge_instant_offline_btn">オフライン即時解析（AI枠を節約）</string>
     <string name="forge_open_deck">デッキを開く</string>
     <string name="forge_scan_another">別のノートをスキャン</string>
 
@@ -128,10 +128,10 @@
     <string name="ai_plan_title">AI利用プランとBYOKキー</string>
     <string name="ai_plan_eco_lite_title">Eco Lite AIモード（利用枠3倍長持ち）</string>
     <string name="ai_plan_offline_title">オフライン即時解析を優先</string>
-    <string name="ai_plan_claim_grace">本日のボーナス枠 +3 を受け取る</string>
+    <string name="ai_plan_claim_grace">1日+3ボーナス枠を受け取る</string>
     <string name="ai_plan_byok_title">自分のGemini APIキーを使用 (BYOK)</string>
     <string name="ai_plan_test_save">テストして保存</string>
-    <string name="ai_plan_get_key">キーを取得</string>
+    <string name="ai_plan_get_key">APIキーを取得</string>
     <string name="ai_plan_remove_key">削除</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -336,9 +336,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI が有効 — クレジット節約のため軽量高速ティアを使用中。</string>
     <string name="quota_recovery_subtitle">学習中ですか？進捗を失わずすぐ続行できる方法を選択してください：</string>
-    <string name="quota_recovery_claim_grace">+3 ボーナスクレジットを受け取る（1日1回）</string>
+    <string name="quota_recovery_claim_grace">+3ボーナス枠を受け取る（1日1回）</string>
     <string name="quota_recovery_retry_eco">Eco Lite AI で再試行（高速＆軽量）</string>
-    <string name="quota_recovery_connect_byok">自分のBYOKキーを接続（無制限）</string>
+    <string name="quota_recovery_connect_byok">BYOKキーを連携（無制限）</string>
     <string name="sm2_next_review_pill">SM-2 · 次回復習 %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">10分後</string>
 
@@ -386,14 +386,14 @@
     <string name="auth_err_unable_launch">この画面からGoogleログインを起動できません。</string>
     <string name="auth_err_unexpected_credential">予期しない認証情報タイプが返されました。</string>
     <string name="auth_err_sign_in_failed">ログインに失敗しました。いつでも「オフラインで続行」を利用できます。</string>
-    <string name="ai_tier_offline">オフライン$0モード</string>
+    <string name="ai_tier_offline">オフラインローカルモード</string>
     <string name="ai_tier_byok">BYOK無制限（自分のキー）</string>
     <string name="ai_tier_eco_lite">Eco Lite AI（利用枠3倍）</string>
-    <string name="ai_tier_smart_free">スマート無料プラン</string>
+    <string name="ai_tier_smart_free">スタンダード日次プラン</string>
     <string name="ai_quota_resets_hm">%1$d時間%2$d分後にリセット</string>
     <string name="ai_quota_resets_m">%1$d分後にリセット</string>
     <string name="ai_plan_badge_unlimited">無制限</string>
-    <string name="ai_plan_badge_smart_free">スマート無料</string>
+    <string name="ai_plan_badge_smart_free">スタンダード</string>
     <string name="ai_plan_value_receipt_title">本日のAI利用明細</string>
     <string name="ai_plan_receipt_summary">作成 %1$d回 • クイズ %2$d回 • ファクトチェック %3$d回</string>
     <string name="ai_plan_receipt_grace_suffix">• 猶予残り +%1$d</string>
@@ -401,8 +401,8 @@
     <string name="ai_plan_meter_quiz">口頭クイズマスター回数</string>
     <string name="ai_plan_meter_fact_check">カードファクトチェック</string>
     <string name="ai_plan_eco_lite_desc">超高速・軽量なGemini Flash-Liteを使用し、1日の利用枠を温存してレート制限を抑えます。</string>
-    <string name="ai_plan_offline_desc">APIコスト$0でテキストや音声講義からローカルでカードを作成し、黒板・ホワイトボード写真用にAI枠を温存します。</string>
-    <string name="ai_plan_byok_desc">ご自身の無料枠Gemini APIキーを連携して、無制限の作成、口頭クイズマスター、Google検索連携のファクトチェック引用を解放します。</string>
+    <string name="ai_plan_offline_desc">テキストや音声メモから端末内でカードを作成し、ホワイトボード写真用にAI枠を温存します。</string>
+    <string name="ai_plan_byok_desc">ご自身のGemini APIキーを連携すると、カード生成・口頭クイズ・Google検索ファクトチェックが無制限になります。</string>
     <string name="ai_plan_personal_key_active">個人APIキー有効</string>
     <string name="ai_plan_paste_key_label">Gemini APIキーを貼り付け</string>
     <string name="ai_plan_cd_hide_key">APIキーを非表示</string>
@@ -463,14 +463,14 @@
     <string name="deck_add_option_plain">選択肢 %1$s</string>
     <string name="forge_dictation_listening">講義を聞き取り中… 定義、公式、重要ポイントを読み上げてください。</string>
     <string name="forge_dictation_paused">マイクを一時停止しました — 続けるにはもう一度「音声入力」をタップしてください。</string>
-    <string name="forge_dictation_appended">講義の音声テキストを追記しました（端末内音声認識 $0）。</string>
+    <string name="forge_dictation_appended">音声入力テキストを追加しました（端末内認識）。</string>
     <string name="forge_dictation_unavailable">この端末では端末内音声認識を利用できません。</string>
     <string name="forge_dictation_mic_error">現在マイクを起動できません。</string>
     <string name="forge_dictation_permission_denied">マイクの権限が拒否されました。下にノートを入力または貼り付けできます。</string>
-    <string name="forge_badge_offline">オフライン ($0)</string>
+    <string name="forge_badge_offline">オフライン</string>
     <string name="forge_badge_byok">BYOK無制限</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · 残り%1$d回</string>
-    <string name="forge_badge_free_ai_left">無料AI · 残り%1$d回</string>
+    <string name="forge_badge_free_ai_left">日次AI · 残り%1$d回</string>
     <string name="forge_feature_label">AI作成</string>
     <string name="forge_saving_deck">Room SQLiteとFirestoreにデッキを保存中…</string>
     <string name="forge_saved_count_title">%1$d枚のフラッシュカードを作成しました！</string>
@@ -482,13 +482,13 @@
     <string name="forge_save_new_deck_btn">新しいデッキを保存（%1$d枚）</string>
     <string name="forge_append_cards_btn">%1$d枚のカードを追加</string>
     <string name="forge_quota_complete_headline">本日の標準AI作成枠を使い切りました</string>
-    <string name="forge_quota_local_fallback_btn">オフラインでカード作成（$0 ローカル解析）</string>
+    <string name="forge_quota_local_fallback_btn">オフラインでカード作成（ローカル解析）</string>
     <string name="forge_cd_selected_snapshot">選択された学習スナップショット</string>
     <string name="forge_cd_remove_photo">写真を削除</string>
     <string name="forge_live_transcript">ライブ文字起こし: 「%1$s」</string>
     <string name="forge_notes_placeholder">ノート、「用語: 定義」、または「Q:/A:」形式を貼り付け…</string>
     <string name="forge_subject_placeholder">科目・コース名（任意）</string>
-    <string name="forge_generating_offline">ノートをローカルで解析中（$0）…</string>
+    <string name="forge_generating_offline">メモを端末内で解析中…</string>
     <string name="forge_generating_gemini">Geminiが学習教材を解析中…</string>
     <string name="forge_generating_sub">数式、図解、重要概念を抽出し、4択・穴埋め・概念解説カードを生成しています。</string>
     <string name="forge_cd_remove_card">生成されたカードを削除</string>
@@ -497,7 +497,7 @@
     <string name="match_blitz_gain_pts">+%1$d pt</string>
     <string name="match_blitz_gain_pts_streak">+%1$d pt（%2$d連続コンボ！）</string>
     <string name="match_blitz_mismatch">不正解 · −2秒ペナルティ</string>
-    <string name="match_blitz_subtitle">%1$s · オフライン$0学習ゲーム</string>
+    <string name="match_blitz_subtitle">%1$s · オフライン学習ゲーム</string>
     <string name="match_blitz_need_cards_title">フラッシュカードが3枚以上必要です</string>
     <string name="match_blitz_need_cards_body">カードをあと数枚作成または追加すると、マッチブリッツのスピードトレーニングが解放されます。</string>
     <string name="match_blitz_back_to_deck">デッキに戻る</string>
@@ -521,7 +521,7 @@
     <string name="quiz_cd_restart">クイズをやり直す</string>
     <string name="quiz_empty_body">まず「作成」タブで黒板やノートを撮影するか、講義ノートを貼り付けてください。</string>
     <string name="quiz_feature_label">クラウドクイズマスター</string>
-    <string name="quiz_offline_coach_title">オフライン反射コーチ有効（利用枠$0）</string>
+    <string name="quiz_offline_coach_title">オフライン練習コーチ稼働中</string>
     <string name="quiz_offline_coach_sub">端末内即時採点が有効 • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 クラウド</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -556,7 +556,7 @@
     <string name="vm_synced_offline_reviews">オフラインの復習記録%1$d件をFirestoreに同期しました。</string>
     <string name="vm_all_cards_synced">すべてのフラッシュカードがクラウドと同期されています。</string>
     <string name="vm_sync_deferred">同期を保留しました — オフラインモードを継続します。</string>
-    <string name="vm_forge_quota_reached">本日の無料AI上限に達しました。</string>
+    <string name="vm_forge_quota_reached">本日のAI利用上限に達しました。</string>
     <string name="vm_forge_timeout">Geminiの応答が60秒を超えました。画像を狭く切り抜くか、オフライン即時モードをお試しください。</string>
     <string name="vm_forge_parse_error">ノートをフラッシュカードに解析できませんでした。</string>
     <string name="vm_forge_keep_one_card">保存する前に少なくとも1枚のカードを残してください。</string>
@@ -576,7 +576,7 @@
     <string name="vm_quiz_select_deck_first">まず学習デッキを選択または作成してください。</string>
     <string name="vm_quiz_timeout">クイズマスターがタイムアウトしました。再試行をタップするか通信状況を確認してください。</string>
     <string name="vm_quiz_unavailable">現在クイズマスターを利用できません。</string>
-    <string name="vm_fact_check_quota_reached">本日の無料ファクトチェック上限に達しました。</string>
+    <string name="vm_fact_check_quota_reached">本日のファクトチェック上限に達しました。</string>
     <string name="vm_fact_check_timeout">ファクトチェックがタイムアウトしました。もう一度お試しください。</string>
     <string name="vm_fact_check_unavailable">現在このフラッシュカードを検証できません。</string>
     <string name="vm_fact_check_updated_banner">検証済みの解答でカードを更新しました。</string>
@@ -584,10 +584,10 @@
     <string name="vm_byok_paste_first">まずGemini APIキーを貼り付けてください。</string>
     <string name="vm_byok_connected_banner">BYOK無制限が端末上で安全に接続されました。</string>
     <string name="vm_byok_validate_failed">このAPIキーを検証できませんでした。</string>
-    <string name="vm_byok_removed_banner">個人APIキーを削除し、スマート無料プランに切り替えました。</string>
-    <string name="vm_eco_lite_enabled">Eco Lite AIが有効になりました — 軽量モデルで無料枠が3倍長持ちします。</string>
+    <string name="vm_byok_removed_banner">個人APIキーを削除しました。スタンダード日次プランに切り替えました。</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI有効 — 軽量モデルで日次利用枠を3倍に延ばします。</string>
     <string name="vm_eco_lite_disabled">標準AIモードに戻しました。</string>
-    <string name="vm_grace_added">本日分の無料猶予クレジット +3 を追加しました！続きからすぐ再開できます。</string>
+    <string name="vm_grace_added">本日のボーナス枠+3を追加しました！このまま学習を続けられます。</string>
     <string name="vm_grace_already_claimed">本日分の猶予クレジット +3 はすでに受け取り済みです。午前0時にリセットされます。</string>
     <string name="vm_donation_reminders_off">支援リマインダーをオフにしました。設定画面からはいつでもご支援いただけます。</string>
     <string name="vm_fc_load_error">保存済みのフラッシュカードを読み込めませんでした。</string>

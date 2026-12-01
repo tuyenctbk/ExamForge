@@ -84,15 +84,15 @@
     <string name="forge_step_notes">2. Аудио лекции, заметки и параметры</string>
     <string name="forge_camerax_scan">Скан CameraX</string>
     <string name="forge_gallery">Галерея</string>
-    <string name="forge_dictate_start">Диктовка (0 ₽)</string>
+    <string name="forge_dictate_start">Диктовка</string>
     <string name="forge_dictate_stop">Стоп микрофон</string>
     <string name="forge_notes_label">Вставьте или продиктуйте конспект, В:/О: или Термин: Определение</string>
     <string name="forge_subject_label">Предмет (необязательно)</string>
     <string name="forge_cards_count">Карточек:</string>
     <string name="forge_generate_gemini">Создать карточки в Gemini</string>
     <string name="forge_generate_eco_lite">Создать в Eco Lite ИИ</string>
-    <string name="forge_generate_offline">Создать офлайн (0 ₽)</string>
-    <string name="forge_instant_offline_btn">Офлайн-парсер (0 ₽ · экономит квоту ИИ)</string>
+    <string name="forge_generate_offline">Создать карточки офлайн</string>
+    <string name="forge_instant_offline_btn">Мгновенный офлайн-парсер (Экономит лимит ИИ)</string>
     <string name="forge_open_deck">Открыть колоду</string>
     <string name="forge_scan_another">Сканировать еще</string>
 
@@ -128,10 +128,10 @@
     <string name="ai_plan_title">План ИИ и свой ключ BYOK</string>
     <string name="ai_plan_eco_lite_title">Режим Eco Lite ИИ (квота ×3)</string>
     <string name="ai_plan_offline_title">Предпочитать офлайн-парсер</string>
-    <string name="ai_plan_claim_grace">Получить +3 бонусных кредита на сегодня</string>
+    <string name="ai_plan_claim_grace">Получить +3 дневных доп. кредита</string>
     <string name="ai_plan_byok_title">Использовать свой ключ Gemini API (BYOK)</string>
     <string name="ai_plan_test_save">Проверить и сохранить</string>
-    <string name="ai_plan_get_key">Получить ключ</string>
+    <string name="ai_plan_get_key">Получить API-ключ</string>
     <string name="ai_plan_remove_key">Удалить</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -336,9 +336,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI активен — используется лёгкий быстрый режим для экономии кредитов.</string>
     <string name="quota_recovery_subtitle">В середине учёбы? Выберите быстрый способ продолжить без потерь:</string>
-    <string name="quota_recovery_claim_grace">Получить +3 бонусных кредита (1× в день)</string>
+    <string name="quota_recovery_claim_grace">Получить +3 доп. кредита (1× в день)</string>
     <string name="quota_recovery_retry_eco">Повторить с Eco Lite AI (Быстро)</string>
-    <string name="quota_recovery_connect_byok">Подключить свой ключ BYOK (Без лимита)</string>
+    <string name="quota_recovery_connect_byok">Подключить ключ BYOK (Безлимит)</string>
     <string name="sm2_next_review_pill">SM-2 · След. повтор %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">ЧЕРЕЗ 10М</string>
 
@@ -386,14 +386,14 @@
     <string name="auth_err_unable_launch">Не удалось запустить вход через Google в этом контексте.</string>
     <string name="auth_err_unexpected_credential">Получен неожиданный тип учётных данных.</string>
     <string name="auth_err_sign_in_failed">Не удалось войти. Вы всегда можете продолжить офлайн.</string>
-    <string name="ai_tier_offline">Офлайн-режим за $0</string>
+    <string name="ai_tier_offline">Локальный офлайн-режим</string>
     <string name="ai_tier_byok">BYOK Безлимит (ваш ключ)</string>
     <string name="ai_tier_eco_lite">Eco Lite ИИ (квота ×3)</string>
-    <string name="ai_tier_smart_free">План Smart Free</string>
+    <string name="ai_tier_smart_free">Стандартный дневной план</string>
     <string name="ai_quota_resets_hm">Сброс через %1$d ч %2$d мин</string>
     <string name="ai_quota_resets_m">Сброс через %1$d мин</string>
     <string name="ai_plan_badge_unlimited">БЕЗЛИМИТ</string>
-    <string name="ai_plan_badge_smart_free">SMART FREE</string>
+    <string name="ai_plan_badge_smart_free">СТАНДАРТ</string>
     <string name="ai_plan_value_receipt_title">ЧЕК ПОЛЬЗЫ ИИ ЗА СЕГОДНЯ</string>
     <string name="ai_plan_receipt_summary">%1$d кузниц • %2$d раундов квиза • %3$d проверок</string>
     <string name="ai_plan_receipt_grace_suffix">• +%1$d бонусных</string>
@@ -401,8 +401,8 @@
     <string name="ai_plan_meter_quiz">Раунды устного экзаменатора</string>
     <string name="ai_plan_meter_fact_check">Проверки фактов</string>
     <string name="ai_plan_eco_lite_desc">Использует сверхбыструю лёгкую модель Gemini Flash-Lite для экономии дневной квоты и снижения ограничений.</string>
-    <string name="ai_plan_offline_desc">Создавайте карточки локально из текста и голосовых лекций за $0 API — берегите квоту ИИ для фото доски.</string>
-    <string name="ai_plan_byok_desc">Подключите свой бесплатный ключ Gemini API для безлимитной генерации, Устного экзаменатора и проверки фактов через Google Поиск.</string>
+    <string name="ai_plan_offline_desc">Создавайте карточки локально на устройстве из текста и диктовки — экономит квоту ИИ для фото.</string>
+    <string name="ai_plan_byok_desc">Подключите свой ключ Gemini API для безлимитного создания карточек, устного экзаменатора и проверки в Google.</string>
     <string name="ai_plan_personal_key_active">Личный ключ активен</string>
     <string name="ai_plan_paste_key_label">Вставьте ключ Gemini API</string>
     <string name="ai_plan_cd_hide_key">Скрыть API-ключ</string>
@@ -463,14 +463,14 @@
     <string name="deck_add_option_plain">Вариант %1$s</string>
     <string name="forge_dictation_listening">Слушаю лекцию… продиктуйте определения, формулы или ключевые мысли.</string>
     <string name="forge_dictation_paused">Микрофон на паузе — нажмите «Диктовать» ещё раз, чтобы продолжить.</string>
-    <string name="forge_dictation_appended">Добавлен фрагмент лекции (распознавание на устройстве за $0).</string>
+    <string name="forge_dictation_appended">Фрагмент диктовки добавлен (распознавание на устройстве).</string>
     <string name="forge_dictation_unavailable">Распознавание речи на устройстве недоступно.</string>
     <string name="forge_dictation_mic_error">Сейчас не удалось запустить микрофон.</string>
     <string name="forge_dictation_permission_denied">Доступ к микрофону запрещён. Вы можете ввести или вставить текст ниже.</string>
-    <string name="forge_badge_offline">Офлайн ($0)</string>
+    <string name="forge_badge_offline">Офлайн-режим</string>
     <string name="forge_badge_byok">BYOK Безлимит</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · осталось %1$d</string>
-    <string name="forge_badge_free_ai_left">Бесплатный ИИ · осталось %1$d</string>
+    <string name="forge_badge_free_ai_left">Дневной ИИ · осталось %1$d</string>
     <string name="forge_feature_label">ИИ-кузница</string>
     <string name="forge_saving_deck">Сохранение колоды в Room SQLite и Firestore…</string>
     <string name="forge_saved_count_title">Создано карточек: %1$d!</string>
@@ -482,13 +482,13 @@
     <string name="forge_save_new_deck_btn">Сохранить новую колоду (%1$d)</string>
     <string name="forge_append_cards_btn">Добавить карточки (%1$d)</string>
     <string name="forge_quota_complete_headline">Дневной лимит стандартной ИИ-генерации исчерпан</string>
-    <string name="forge_quota_local_fallback_btn">Создать офлайн (локальный парсер за $0)</string>
+    <string name="forge_quota_local_fallback_btn">Создать карточки офлайн (Локальный парсер)</string>
     <string name="forge_cd_selected_snapshot">Выбранный снимок конспекта</string>
     <string name="forge_cd_remove_photo">Удалить фото</string>
     <string name="forge_live_transcript">Расшифровка: «%1$s»</string>
     <string name="forge_notes_placeholder">Вставьте конспект, «Термин: Определение» или пары «В:/О:»…</string>
     <string name="forge_subject_placeholder">Курс или предмет (необязательно)</string>
-    <string name="forge_generating_offline">Локальный разбор конспекта ($0)…</string>
+    <string name="forge_generating_offline">Локальный разбор конспекта…</string>
     <string name="forge_generating_gemini">Gemini разбирает учебный материал…</string>
     <string name="forge_generating_sub">Преобразование формул, схем и ключевых понятий в тесты, пропуски и карточки объяснений.</string>
     <string name="forge_cd_remove_card">Удалить созданную карточку</string>
@@ -497,7 +497,7 @@
     <string name="match_blitz_gain_pts">+%1$d очк.</string>
     <string name="match_blitz_gain_pts_streak">+%1$d очк. (серия x%2$d!)</string>
     <string name="match_blitz_mismatch">Ошибка · штраф −2 с</string>
-    <string name="match_blitz_subtitle">%1$s · Офлайн-игра за $0</string>
+    <string name="match_blitz_subtitle">%1$s · Офлайн-игра для учёбы</string>
     <string name="match_blitz_need_cards_title">Нужно минимум 3 карточки</string>
     <string name="match_blitz_need_cards_body">Создайте или добавьте ещё несколько карточек, чтобы открыть Блиц на соответствия.</string>
     <string name="match_blitz_back_to_deck">Назад к колоде</string>
@@ -521,7 +521,7 @@
     <string name="quiz_cd_restart">Начать квиз заново</string>
     <string name="quiz_empty_body">Сначала сфотографируйте доску или вставьте конспект во вкладке «Создать».</string>
     <string name="quiz_feature_label">Облачный экзаменатор</string>
-    <string name="quiz_offline_coach_title">Офлайн-тренер активен (квота $0)</string>
+    <string name="quiz_offline_coach_title">Офлайн-тренажёр активен</string>
     <string name="quiz_offline_coach_sub">Мгновенная оценка на устройстве • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 облачных</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -556,7 +556,7 @@
     <string name="vm_synced_offline_reviews">Синхронизировано офлайн-повторений в Firestore: %1$d.</string>
     <string name="vm_all_cards_synced">Все карточки синхронизированы с облаком.</string>
     <string name="vm_sync_deferred">Синхронизация отложена — остаёмся в офлайн-режиме.</string>
-    <string name="vm_forge_quota_reached">Дневной лимит бесплатного ИИ исчерпан.</string>
+    <string name="vm_forge_quota_reached">Дневной лимит ИИ исчерпан.</string>
     <string name="vm_forge_timeout">Ответ Gemini занял больше 60 секунд. Попробуйте обрезать фото ближе или включить мгновенный офлайн-режим.</string>
     <string name="vm_forge_parse_error">Не удалось разобрать заметки в карточки.</string>
     <string name="vm_forge_keep_one_card">Оставьте хотя бы одну карточку перед сохранением.</string>
@@ -576,7 +576,7 @@
     <string name="vm_quiz_select_deck_first">Сначала выберите или создайте учебную колоду.</string>
     <string name="vm_quiz_timeout">Время ожидания Экзаменатора истекло. Нажмите «Повторить» или проверьте соединение.</string>
     <string name="vm_quiz_unavailable">Экзаменатор сейчас недоступен.</string>
-    <string name="vm_fact_check_quota_reached">Дневной лимит бесплатных проверок фактов исчерпан.</string>
+    <string name="vm_fact_check_quota_reached">Дневной лимит проверки фактов исчерпан.</string>
     <string name="vm_fact_check_timeout">Время проверки фактов истекло. Попробуйте ещё раз.</string>
     <string name="vm_fact_check_unavailable">Не удалось проверить эту карточку прямо сейчас.</string>
     <string name="vm_fact_check_updated_banner">Карточка обновлена подтверждённым ответом.</string>
@@ -584,10 +584,10 @@
     <string name="vm_byok_paste_first">Сначала вставьте ваш ключ Gemini API.</string>
     <string name="vm_byok_connected_banner">BYOK Безлимит надёжно подключён на устройстве.</string>
     <string name="vm_byok_validate_failed">Не удалось проверить этот API-ключ.</string>
-    <string name="vm_byok_removed_banner">Личный API-ключ удалён. Включён план Smart Free.</string>
-    <string name="vm_eco_lite_enabled">Eco Lite ИИ включён — лёгкая модель продлевает вашу бесплатную квоту в 3 раза.</string>
+    <string name="vm_byok_removed_banner">Личный API-ключ удалён. Включён Стандартный дневной план.</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI включён — лёгкая модель продлевает дневной лимит в 3 раза.</string>
     <string name="vm_eco_lite_disabled">Стандартный уровень ИИ восстановлен.</string>
-    <string name="vm_grace_added">На сегодня начислено +3 бонусных кредита! Продолжайте с того же места.</string>
+    <string name="vm_grace_added">Добавлено +3 доп. кредита на сегодня! Продолжайте с того же места.</string>
     <string name="vm_grace_already_claimed">Сегодняшние +3 бонусных кредита уже получены. Сброс в полночь.</string>
     <string name="vm_donation_reminders_off">Напоминания о поддержке отключены. Поддержать проект всегда можно в Настройках.</string>
     <string name="vm_fc_load_error">Не удалось загрузить сохранённые карточки.</string>

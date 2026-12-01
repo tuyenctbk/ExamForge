@@ -51,7 +51,7 @@ object OfflineNoteParser {
                             cardType = CardType.CONCEPT_EXPLAIN,
                             question = ensureQuestionMark(q),
                             answer = a,
-                            explanation = "Generated locally via ExamForge Offline Mode ($0 API cost).",
+                            explanation = "Generated locally via ExamForge Offline Mode.",
                             hint = buildWordHint(a),
                             options = emptyList(),
                             correctOptionIndex = -1

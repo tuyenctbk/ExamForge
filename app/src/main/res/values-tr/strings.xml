@@ -84,15 +84,15 @@
     <string name="forge_step_notes">2. Ders Sesi, Notlar ve Seçenekler</string>
     <string name="forge_camerax_scan">CameraX Tara</string>
     <string name="forge_gallery">Galeri</string>
-    <string name="forge_dictate_start">Dikte Et (₺0)</string>
+    <string name="forge_dictate_start">Dikte Et</string>
     <string name="forge_dictate_stop">Mikrofonu Durdur</string>
     <string name="forge_notes_label">Ders notları, S:/C: veya Terim: Tanım yapıştırın ya da dikte edin</string>
     <string name="forge_subject_label">Konu İpucu (isteğe bağlı)</string>
     <string name="forge_cards_count">Kartlar:</string>
     <string name="forge_generate_gemini">Gemini ile Kart Oluştur</string>
     <string name="forge_generate_eco_lite">Eco Lite AI ile Oluştur</string>
-    <string name="forge_generate_offline">Çevrimdışı Kart Oluştur (₺0)</string>
-    <string name="forge_instant_offline_btn">Anlık Çevrimdışı Ayrıştırıcı (₺0 · AI Kotasını Korur)</string>
+    <string name="forge_generate_offline">Kartları Çevrimdışı Oluştur</string>
+    <string name="forge_instant_offline_btn">Anlık Çevrimdışı Ayrıştırıcı (AI Kotasını Korur)</string>
     <string name="forge_open_deck">Desteyi Aç</string>
     <string name="forge_scan_another">Başka Tara</string>
 
@@ -128,10 +128,10 @@
     <string name="ai_plan_title">AI Kullanım Planı ve BYOK Anahtarı</string>
     <string name="ai_plan_eco_lite_title">Eco Lite AI Modu (3× Kota Tasarrufu)</string>
     <string name="ai_plan_offline_title">Çevrimdışı Anlık Ayrıştırıcıyı Tercih Et</string>
-    <string name="ai_plan_claim_grace">Bugün için +3 Ek Kredi Al</string>
+    <string name="ai_plan_claim_grace">+3 Günlük Ek Kredi Al</string>
     <string name="ai_plan_byok_title">Kendi Gemini API Anahtarını Kullan (BYOK)</string>
     <string name="ai_plan_test_save">Test Et ve Kaydet</string>
-    <string name="ai_plan_get_key">Anahtar Al</string>
+    <string name="ai_plan_get_key">API Anahtarı Al</string>
     <string name="ai_plan_remove_key">Kaldır</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -336,9 +336,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI aktif — kredilerinizi korumak için hızlı hafif katman kullanılıyor.</string>
     <string name="quota_recovery_subtitle">Çalışmanın ortasında mısınız? İlerleme kaybetmeden devam etmek için aşağıdan seçin:</string>
-    <string name="quota_recovery_claim_grace">+3 Bonus Kredi Al (Günde 1 Kez)</string>
+    <string name="quota_recovery_claim_grace">+3 Ek Kredi Al (Günde 1 Kez)</string>
     <string name="quota_recovery_retry_eco">Eco Lite AI ile Tekrar Dene (Hızlı)</string>
-    <string name="quota_recovery_connect_byok">Kendi BYOK Anahtarını Bağla (Sınırsız)</string>
+    <string name="quota_recovery_connect_byok">BYOK Anahtarı Bağla (Sınırsız)</string>
     <string name="sm2_next_review_pill">SM-2 · Sonraki tekrar %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">10 DK SONRA</string>
 
@@ -386,14 +386,14 @@
     <string name="auth_err_unable_launch">Bu bağlamda Google ile Giriş başlatılamıyor.</string>
     <string name="auth_err_unexpected_credential">Beklenmeyen kimlik bilgisi türü döndürüldü.</string>
     <string name="auth_err_sign_in_failed">Giriş başarısız oldu. İstediğiniz zaman Çevrimdışı Devam Et seçeneğini kullanabilirsiniz.</string>
-    <string name="ai_tier_offline">Çevrimdışı Sıfır Maliyet Modu</string>
+    <string name="ai_tier_offline">Yerel Çevrimdışı Mod</string>
     <string name="ai_tier_byok">BYOK Sınırsız (Kendi Anahtarınız)</string>
     <string name="ai_tier_eco_lite">Eco Lite AI (3× Kota)</string>
-    <string name="ai_tier_smart_free">Akıllı Ücretsiz Plan</string>
+    <string name="ai_tier_smart_free">Standart Günlük Plan</string>
     <string name="ai_quota_resets_hm">%1$ds %2$ddk içinde sıfırlanır</string>
     <string name="ai_quota_resets_m">%1$ddk içinde sıfırlanır</string>
     <string name="ai_plan_badge_unlimited">SINIRSIZ</string>
-    <string name="ai_plan_badge_smart_free">AKILLI ÜCRETSİZ</string>
+    <string name="ai_plan_badge_smart_free">STANDART</string>
     <string name="ai_plan_value_receipt_title">BUGÜNKÜ YAPAY ZEKA KULLANIM ÖZETİ</string>
     <string name="ai_plan_receipt_summary">%1$d Oluşturma • %2$d Sınav Turu • %3$d Doğrulama</string>
     <string name="ai_plan_receipt_grace_suffix">• +%1$d Ek Hak kaldı</string>
@@ -401,8 +401,8 @@
     <string name="ai_plan_meter_quiz">Sözlü Sınav Koçu Turları</string>
     <string name="ai_plan_meter_fact_check">Kart Doğrulamaları</string>
     <string name="ai_plan_eco_lite_desc">Günlük kotayı korumak ve hız sınırlarını azaltmak için ultra hızlı ve hafif Gemini Flash-Lite kullanır.</string>
-    <string name="ai_plan_offline_desc">$0 API maliyetiyle metin ve sesli derslerden yerel olarak kartlar oluşturun — yapay zeka kotasını tahta fotoğrafları için saklayın.</string>
-    <string name="ai_plan_byok_desc">Sınırsız Oluşturma, Sözlü Sınav Koçu ve canlı Google Arama doğrulama kaynakları için kendi ücretsiz Gemini API anahtarınızı bağlayın.</string>
+    <string name="ai_plan_offline_desc">Metin ve sesli notlardan cihazda yerel olarak kart oluşturarak AI kotasını tahta fotoğraflarına saklayın.</string>
+    <string name="ai_plan_byok_desc">Sınırsız kart üretimi, Sözlü Sınav Koçu ve canlı Google doğrulama kaynakları için kendi Gemini API anahtarınızı bağlayın.</string>
     <string name="ai_plan_personal_key_active">Kişisel Anahtar Etkin</string>
     <string name="ai_plan_paste_key_label">Gemini API Anahtarını Yapıştırın</string>
     <string name="ai_plan_cd_hide_key">API anahtarını gizle</string>
@@ -463,14 +463,14 @@
     <string name="deck_add_option_plain">Seçenek %1$s</string>
     <string name="forge_dictation_listening">Ders dinleniyor… tanımları, formülleri veya önemli noktaları söyleyin.</string>
     <string name="forge_dictation_paused">Ders mikrofonu duraklatıldı — devam etmek için Dikte Et\'e tekrar dokunun.</string>
-    <string name="forge_dictation_appended">Sesli ders kesiti eklendi ($0 cihaz içi konuşma).</string>
+    <string name="forge_dictation_appended">Dikte edilen ders notu eklendi (cihaz içi konuşma).</string>
     <string name="forge_dictation_unavailable">Bu cihazda cihaz içi konuşma tanıma kullanılamıyor.</string>
     <string name="forge_dictation_mic_error">Mikrofon şu anda başlatılamıyor.</string>
     <string name="forge_dictation_permission_denied">Mikrofon izni reddedildi. Yine de aşağıya not yazabilir veya yapıştırabilirsiniz.</string>
-    <string name="forge_badge_offline">Çevrimdışı ($0)</string>
+    <string name="forge_badge_offline">Çevrimdışı Mod</string>
     <string name="forge_badge_byok">BYOK Sınırsız</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · %1$d kaldı</string>
-    <string name="forge_badge_free_ai_left">Ücretsiz AI · %1$d kaldı</string>
+    <string name="forge_badge_free_ai_left">Günlük AI · %1$d kaldı</string>
     <string name="forge_feature_label">Yapay Zeka Oluşturma</string>
     <string name="forge_saving_deck">Deste Room SQLite ve Firestore\'a kaydediliyor…</string>
     <string name="forge_saved_count_title">%1$d Bilgi Kartı Oluşturuldu!</string>
@@ -482,13 +482,13 @@
     <string name="forge_save_new_deck_btn">Yeni Deste Kaydet (%1$d kart)</string>
     <string name="forge_append_cards_btn">%1$d Kart Ekle</string>
     <string name="forge_quota_complete_headline">Bugünkü standart yapay zeka oluşturma hakkınız doldu</string>
-    <string name="forge_quota_local_fallback_btn">Çevrimdışı Kart Oluştur ($0 Yerel Ayrıştırıcı)</string>
+    <string name="forge_quota_local_fallback_btn">Kartları Çevrimdışı Oluştur (Yerel Ayrıştırıcı)</string>
     <string name="forge_cd_selected_snapshot">Seçilen çalışma görüntüsü</string>
     <string name="forge_cd_remove_photo">Fotoğrafı kaldır</string>
     <string name="forge_live_transcript">Canlı döküm: \"%1$s\"</string>
     <string name="forge_notes_placeholder">Notları, Terim: Tanım veya S:/C: çiftlerini yapıştırın…</string>
     <string name="forge_subject_placeholder">Ders veya konu (isteğe bağlı)</string>
-    <string name="forge_generating_offline">Ders notları yerel olarak ayrıştırılıyor ($0)…</string>
+    <string name="forge_generating_offline">Ders notları cihazda ayrıştırılıyor…</string>
     <string name="forge_generating_gemini">Gemini çalışma materyalinizi ayrıştırıyor…</string>
     <string name="forge_generating_sub">Denklemler, diyagramlar ve temel kavramlar Çoktan Seçmeli, Boşluk Doldurma ve Kavram Açıklaması kartlarına çıkarılıyor.</string>
     <string name="forge_cd_remove_card">Oluşturulan kartı kaldır</string>
@@ -497,7 +497,7 @@
     <string name="match_blitz_gain_pts">+%1$d puan</string>
     <string name="match_blitz_gain_pts_streak">+%1$d puan (x%2$d seri!)</string>
     <string name="match_blitz_mismatch">Yanlış eşleşme · −2sn ceza</string>
-    <string name="match_blitz_subtitle">%1$s · Çevrimdışı $0 Çalışma Oyunu</string>
+    <string name="match_blitz_subtitle">%1$s · Çevrimdışı Çalışma Oyunu</string>
     <string name="match_blitz_need_cards_title">En az 3 bilgi kartı gerekli</string>
     <string name="match_blitz_need_cards_body">Hızlı Eşleştirme antrenmanını açmak için birkaç kart daha oluşturun veya ekleyin.</string>
     <string name="match_blitz_back_to_deck">Desteye Dön</string>
@@ -521,7 +521,7 @@
     <string name="quiz_cd_restart">Sınavı yeniden başlat</string>
     <string name="quiz_empty_body">Önce Oluştur sekmesinden bir tahta fotoğrafı çekin veya ders notları yapıştırın.</string>
     <string name="quiz_feature_label">Bulut Sınav Koçu</string>
-    <string name="quiz_offline_coach_title">Çevrimdışı Refleks Koçu Etkin ($0 Kota)</string>
+    <string name="quiz_offline_coach_title">Çevrimdışı Refleks Koçu Aktif</string>
     <string name="quiz_offline_coach_sub">Cihaz içi anında değerlendirme etkin • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 Bulut</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -556,7 +556,7 @@
     <string name="vm_synced_offline_reviews">%1$d çevrimdışı tekrar Firestore ile senkronize edildi.</string>
     <string name="vm_all_cards_synced">Tüm bilgi kartları bulutla senkronize.</string>
     <string name="vm_sync_deferred">Senkronizasyon ertelendi — çevrimdışı modda kalınıyor.</string>
-    <string name="vm_forge_quota_reached">Günlük ücretsiz yapay zeka sınırına ulaşıldı.</string>
+    <string name="vm_forge_quota_reached">Günlük AI limitine ulaşıldı.</string>
     <string name="vm_forge_timeout">Gemini 60 saniyeden uzun sürdü. Daha yakın bir kırpma veya Çevrimdışı Anlık Modu deneyin.</string>
     <string name="vm_forge_parse_error">Notlar bilgi kartlarına ayrıştırılamadı.</string>
     <string name="vm_forge_keep_one_card">Kaydetmeden önce en az bir bilgi kartı tutun.</string>
@@ -576,7 +576,7 @@
     <string name="vm_quiz_select_deck_first">Önce bir çalışma destesi seçin veya oluşturun.</string>
     <string name="vm_quiz_timeout">Sınav Koçu zaman aşımına uğradı. Tekrar dene\'ye dokunun veya bağlantınızı kontrol edin.</string>
     <string name="vm_quiz_unavailable">Sınav Koçu şu anda kullanılamıyor.</string>
-    <string name="vm_fact_check_quota_reached">Günlük ücretsiz Doğrulama kotasına ulaşıldı.</string>
+    <string name="vm_fact_check_quota_reached">Günlük doğrulama kotasına ulaşıldı.</string>
     <string name="vm_fact_check_timeout">Doğrulama zaman aşımına uğradı. Lütfen tekrar deneyin.</string>
     <string name="vm_fact_check_unavailable">Bu bilgi kartı şu anda doğrulanamıyor.</string>
     <string name="vm_fact_check_updated_banner">Bilgi kartı doğrulanmış cevapla güncellendi.</string>
@@ -584,10 +584,10 @@
     <string name="vm_byok_paste_first">Önce Gemini API anahtarınızı yapıştırın.</string>
     <string name="vm_byok_connected_banner">BYOK Sınırsız cihaza güvenli şekilde bağlandı.</string>
     <string name="vm_byok_validate_failed">Bu API anahtarı doğrulanamadı.</string>
-    <string name="vm_byok_removed_banner">Kişisel API anahtarı kaldırıldı. Akıllı Ücretsiz Plan\'a geçildi.</string>
-    <string name="vm_eco_lite_enabled">Eco Lite AI etkinleştirildi — hafif model ücretsiz kotanızı 3× daha uzun süre kullanmanızı sağlar.</string>
+    <string name="vm_byok_removed_banner">Kişisel API anahtarı kaldırıldı. Standart Günlük Plana geçildi.</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI etkin — hafif model günlük kotanızı 3× daha verimli kullanır.</string>
     <string name="vm_eco_lite_disabled">Standart yapay zeka katmanı geri yüklendi.</string>
-    <string name="vm_grace_added">Bugün için +3 Ücretsiz Ek Hak eklendi! Kaldığınız yerden devam edin.</string>
+    <string name="vm_grace_added">Bugün için +3 Ek Kredi eklendi! Kaldığınız yerden devam edin.</string>
     <string name="vm_grace_already_claimed">Bugünkü +3 Ek Hak zaten alındı. Gece yarısı sıfırlanır.</string>
     <string name="vm_donation_reminders_off">Bağış hatırlatıcıları kapatıldı. Destek seçenekleri Ayarlar\'da her zaman açıktır.</string>
     <string name="vm_fc_load_error">Kayıtlı bilgi kartları yüklenemedi.</string>

@@ -84,15 +84,15 @@
     <string name="forge_step_notes">2. लेक्चर ऑडियो, नोट्स और विकल्प</string>
     <string name="forge_camerax_scan">CameraX स्कैन</string>
     <string name="forge_gallery">गैलरी</string>
-    <string name="forge_dictate_start">डिक्टेट (₹0)</string>
+    <string name="forge_dictate_start">बोलकर लिखें</string>
     <string name="forge_dictate_stop">माइक रोकें</string>
     <string name="forge_notes_label">लेक्चर नोट्स, Q:/A: या शब्द: परिभाषा पेस्ट या बोलकर लिखें</string>
     <string name="forge_subject_label">विषय संकेत (वैकल्पिक)</string>
     <string name="forge_cards_count">कार्ड:</string>
     <string name="forge_generate_gemini">Gemini से फ़्लैशकार्ड बनाएं</string>
     <string name="forge_generate_eco_lite">Eco Lite AI से बनाएं</string>
-    <string name="forge_generate_offline">ऑफ़लाइन कार्ड बनाएं (₹0)</string>
-    <string name="forge_instant_offline_btn">त्वरित ऑफ़लाइन पार्सर (₹0 · AI कोटा बचाएं)</string>
+    <string name="forge_generate_offline">ऑफ़लाइन कार्ड बनाएँ</string>
+    <string name="forge_instant_offline_btn">इंस्टेंट ऑफ़लाइन पार्सर (AI कोटा बचाता है)</string>
     <string name="forge_open_deck">डेक खोलें</string>
     <string name="forge_scan_another">एक और स्कैन करें</string>
 
@@ -128,10 +128,10 @@
     <string name="ai_plan_title">AI उपयोग योजना और BYOK कुंजी</string>
     <string name="ai_plan_eco_lite_title">Eco Lite AI मोड (3× अधिक कोटा)</string>
     <string name="ai_plan_offline_title">ऑफ़लाइन त्वरित पार्सर को प्राथमिकता दें</string>
-    <string name="ai_plan_claim_grace">आज के +3 अतिरिक्त ग्रेस क्रेडिट लें</string>
+    <string name="ai_plan_claim_grace">+3 दैनिक अतिरिक्त क्रेडिट लें</string>
     <string name="ai_plan_byok_title">अपनी Gemini API कुंजी उपयोग करें (BYOK)</string>
     <string name="ai_plan_test_save">जांचें और सहेजें</string>
-    <string name="ai_plan_get_key">कुंजी प्राप्त करें</string>
+    <string name="ai_plan_get_key">API कुंजी प्राप्त करें</string>
     <string name="ai_plan_remove_key">हटाएं</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -336,9 +336,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI सक्रिय है — आपके शेष क्रेडिट बचाने के लिए हल्का मोड उपयोग में है।</string>
     <string name="quota_recovery_subtitle">पढ़ाई के बीच में हैं? प्रगति खोए बिना तुरंत जारी रखने का विकल्प चुनें:</string>
-    <string name="quota_recovery_claim_grace">+3 अतिरिक्त क्रेडिट पाएँ (दिन में एक बार)</string>
+    <string name="quota_recovery_claim_grace">+3 अतिरिक्त क्रेडिट लें (दिन में एक बार)</string>
     <string name="quota_recovery_retry_eco">Eco Lite AI से फिर प्रयास करें (तेज़ व हल्का)</string>
-    <string name="quota_recovery_connect_byok">अपनी BYOK कुंजी जोड़ें (असीमित)</string>
+    <string name="quota_recovery_connect_byok">BYOK कुंजी जोड़ें (असीमित)</string>
     <string name="sm2_next_review_pill">SM-2 · अगली समीक्षा %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">10 मि में</string>
 
@@ -386,14 +386,14 @@
     <string name="auth_err_unable_launch">इस संदर्भ से Google साइन-इन शुरू करने में असमर्थ।</string>
     <string name="auth_err_unexpected_credential">अनपेक्षित क्रेडेंशियल प्रकार प्राप्त हुआ।</string>
     <string name="auth_err_sign_in_failed">साइन-इन विफल रहा। आप कभी भी ऑफ़लाइन जारी रख सकते हैं।</string>
-    <string name="ai_tier_offline">ऑफ़लाइन शून्य-लागत मोड</string>
+    <string name="ai_tier_offline">ऑफ़लाइन लोकल मोड</string>
     <string name="ai_tier_byok">BYOK असीमित (आपकी कुंजी)</string>
     <string name="ai_tier_eco_lite">Eco Lite AI (3× कोटा)</string>
-    <string name="ai_tier_smart_free">स्मार्ट फ़्री प्लान</string>
+    <string name="ai_tier_smart_free">मानक दैनिक प्लान</string>
     <string name="ai_quota_resets_hm">%1$d घंटे %2$d मिनट में रीसेट होगा</string>
     <string name="ai_quota_resets_m">%1$d मिनट में रीसेट होगा</string>
     <string name="ai_plan_badge_unlimited">असीमित</string>
-    <string name="ai_plan_badge_smart_free">स्मार्ट फ़्री</string>
+    <string name="ai_plan_badge_smart_free">मानक</string>
     <string name="ai_plan_value_receipt_title">आज की AI मूल्य रसीद</string>
     <string name="ai_plan_receipt_summary">%1$d फ़ोर्ज • %2$d क्विज़ टर्न • %3$d तथ्य-जाँच</string>
     <string name="ai_plan_receipt_grace_suffix">• +%1$d ग्रेस शेष</string>
@@ -401,8 +401,8 @@
     <string name="ai_plan_meter_quiz">मौखिक क्विज़मास्टर टर्न</string>
     <string name="ai_plan_meter_fact_check">कार्ड तथ्य-जाँच</string>
     <string name="ai_plan_eco_lite_desc">दैनिक कोटा बचाने और दर सीमा कम करने के लिए अल्ट्रा-फ़ास्ट हल्के Gemini Flash-Lite का उपयोग करता है।</string>
-    <string name="ai_plan_offline_desc">$0 API लागत पर टेक्स्ट और वॉयस व्याख्यान से स्थानीय रूप से कार्ड बनाएं — व्हाइटबोर्ड फ़ोटो के लिए AI कोटा बचाएं।</string>
-    <string name="ai_plan_byok_desc">असीमित फ़ोर्ज, मौखिक क्विज़मास्टर और लाइव Google Search तथ्य-जाँच उद्धरण अनलॉक करने के लिए अपनी फ़्री-टियर Gemini API कुंजी जोड़ें।</string>
+    <string name="ai_plan_offline_desc">टेक्स्ट और वॉइस नोट्स से सीधे डिवाइस पर कार्ड बनाएँ — व्हाइटबोर्ड फ़ोटो के लिए AI कोटा बचाएँ।</string>
+    <string name="ai_plan_byok_desc">असीमित कार्ड निर्माण, मौखिक क्विज़मास्टर और Google सर्च सत्यापन के लिए अपनी Gemini API कुंजी जोड़ें।</string>
     <string name="ai_plan_personal_key_active">व्यक्तिगत कुंजी सक्रिय</string>
     <string name="ai_plan_paste_key_label">Gemini API कुंजी पेस्ट करें</string>
     <string name="ai_plan_cd_hide_key">API कुंजी छिपाएं</string>
@@ -463,14 +463,14 @@
     <string name="deck_add_option_plain">विकल्प %1$s</string>
     <string name="forge_dictation_listening">व्याख्यान सुना जा रहा है… परिभाषाएँ, सूत्र या मुख्य बिंदु बोलें।</string>
     <string name="forge_dictation_paused">व्याख्यान माइक रुका — जारी रखने के लिए फिर से डिक्टेट टैप करें।</string>
-    <string name="forge_dictation_appended">बोला गया व्याख्यान अंश जोड़ा गया ($0 ऑन-डिवाइस स्पीच)।</string>
+    <string name="forge_dictation_appended">बोला गया लेक्चर अंश जोड़ा गया (ऑन-डिवाइस वॉइस)।</string>
     <string name="forge_dictation_unavailable">इस डिवाइस पर ऑन-डिवाइस स्पीच पहचान उपलब्ध नहीं है।</string>
     <string name="forge_dictation_mic_error">अभी माइक्रोफ़ोन शुरू करने में असमर्थ।</string>
     <string name="forge_dictation_permission_denied">माइक्रोफ़ोन अनुमति अस्वीकृत। आप नीचे नोट्स टाइप या पेस्ट कर सकते हैं।</string>
-    <string name="forge_badge_offline">ऑफ़लाइन ($0)</string>
+    <string name="forge_badge_offline">ऑफ़लाइन मोड</string>
     <string name="forge_badge_byok">BYOK असीमित</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · %1$d शेष</string>
-    <string name="forge_badge_free_ai_left">फ़्री AI · %1$d शेष</string>
+    <string name="forge_badge_free_ai_left">दैनिक AI · %1$d शेष</string>
     <string name="forge_feature_label">AI फ़ोर्ज</string>
     <string name="forge_saving_deck">Room SQLite और Firestore में डेक सहेजा जा रहा है…</string>
     <string name="forge_saved_count_title">%1$d फ़्लैशकार्ड तैयार!</string>
@@ -482,13 +482,13 @@
     <string name="forge_save_new_deck_btn">नया डेक सहेजें (%1$d कार्ड)</string>
     <string name="forge_append_cards_btn">%1$d कार्ड जोड़ें</string>
     <string name="forge_quota_complete_headline">आज का मानक AI फ़ोर्ज कोटा पूरा हो गया है</string>
-    <string name="forge_quota_local_fallback_btn">ऑफ़लाइन कार्ड बनाएं ($0 स्थानीय पार्सर)</string>
+    <string name="forge_quota_local_fallback_btn">ऑफ़लाइन कार्ड बनाएँ (लोकल पार्सर)</string>
     <string name="forge_cd_selected_snapshot">चयनित अध्ययन स्नैपशॉट</string>
     <string name="forge_cd_remove_photo">फ़ोटो हटाएं</string>
     <string name="forge_live_transcript">लाइव ट्रांसक्रिप्ट: \"%1$s\"</string>
     <string name="forge_notes_placeholder">नोट्स, शब्द: परिभाषा, या प्रश्न:/उत्तर: जोड़े पेस्ट करें…</string>
     <string name="forge_subject_placeholder">कोर्स या विषय (वैकल्पिक)</string>
-    <string name="forge_generating_offline">अध्ययन नोट्स स्थानीय रूप से पार्स हो रहे हैं ($0)…</string>
+    <string name="forge_generating_offline">नोट्स स्थानीय रूप से प्रोसेस हो रहे हैं…</string>
     <string name="forge_generating_gemini">Gemini आपकी अध्ययन सामग्री का विश्लेषण कर रहा है…</string>
     <string name="forge_generating_sub">समीकरण, चित्र और मुख्य अवधारणाएँ बहुविकल्पीय, रिक्त स्थान और अवधारणा व्याख्या कार्ड में बदली जा रही हैं।</string>
     <string name="forge_cd_remove_card">तैयार कार्ड हटाएं</string>
@@ -497,7 +497,7 @@
     <string name="match_blitz_gain_pts">+%1$d अंक</string>
     <string name="match_blitz_gain_pts_streak">+%1$d अंक (x%2$d स्ट्रीक!)</string>
     <string name="match_blitz_mismatch">मेल नहीं खाया · −2 सेकंड दंड</string>
-    <string name="match_blitz_subtitle">%1$s · ऑफ़लाइन $0 अध्ययन गेम</string>
+    <string name="match_blitz_subtitle">%1$s · ऑफ़लाइन अध्ययन गेम</string>
     <string name="match_blitz_need_cards_title">कम से कम 3 फ़्लैशकार्ड आवश्यक हैं</string>
     <string name="match_blitz_need_cards_body">मैच ब्लिट्ज़ स्पीड ट्रेनिंग अनलॉक करने के लिए कुछ और कार्ड बनाएं या जोड़ें।</string>
     <string name="match_blitz_back_to_deck">डेक पर वापस</string>
@@ -521,7 +521,7 @@
     <string name="quiz_cd_restart">क्विज़ फिर से शुरू करें</string>
     <string name="quiz_empty_body">पहले बनाएं टैब में व्हाइटबोर्ड का फ़ोटो लें या व्याख्यान नोट्स पेस्ट करें।</string>
     <string name="quiz_feature_label">क्लाउड क्विज़मास्टर</string>
-    <string name="quiz_offline_coach_title">ऑफ़लाइन रिफ़्लेक्स कोच सक्रिय ($0 कोटा)</string>
+    <string name="quiz_offline_coach_title">ऑफ़लाइन रिफ़्लेक्स कोच सक्रिय</string>
     <string name="quiz_offline_coach_sub">तुरंत ऑन-डिवाइस ग्रेडिंग सक्रिय • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 क्लाउड</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -556,7 +556,7 @@
     <string name="vm_synced_offline_reviews">%1$d ऑफ़लाइन पुनरावृत्ति(याँ) Firestore पर सिंक की गईं।</string>
     <string name="vm_all_cards_synced">सभी फ़्लैशकार्ड क्लाउड से सिंक हैं।</string>
     <string name="vm_sync_deferred">सिंक स्थगित — ऑफ़लाइन मोड में जारी है।</string>
-    <string name="vm_forge_quota_reached">दैनिक फ़्री AI सीमा पूरी हो गई।</string>
+    <string name="vm_forge_quota_reached">दैनिक AI सीमा पूरी हो गई।</string>
     <string name="vm_forge_timeout">Gemini को 60 सेकंड से अधिक समय लगा। पास से क्रॉप करें या ऑफ़लाइन इंस्टेंट मोड आज़माएं।</string>
     <string name="vm_forge_parse_error">नोट्स को फ़्लैशकार्ड में नहीं बदला जा सका।</string>
     <string name="vm_forge_keep_one_card">सहेजने से पहले कम से कम एक फ़्लैशकार्ड रखें।</string>
@@ -576,7 +576,7 @@
     <string name="vm_quiz_select_deck_first">पहले कोई अध्ययन डेक चुनें या बनाएं।</string>
     <string name="vm_quiz_timeout">क्विज़मास्टर का समय समाप्त हो गया। पुनः प्रयास करें या कनेक्शन जाँचें।</string>
     <string name="vm_quiz_unavailable">क्विज़मास्टर अभी उपलब्ध नहीं है।</string>
-    <string name="vm_fact_check_quota_reached">दैनिक फ़्री तथ्य-जाँच कोटा पूरा हो गया।</string>
+    <string name="vm_fact_check_quota_reached">दैनिक तथ्य-जाँच कोटा पूरा हो गया।</string>
     <string name="vm_fact_check_timeout">तथ्य-जाँच का समय समाप्त हो गया। कृपया पुनः प्रयास करें।</string>
     <string name="vm_fact_check_unavailable">अभी इस फ़्लैशकार्ड को सत्यापित करने में असमर्थ।</string>
     <string name="vm_fact_check_updated_banner">सत्यापित उत्तर के साथ फ़्लैशकार्ड अपडेट किया गया।</string>
@@ -584,10 +584,10 @@
     <string name="vm_byok_paste_first">पहले अपनी Gemini API कुंजी पेस्ट करें।</string>
     <string name="vm_byok_connected_banner">BYOK असीमित डिवाइस पर सुरक्षित रूप से कनेक्ट हो गया।</string>
     <string name="vm_byok_validate_failed">इस API कुंजी को सत्यापित नहीं किया जा सका।</string>
-    <string name="vm_byok_removed_banner">व्यक्तिगत API कुंजी हटाई गई। स्मार्ट फ़्री प्लान पर स्विच किया गया।</string>
-    <string name="vm_eco_lite_enabled">Eco Lite AI सक्रिय — हल्का मॉडल आपका फ़्री कोटा 3× आगे बढ़ाता है।</string>
+    <string name="vm_byok_removed_banner">व्यक्तिगत API कुंजी हटाई गई। मानक दैनिक प्लान पर स्विच किया गया।</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI चालू — हल्का मॉडल आपके दैनिक कोटे को 3× बढ़ाता है।</string>
     <string name="vm_eco_lite_disabled">मानक AI स्तर बहाल किया गया।</string>
-    <string name="vm_grace_added">आज के लिए +3 फ़्री ग्रेस क्रेडिट जोड़े गए! जहाँ छोड़ा था वहीं से जारी रखें।</string>
+    <string name="vm_grace_added">आज के लिए +3 अतिरिक्त क्रेडिट जोड़े गए! वहीं से जारी रखें।</string>
     <string name="vm_grace_already_claimed">आज के +3 ग्रेस क्रेडिट पहले ही लिए जा चुके हैं। आधी रात को रीसेट होगा।</string>
     <string name="vm_donation_reminders_off">दान अनुस्मारक बंद कर दिए गए। सहायता विकल्प सेटिंग्स में कभी भी उपलब्ध हैं।</string>
     <string name="vm_fc_load_error">सहेजे गए फ़्लैशकार्ड लोड करने में असमर्थ।</string>

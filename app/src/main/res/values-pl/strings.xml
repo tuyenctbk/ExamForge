@@ -84,15 +84,15 @@
     <string name="forge_step_notes">2. Dyktowanie, notatki i opcje</string>
     <string name="forge_camerax_scan">Skan CameraX</string>
     <string name="forge_gallery">Galeria</string>
-    <string name="forge_dictate_start">Dyktuj (0 zł)</string>
+    <string name="forge_dictate_start">Dyktuj</string>
     <string name="forge_dictate_stop">Zatrzymaj mikrofon</string>
     <string name="forge_notes_label">Wklej lub podyktuj notatki, Q:/A: albo Pojęcie: Definicja</string>
     <string name="forge_subject_label">Przedmiot (opcjonalnie)</string>
     <string name="forge_cards_count">Karty:</string>
     <string name="forge_generate_gemini">Generuj fiszki z Gemini</string>
     <string name="forge_generate_eco_lite">Generuj w Eco Lite AI</string>
-    <string name="forge_generate_offline">Twórz fiszki offline (0 zł)</string>
-    <string name="forge_instant_offline_btn">Natychmiastowy parser offline (0 zł · oszczędza limit AI)</string>
+    <string name="forge_generate_offline">Utwórz fiszki offline</string>
+    <string name="forge_instant_offline_btn">Natychmiastowy parser offline (Oszczędza limit AI)</string>
     <string name="forge_open_deck">Otwórz talię</string>
     <string name="forge_scan_another">Skanuj kolejne</string>
 
@@ -128,10 +128,10 @@
     <string name="ai_plan_title">Plan AI i własny klucz BYOK</string>
     <string name="ai_plan_eco_lite_title">Tryb Eco Lite AI (3× dłuższy limit)</string>
     <string name="ai_plan_offline_title">Preferuj szybki parser offline</string>
-    <string name="ai_plan_claim_grace">Odbierz +3 dodatkowe kredyty na dziś</string>
+    <string name="ai_plan_claim_grace">Odbierz +3 dzienne kredyty zapasowe</string>
     <string name="ai_plan_byok_title">Użyj własnego klucza Gemini API (BYOK)</string>
     <string name="ai_plan_test_save">Testuj i zapisz</string>
-    <string name="ai_plan_get_key">Uzyskaj klucz</string>
+    <string name="ai_plan_get_key">Uzyskaj klucz API</string>
     <string name="ai_plan_remove_key">Usuń</string>
 
     <!-- Smart Auto-Popups: Update, Rate App, Share App -->
@@ -323,7 +323,7 @@
     <string name="fact_check_verifying_body">Sprawdzanie \"%1$s\" pod kątem poprawności i źródeł.</string>
     <string name="fact_check_quota_title">Osiągnięto dzienny limit weryfikacji</string>
     <string name="fact_check_error_title">Weryfikacja niedostępna</string>
-    <string name="fact_check_add_byok">Dodaj własny klucz BYOK</string>
+    <string name="fact_check_add_byok">Dodaj klucz BYOK</string>
     <string name="fact_check_ok">OK</string>
     <string name="fact_check_later">Później</string>
     <string name="fact_check_suggested_answer">SUGEROWANA ZWERYFIKOWANA ODPOWIEDŹ</string>
@@ -336,9 +336,9 @@
     <string name="quota_nudge_eco_btn">Eco Lite</string>
     <string name="quota_nudge_eco_active">Eco Lite AI aktywny — używa lekkiego trybu oszczędzającego kredyty.</string>
     <string name="quota_recovery_subtitle">W trakcie nauki? Wybierz szybką opcję poniżej, aby nie stracić postępów:</string>
-    <string name="quota_recovery_claim_grace">Odbierz +3 bonusowe kredyty (1× dziennie)</string>
+    <string name="quota_recovery_claim_grace">Odbierz +3 kredyty zapasowe (1× dziennie)</string>
     <string name="quota_recovery_retry_eco">Ponów z Eco Lite AI (Szybko i lekko)</string>
-    <string name="quota_recovery_connect_byok">Połącz własny klucz BYOK (Bez limitu)</string>
+    <string name="quota_recovery_connect_byok">Połącz klucz BYOK (Bez limitu)</string>
     <string name="sm2_next_review_pill">SM-2 · Następna powtórka %1$s (%2$s) · EF %3$s</string>
     <string name="deck_card_in_ten_min">ZA 10 MIN</string>
 
@@ -386,14 +386,14 @@
     <string name="auth_err_unable_launch">Nie można uruchomić logowania Google w tym kontekście.</string>
     <string name="auth_err_unexpected_credential">Zwrócono nieoczekiwany typ danych logowania.</string>
     <string name="auth_err_sign_in_failed">Logowanie nie powiodło się. Zawsze możesz wybrać „Kontynuuj offline”.</string>
-    <string name="ai_tier_offline">Tryb offline (koszt $0)</string>
+    <string name="ai_tier_offline">Lokalny tryb offline</string>
     <string name="ai_tier_byok">BYOK bez limitu (Twój klucz)</string>
     <string name="ai_tier_eco_lite">Eco Lite AI (3× limit)</string>
-    <string name="ai_tier_smart_free">Plan Smart Free</string>
+    <string name="ai_tier_smart_free">Standardowy plan dzienny</string>
     <string name="ai_quota_resets_hm">Reset za %1$dh %2$dm</string>
     <string name="ai_quota_resets_m">Reset za %1$dm</string>
     <string name="ai_plan_badge_unlimited">BEZ LIMITU</string>
-    <string name="ai_plan_badge_smart_free">SMART FREE</string>
+    <string name="ai_plan_badge_smart_free">STANDARD</string>
     <string name="ai_plan_value_receipt_title">DZISIEJSZE UŻYCIE AI</string>
     <string name="ai_plan_receipt_summary">%1$d kuźni • %2$d tur quizu • %3$d weryfikacji</string>
     <string name="ai_plan_receipt_grace_suffix">• +%1$d zapasowych</string>
@@ -401,8 +401,8 @@
     <string name="ai_plan_meter_quiz">Tury Egzaminatora Ustnego</string>
     <string name="ai_plan_meter_fact_check">Weryfikacje faktów fiszek</string>
     <string name="ai_plan_eco_lite_desc">Używa ultraszybkiego, lekkiego modelu Gemini Flash-Lite, aby oszczędzać dzienny limit.</string>
-    <string name="ai_plan_offline_desc">Twórz fiszki lokalnie z tekstu i dyktowania przy koszcie API $0 — zachowaj limit AI na zdjęcia tablicy.</string>
-    <string name="ai_plan_byok_desc">Podłącz własny darmowy klucz Gemini API, aby odblokować nielimitowane kuźnie, Egzaminatora Ustnego i weryfikację faktów przez Google Search.</string>
+    <string name="ai_plan_offline_desc">Twórz fiszki lokalnie na urządzeniu z tekstu i dyktowania, oszczędzając limit AI na zdjęcia tablic.</string>
+    <string name="ai_plan_byok_desc">Podłącz własny klucz Gemini API, aby odblokować nielimitowane tworzenie, Egzaminatora Ustnego i weryfikację Google.</string>
     <string name="ai_plan_personal_key_active">Klucz osobisty aktywny</string>
     <string name="ai_plan_paste_key_label">Wklej klucz Gemini API</string>
     <string name="ai_plan_cd_hide_key">Ukryj klucz API</string>
@@ -463,14 +463,14 @@
     <string name="deck_add_option_plain">Opcja %1$s</string>
     <string name="forge_dictation_listening">Słuchanie wykładu… dyktuj definicje, wzory lub kluczowe punkty.</string>
     <string name="forge_dictation_paused">Mikrofon wstrzymany — kliknij Dyktuj ponownie, aby kontynuować.</string>
-    <string name="forge_dictation_appended">Dodano fragment wykładu (rozpoznawanie mowy offline za $0).</string>
+    <string name="forge_dictation_appended">Dodano podyktowany fragment (rozpoznawanie na urządzeniu).</string>
     <string name="forge_dictation_unavailable">Rozpoznawanie mowy na urządzeniu jest niedostępne.</string>
     <string name="forge_dictation_mic_error">Nie można teraz uruchomić mikrofonu.</string>
     <string name="forge_dictation_permission_denied">Brak dostępu do mikrofonu. Możesz wpisać lub wkleić notatki poniżej.</string>
-    <string name="forge_badge_offline">Offline ($0)</string>
+    <string name="forge_badge_offline">Tryb offline</string>
     <string name="forge_badge_byok">BYOK bez limitu</string>
     <string name="forge_badge_eco_lite_left">Eco Lite · zostało %1$d</string>
-    <string name="forge_badge_free_ai_left">Darmowe AI · zostało %1$d</string>
+    <string name="forge_badge_free_ai_left">Dzienne AI · zostało %1$d</string>
     <string name="forge_feature_label">Kuźnia AI</string>
     <string name="forge_saving_deck">Zapisywanie talii w Room SQLite i Firestore…</string>
     <string name="forge_saved_count_title">Utworzono %1$d fiszek!</string>
@@ -482,13 +482,13 @@
     <string name="forge_save_new_deck_btn">Zapisz nową talię (%1$d fiszek)</string>
     <string name="forge_append_cards_btn">Dodaj %1$d fiszek</string>
     <string name="forge_quota_complete_headline">Dzisiejszy standardowy limit Kuźni AI został wykorzystany</string>
-    <string name="forge_quota_local_fallback_btn">Twórz fiszki offline (lokalny parser $0)</string>
+    <string name="forge_quota_local_fallback_btn">Utwórz fiszki offline (Parser lokalny)</string>
     <string name="forge_cd_selected_snapshot">Wybrane zdjęcie notatek</string>
     <string name="forge_cd_remove_photo">Usuń zdjęcie</string>
     <string name="forge_live_transcript">Transkrypcja na żywo: „%1$s”</string>
     <string name="forge_notes_placeholder">Wklej notatki, Pojęcie: Definicja lub pary P:/O:…</string>
     <string name="forge_subject_placeholder">Kurs lub przedmiot (opcjonalnie)</string>
-    <string name="forge_generating_offline">Lokalne przetwarzanie notatek ($0)…</string>
+    <string name="forge_generating_offline">Lokalne przetwarzanie notatek…</string>
     <string name="forge_generating_gemini">Gemini analizuje Twoje materiały…</string>
     <string name="forge_generating_sub">Wyodrębnianie równań, schematów i kluczowych pojęć do pytań testowych, luk i wyjaśnień.</string>
     <string name="forge_cd_remove_card">Usuń wygenerowaną fiszkę</string>
@@ -497,7 +497,7 @@
     <string name="match_blitz_gain_pts">+%1$d pkt</string>
     <string name="match_blitz_gain_pts_streak">+%1$d pkt (seria x%2$d!)</string>
     <string name="match_blitz_mismatch">Błąd · −2s kary</string>
-    <string name="match_blitz_subtitle">%1$s · Gra edukacyjna offline $0</string>
+    <string name="match_blitz_subtitle">%1$s · Gra edukacyjna offline</string>
     <string name="match_blitz_need_cards_title">Potrzeba co najmniej 3 fiszek</string>
     <string name="match_blitz_need_cards_body">Wygeneruj lub dodaj więcej fiszek, aby odblokować Szybkie dopasowanie.</string>
     <string name="match_blitz_back_to_deck">Powrót do talii</string>
@@ -521,7 +521,7 @@
     <string name="quiz_cd_restart">Zacznij egzamin od nowa</string>
     <string name="quiz_empty_body">Najpierw zrób zdjęcie tablicy lub wklej notatki w zakładce Twórz.</string>
     <string name="quiz_feature_label">Egzaminator w chmurze</string>
-    <string name="quiz_offline_coach_title">Aktywny trener offline (limit $0)</string>
+    <string name="quiz_offline_coach_title">Trener offline aktywny</string>
     <string name="quiz_offline_coach_sub">Natychmiastowa ocena na urządzeniu • %1$s</string>
     <string name="quiz_plus_three_cloud">+3 w chmurze</string>
     <string name="quiz_byok_short">BYOK</string>
@@ -556,7 +556,7 @@
     <string name="vm_synced_offline_reviews">Zsynchronizowano %1$d powtórek offline z Firestore.</string>
     <string name="vm_all_cards_synced">Wszystkie fiszki są zsynchronizowane z chmurą.</string>
     <string name="vm_sync_deferred">Synchronizacja odłożona — pozostajesz w trybie offline.</string>
-    <string name="vm_forge_quota_reached">Osiągnięto dzienny limit darmowego AI.</string>
+    <string name="vm_forge_quota_reached">Osiągnięto dzienny limit AI.</string>
     <string name="vm_forge_timeout">Analiza Gemini trwała ponad 60 sekund. Przytnij zdjęcie ciaśniej lub użyj trybu offline.</string>
     <string name="vm_forge_parse_error">Nie udało się przetworzyć notatek na fiszki.</string>
     <string name="vm_forge_keep_one_card">Zachowaj co najmniej jedną fiszkę przed zapisaniem.</string>
@@ -576,7 +576,7 @@
     <string name="vm_quiz_select_deck_first">Najpierw wybierz lub utwórz talię.</string>
     <string name="vm_quiz_timeout">Upłynął czas oczekiwania na Egzaminatora. Spróbuj ponownie lub sprawdź połączenie.</string>
     <string name="vm_quiz_unavailable">Egzaminator jest teraz niedostępny.</string>
-    <string name="vm_fact_check_quota_reached">Osiągnięto dzienny darmowy limit weryfikacji faktów.</string>
+    <string name="vm_fact_check_quota_reached">Osiągnięto dzienny limit weryfikacji.</string>
     <string name="vm_fact_check_timeout">Przekroczono czas weryfikacji faktów. Spróbuj ponownie.</string>
     <string name="vm_fact_check_unavailable">Nie można teraz zweryfikować tej fiszki.</string>
     <string name="vm_fact_check_updated_banner">Zaktualizowano fiszkę o zweryfikowaną odpowiedź.</string>
@@ -584,10 +584,10 @@
     <string name="vm_byok_paste_first">Najpierw wklej swój klucz Gemini API.</string>
     <string name="vm_byok_connected_banner">BYOK bez limitu bezpiecznie połączony na urządzeniu.</string>
     <string name="vm_byok_validate_failed">Nie udało się zweryfikować tego klucza API.</string>
-    <string name="vm_byok_removed_banner">Usunięto klucz osobisty. Przełączono na plan Smart Free.</string>
-    <string name="vm_eco_lite_enabled">Włączono Eco Lite AI — lekki model wydłuża darmowy limit 3×.</string>
+    <string name="vm_byok_removed_banner">Usunięto osobisty klucz API. Przełączono na Standardowy plan dzienny.</string>
+    <string name="vm_eco_lite_enabled">Eco Lite AI włączony — lekki model wydłuża dzienny limit 3×.</string>
     <string name="vm_eco_lite_disabled">Przywrócono standardowy poziom AI.</string>
-    <string name="vm_grace_added">Dodano +3 darmowe kredyty zapasowe na dziś! Kontynuuj naukę.</string>
+    <string name="vm_grace_added">Dodano +3 kredyty zapasowe na dziś! Kontynuuj naukę.</string>
     <string name="vm_grace_already_claimed">Dzisiejsze +3 kredyty zapasowe zostały już odebrane. Reset o północy.</string>
     <string name="vm_donation_reminders_off">Wyłączono przypomnienia o wsparciu. Możesz wesprzeć nas w dowolnym momencie w Ustawieniach.</string>
     <string name="vm_fc_load_error">Nie można wczytać zapisanych fiszek.</string>

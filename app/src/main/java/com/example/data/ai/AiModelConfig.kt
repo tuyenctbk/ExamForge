@@ -153,7 +153,7 @@ object LocalQuizmasterFallback {
 
         if (history.isEmpty() || normalized.startsWith("start ") || normalized.contains("quiz me")) {
             val firstCard = cards.first()
-            return "Offline Reflex Coach active ($0 quota) for \"$deckTitle\". " +
+            return "Offline Reflex Coach active for \"$deckTitle\". " +
                 "Question 1 of ${cards.size}: ${firstCard.question}"
         }
 
