@@ -276,6 +276,14 @@ class ExamForgeViewModel(
     init {
         viewModelScope.launch {
             preferencesRepository.setActiveUserId(currentUserId)
+            // Migrate any offline guest decks/cards BEFORE starting cloud snapshot listeners
+            // so newly signed-in users keep their offline work and sync it to Firestore.
+            if (currentUserId != StudyRepository.LOCAL_GUEST_USER_ID) {
+                val (movedDecks, movedCards) = studyRepository.migrateGuestDataToCloudUser(currentUserId)
+                if (movedDecks > 0 || movedCards > 0) {
+                    runCatching { studyRepository.flushPendingOfflineReviews(currentUserId) }
+                }
+            }
             studyRepository.ensureUserProfile(currentUserId, initialDisplayName)
             // Log app session start (explicitly never triggers a Rate/Share popup at app launch)
             eventTracker.logEvent(
@@ -283,9 +291,9 @@ class ExamForgeViewModel(
                 detail = "v${BuildConfig.VERSION_NAME}",
                 value = BuildConfig.VERSION_CODE
             )
+            startCloudSyncListeners()
+            observeConnectivityForFlush()
         }
-        startCloudSyncListeners()
-        observeConnectivityForFlush()
         donationBillingManager.startConnectionAndLoad()
     }
 
@@ -945,7 +953,7 @@ class ExamForgeViewModel(
             val prevBest = matchBlitzBestScore.value
             preferencesRepository.saveMatchBlitzBestScore(score)
             eventTracker.logEvent(AppEventType.MATCH_BLITZ_COMPLETED, detail = "score=$score", value = score)
-            if (score >= 400 || (score > prevBest && score > 0)) {
+            if (score >= 800 && score > prevBest) {
                 maybeEvaluateAutoPopup(PopupTriggerMoment.MATCH_BLITZ_HIGH_SCORE)
             }
         }

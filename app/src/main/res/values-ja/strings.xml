@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">イベントログを表示 (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">イベントログを隠す</string>
     <string name="settings_telemetry_summary">セッション: %1$d · 利用日数: %2$d · 活用スコア: %3$d</string>
-    <string name="settings_telemetry_guardrails">通知ルール: 起動時は非表示 · 1セッション最大1回 · 72時間間隔 · エラー後24時間抑制</string>
+    <string name="settings_telemetry_guardrails">通知ルール: 起動時は非表示 · 1セッション最大1回 · 21日間隔 · エラー後72時間抑制</string>
     <string name="settings_update_up_to_date">最新バージョン (%1$s) を使用中です。</string>
     <string name="privacy_policy_title">ExamForge プライバシーポリシー</string>
     <string name="common_close">閉じる</string>

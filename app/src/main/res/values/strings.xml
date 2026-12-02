@@ -178,7 +178,7 @@
     <string name="settings_telemetry_toggle_show">Show Event Log (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Hide Event Log</string>
     <string name="settings_telemetry_summary">Sessions: %1$d · Active Days: %2$d · Engagement Score: %3$d</string>
-    <string name="settings_telemetry_guardrails">Auto-popup guardrails: Never on app start · Max 1/session · 72h global cooldown · 24h error-free window</string>
+    <string name="settings_telemetry_guardrails">Auto-popup guardrails: Never on app start · Max 1/session · 21d global cooldown · 72h error-free window</string>
     <string name="settings_update_up_to_date">You are on the latest version (%1$s).</string>
     <string name="privacy_policy_title">ExamForge Privacy Policy</string>
     <string name="common_close">Close</string>

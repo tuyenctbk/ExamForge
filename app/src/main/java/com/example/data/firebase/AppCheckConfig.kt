@@ -4,10 +4,12 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.example.BuildConfig
+import com.example.R
 import com.google.firebase.FirebaseApp
 import com.google.firebase.appcheck.FirebaseAppCheck
 import com.google.firebase.appcheck.debug.DebugAppCheckProviderFactory
 import com.google.firebase.appcheck.recaptcha.RecaptchaAppCheckProviderFactory
+import com.google.firebase.firestore.FirebaseFirestore
 
 private const val TAG = "AppCheckInit"
 
@@ -26,6 +28,20 @@ fun isFirebaseConfigured(context: Context): Boolean {
     } catch (_: Exception) {
         false
     }
+}
+
+fun getConfiguredFirestore(context: Context): FirebaseFirestore? {
+    if (!isFirebaseConfigured(context)) return null
+    return runCatching {
+        val databaseId = runCatching { context.getString(R.string.firestore_database_id) }
+            .getOrDefault("")
+            .trim()
+        if (databaseId.isBlank() || databaseId.equals("(default)", ignoreCase = true)) {
+            FirebaseFirestore.getInstance()
+        } else {
+            FirebaseFirestore.getInstance(databaseId)
+        }
+    }.getOrNull()
 }
 
 fun configureAppCheck(context: Context, intent: Intent?) {

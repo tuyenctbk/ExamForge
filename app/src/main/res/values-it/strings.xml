@@ -160,7 +160,7 @@
     <string name="settings_telemetry_toggle_show">Mostra registro eventi (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Nascondi registro</string>
     <string name="settings_telemetry_summary">Sessioni: %1$d · Giorni attivi: %2$d · Punteggio: %3$d</string>
-    <string name="settings_telemetry_guardrails">Protezione anti-fastidio: Mai all\'avvio · Max 1/sessione · Pausa globale 72h · Pausa 24h dopo errori</string>
+    <string name="settings_telemetry_guardrails">Protezione anti-fastidio: Mai all\'avvio · Max 1/sessione · Pausa globale 21 giorni · Pausa 72h dopo errori</string>
     <string name="settings_update_up_to_date">Hai già l\'ultima versione (%1$s).</string>
     <string name="privacy_policy_title">Informativa sulla Privacy ExamForge</string>
     <string name="common_close">Chiudi</string>

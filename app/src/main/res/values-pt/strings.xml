@@ -160,7 +160,7 @@
     <string name="settings_telemetry_toggle_show">Ver registro de eventos (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Ocultar registro</string>
     <string name="settings_telemetry_summary">Sessões: %1$d · Dias ativos: %2$d · Pontuação: %3$d</string>
-    <string name="settings_telemetry_guardrails">Proteção anti-spam: Nunca ao abrir · Máx 1/sessão · Intervalo global 72h · Pausa 24h após erro</string>
+    <string name="settings_telemetry_guardrails">Proteção anti-spam: Nunca ao abrir · Máx 1/sessão · Intervalo global 21 dias · Pausa 72h após erro</string>
     <string name="settings_update_up_to_date">Você já está na versão mais recente (%1$s).</string>
     <string name="privacy_policy_title">Política de Privacidade do ExamForge</string>
     <string name="common_close">Fechar</string>

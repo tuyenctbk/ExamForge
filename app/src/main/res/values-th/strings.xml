@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">แสดงบันทึกกิจกรรม (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">ซ่อนบันทึกกิจกรรม</string>
     <string name="settings_telemetry_summary">เซสชัน: %1$d · วันที่ใช้งาน: %2$d · คะแนนการมีส่วนร่วม: %3$d</string>
-    <string name="settings_telemetry_guardrails">กติกาป๊อปอัป: ไม่แสดงตอนเปิดแอป · สูงสุด 1/เซสชัน · เว้น 72 ชม. · พัก 24 ชม.หลังเกิดข้อผิดพลาด</string>
+    <string name="settings_telemetry_guardrails">กติกาป๊อปอัป: ไม่แสดงตอนเปิดแอป · สูงสุด 1/เซสชัน · เว้น 21 วัน · พัก 72 ชม.หลังเกิดข้อผิดพลาด</string>
     <string name="settings_update_up_to_date">คุณใช้งานเวอร์ชันล่าสุดแล้ว (%1$s)</string>
     <string name="privacy_policy_title">นโยบายความเป็นส่วนตัวของ ExamForge</string>
     <string name="common_close">ปิด</string>

@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">عرض سجل الأحداث (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">إخفاء سجل الأحداث</string>
     <string name="settings_telemetry_summary">الجلسات: %1$d · أيام النشاط: %2$d · نقاط التفاعل: %3$d</string>
-    <string name="settings_telemetry_guardrails">ضوابط النوافذ: لا تظهر عند البدء · بحد أقصى 1 لكل جلسة · فاصل 72 ساعة · هدوء 24 ساعة بعد أي خطأ</string>
+    <string name="settings_telemetry_guardrails">ضوابط النوافذ: لا تظهر عند البدء · بحد أقصى 1 لكل جلسة · فاصل 21 يوماً · هدوء 72 ساعة بعد أي خطأ</string>
     <string name="settings_update_up_to_date">أنت تستخدم أحدث إصدار (%1$s).</string>
     <string name="privacy_policy_title">سياسة خصوصية ExamForge</string>
     <string name="common_close">إغلاق</string>

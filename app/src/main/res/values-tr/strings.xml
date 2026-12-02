@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">Olay Günlüğünü Göster (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Olay Günlüğünü Gizle</string>
     <string name="settings_telemetry_summary">Oturum: %1$d · Aktif Gün: %2$d · Etkileşim Puanı: %3$d</string>
-    <string name="settings_telemetry_guardrails">Açılır pencere kuralları: Başlangıçta asla · Oturum başı maks 1 · 72s bekleme · Hata sonrası 24s ara</string>
+    <string name="settings_telemetry_guardrails">Açılır pencere kuralları: Başlangıçta asla · Oturum başı maks 1 · 21 gün bekleme · Hata sonrası 72s ara</string>
     <string name="settings_update_up_to_date">En güncel sürümü kullanıyorsunuz (%1$s).</string>
     <string name="privacy_policy_title">ExamForge Gizlilik Politikası</string>
     <string name="common_close">Kapat</string>

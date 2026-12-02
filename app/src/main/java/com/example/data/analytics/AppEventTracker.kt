@@ -123,43 +123,46 @@ data class EngagementTelemetryState(
 }
 
 /**
- * Pure, testable decision engine for auto-popups (Update, Rate App, Share App).
+ * Pure, testable decision engine for auto-popups (Update, Rate App, Share App, Support).
  *
- * Anti-annoyance guardrails:
- * 1. NEVER triggers Rate or Share on cold start (`APP_START`) or within the first 45s of a session.
+ * Ultra-minimal anti-annoyance guardrails:
+ * 1. NEVER triggers any auto-popup on cold start (`APP_START`) or within the first 3 minutes of a session.
  * 2. Max 1 auto-popup per app session (`promptShownThisSession`).
- * 3. Minimum 72-hour global cooldown between ANY two auto-popups.
- * 4. 24-hour frustration guard after any app error or quota limit before showing Rate or Share.
- * 5. Exponential backoff cooldowns per prompt type + strict lifetime prompt caps (max 3).
- * 6. Permanent respect for "Don't ask again", "Already rated", and "Skip this version".
+ * 3. Minimum 21-day global cooldown between ANY two auto-popups.
+ * 4. 72-hour frustration guard after any app error or quota limit before showing Rate, Share, or Support.
+ * 5. Minimum 7-day install age before Rate, and 14-day install age before Share or Support.
+ * 6. Strict lifetime caps (Rate <= 2, Share <= 1, Support <= 2) + permanent respect for opt-out/completion.
  */
 object EngagementPromptEngine {
-    const val MIN_SESSION_AGE_MS = 45_000L
-    const val GLOBAL_COOLDOWN_MS = 72L * 60L * 60L * 1000L          // 3 days between any two popups
-    const val ERROR_FREE_COOLDOWN_MS = 24L * 60L * 60L * 1000L      // 24h after any error/quota hit
-    const val UPDATE_SNOOZE_COOLDOWN_MS = 7L * 24L * 60L * 60L * 1000L // 7 days between update reminders
-    const val MAX_LIFETIME_RATE_PROMPTS = 3
-    const val MAX_LIFETIME_SHARE_PROMPTS = 3
-    const val MAX_LIFETIME_DONATION_PROMPTS = 3
-    const val DONATION_BANNER_COOLDOWN_DAYS = 14L
-    const val DONATION_AUTO_PROMPT_COOLDOWN_DAYS = 30L
-    const val POST_OP_SUPPORT_COOLDOWN_DAYS = 7L
-    const val MIN_INSTALL_DAYS_FOR_DONATION = 2L
-    val DONATION_MILESTONES = listOf(10, 25, 50)
+    const val MIN_SESSION_AGE_MS = 180_000L                         // 3 minutes into active session
+    const val GLOBAL_COOLDOWN_MS = 21L * 24L * 60L * 60L * 1000L    // 21 days between any two popups
+    const val ERROR_FREE_COOLDOWN_MS = 72L * 60L * 60L * 1000L      // 72h after any error/quota hit
+    const val UPDATE_SNOOZE_COOLDOWN_MS = 14L * 24L * 60L * 60L * 1000L // 14 days between update reminders
+    const val MIN_INSTALL_DAYS_FOR_RATE = 7L
+    const val MIN_INSTALL_DAYS_FOR_SHARE = 14L
+    const val MIN_INSTALL_DAYS_FOR_DONATION = 14L
+    const val MAX_LIFETIME_RATE_PROMPTS = 2
+    const val MAX_LIFETIME_SHARE_PROMPTS = 1
+    const val MAX_LIFETIME_DONATION_PROMPTS = 2
+    const val RATE_RETRY_COOLDOWN_DAYS = 45L
+    const val DONATION_BANNER_COOLDOWN_DAYS = 45L
+    const val DONATION_AUTO_PROMPT_COOLDOWN_DAYS = 60L
+    const val POST_OP_SUPPORT_COOLDOWN_DAYS = 30L
+    val DONATION_MILESTONES = listOf(20, 50, 100)
 
     private const val DAY_MS = 24L * 60L * 60L * 1000L
 
     /**
      * Home Screen Compact Banner eligibility:
-     * Shown ONLY after verified utility (3+ core ops, 3+ launches, 2+ days since install),
-     * never within 24h of an error, never within 14d of dismissal, and never to Active Supporters.
+     * Shown ONLY after deep verified utility (15+ core ops, 10+ launches, 14+ days since install),
+     * never within 72h of an error, never within 45d of dismissal, and never to Active Supporters.
      */
     fun shouldShowHomeDonationBanner(
         state: EngagementTelemetryState,
         nowMs: Long = System.currentTimeMillis()
     ): Boolean {
         if (state.isActiveSupporter || state.donationOptedOut) return false
-        if (state.successfulCoreOps < 3 || state.sessionCount < 3) return false
+        if (state.successfulCoreOps < 15 || state.sessionCount < 10) return false
         if (!hasInstalledLongEnough(state, nowMs, MIN_INSTALL_DAYS_FOR_DONATION)) return false
         if (isInFrustrationWindow(state, nowMs)) return false
         if (state.lastDonationBannerDismissedMs > 0L &&
@@ -179,7 +182,8 @@ object EngagementPromptEngine {
         nowMs: Long = System.currentTimeMillis()
     ): Boolean {
         if (state.isActiveSupporter || state.donationOptedOut) return false
-        if (state.successfulCoreOps < 2) return false
+        if (state.successfulCoreOps < 10) return false
+        if (!hasInstalledLongEnough(state, nowMs, MIN_INSTALL_DAYS_FOR_DONATION)) return false
         if (isInFrustrationWindow(state, nowMs)) return false
         if (state.lastDonationBannerDismissedMs > 0L &&
             (nowMs - state.lastDonationBannerDismissedMs) < POST_OP_SUPPORT_COOLDOWN_DAYS * DAY_MS
@@ -190,7 +194,7 @@ object EngagementPromptEngine {
     }
 
     /**
-     * Detects a newly reached milestone (10, 25, or 50 successful core operations).
+     * Detects a newly reached milestone (20, 50, or 100 successful core operations).
      */
     fun detectUncelebratedMilestone(state: EngagementTelemetryState): Int? {
         return DONATION_MILESTONES
@@ -209,11 +213,11 @@ object EngagementPromptEngine {
         // Guardrail 1: Hard cap of 1 auto-popup per session
         if (promptShownThisSession) return null
 
-        // Guardrail 2: Never show Rate/Share/Donate on app start; never interrupt within first 45s
+        // Guardrail 2: Never show popups on app start; never interrupt within first 3 minutes
         if (moment == PopupTriggerMoment.APP_START) return null
         if (sessionAgeMs < MIN_SESSION_AGE_MS) return null
 
-        // Guardrail 3: Global cross-popup cooldown (72 hours)
+        // Guardrail 3: Global cross-popup cooldown (21 days)
         if (state.lastAnyPopupShownMs > 0L && (nowMs - state.lastAnyPopupShownMs) < GLOBAL_COOLDOWN_MS) {
             return null
         }
@@ -228,7 +232,7 @@ object EngagementPromptEngine {
             )
         }
 
-        // Guardrail 4: Frustration guard — never ask to rate, share, or donate within 24h of an error or quota wall
+        // Guardrail 4: Frustration guard — never ask to rate, share, or donate within 72h of an error or quota wall
         if (isInFrustrationWindow(state, nowMs)) {
             return null
         }
@@ -244,7 +248,7 @@ object EngagementPromptEngine {
             )
         }
 
-        // Priority 3: Share App — only at high-delight moments
+        // Priority 3: Share App — at most once in lifetime after sustained habit
         if (isPositiveBreakpoint && shouldSuggestShare(state, nowMs)) {
             return AutoPopupSuggestion(
                 type = AutoPopupType.SHARE_APP,
@@ -252,18 +256,16 @@ object EngagementPromptEngine {
             )
         }
 
-        // Priority 4: Voluntary Donation / Milestone Celebration — only after 7+ core ops & 2+ days install, 30-day cooldown
+        // Priority 4: Voluntary Donation / Milestone Celebration — ONLY at major milestones (20, 50, 100) after 14+ days, 60-day cooldown
         if (isPositiveBreakpoint && shouldSuggestDonation(state, nowMs)) {
             val milestone = detectUncelebratedMilestone(state)
-            return AutoPopupSuggestion(
-                type = AutoPopupType.DONATE_SUPPORT,
-                reason = if (milestone != null) {
-                    "Milestone achieved: $milestone study completions!"
-                } else {
-                    "Verified utility (${state.successfulCoreOps} core tasks completed)."
-                },
-                milestoneCount = milestone
-            )
+            if (milestone != null) {
+                return AutoPopupSuggestion(
+                    type = AutoPopupType.DONATE_SUPPORT,
+                    reason = "Milestone achieved: $milestone study completions!",
+                    milestoneCount = milestone
+                )
+            }
         }
 
         return null
@@ -299,19 +301,14 @@ object EngagementPromptEngine {
     private fun shouldSuggestRate(state: EngagementTelemetryState, nowMs: Long): Boolean {
         if (state.rateCompleted || state.rateOptedOut) return false
         if (state.ratePromptCount >= MAX_LIFETIME_RATE_PROMPTS) return false
+        if (!hasInstalledLongEnough(state, nowMs, MIN_INSTALL_DAYS_FOR_RATE)) return false
 
-        val hasRetention = state.distinctActiveDays >= 3 || state.sessionCount >= 4
-        val hasRealValue = state.positiveScore >= 10 &&
-            (state.decksForged >= 1 || state.studySessionsCompleted >= 2)
+        val hasRetention = state.distinctActiveDays >= 7 && state.sessionCount >= 8
+        val hasRealValue = state.positiveScore >= 30 &&
+            (state.decksForged >= 2 || state.studySessionsCompleted >= 4)
         if (!hasRetention || !hasRealValue) return false
 
-        // Exponential backoff after dismissal: 14d -> 30d -> 60d
-        val requiredCooldownDays = when (state.ratePromptCount) {
-            0 -> 0L
-            1 -> 14L
-            2 -> 30L
-            else -> 60L
-        }
+        val requiredCooldownDays = if (state.ratePromptCount == 0) 0L else RATE_RETRY_COOLDOWN_DAYS
         if (state.lastRatePromptMs > 0L && (nowMs - state.lastRatePromptMs) < requiredCooldownDays * DAY_MS) {
             return false
         }
@@ -319,29 +316,23 @@ object EngagementPromptEngine {
     }
 
     private fun shouldSuggestShare(state: EngagementTelemetryState, nowMs: Long): Boolean {
-        if (state.shareOptedOut) return false
+        if (state.shareCompleted || state.shareOptedOut) return false
         if (state.sharePromptCount >= MAX_LIFETIME_SHARE_PROMPTS) return false
+        if (!hasInstalledLongEnough(state, nowMs, MIN_INSTALL_DAYS_FOR_SHARE)) return false
 
-        val hasMomentum = state.sessionCount >= 2 && state.positiveScore >= 6
+        val hasMomentum = state.distinctActiveDays >= 7 &&
+            state.sessionCount >= 10 &&
+            state.positiveScore >= 35
         if (!hasMomentum) return false
 
-        // Longer cooldown if user already shared once, plus exponential backoff on dismiss
-        val requiredCooldownDays = when {
-            state.shareCompleted -> 60L
-            state.sharePromptCount == 0 -> 0L
-            state.sharePromptCount == 1 -> 21L
-            else -> 45L
-        }
-        if (state.lastSharePromptMs > 0L && (nowMs - state.lastSharePromptMs) < requiredCooldownDays * DAY_MS) {
-            return false
-        }
         return true
     }
 
     private fun shouldSuggestDonation(state: EngagementTelemetryState, nowMs: Long): Boolean {
         if (state.isActiveSupporter || state.donationOptedOut) return false
         if (state.donationPromptCount >= MAX_LIFETIME_DONATION_PROMPTS) return false
-        if (state.successfulCoreOps < 7) return false
+        if (state.successfulCoreOps < DONATION_MILESTONES.first()) return false
+        if (detectUncelebratedMilestone(state) == null) return false
         if (!hasInstalledLongEnough(state, nowMs, MIN_INSTALL_DAYS_FOR_DONATION)) return false
         if (state.lastDonationPromptMs > 0L &&
             (nowMs - state.lastDonationPromptMs) < DONATION_AUTO_PROMPT_COOLDOWN_DAYS * DAY_MS
@@ -571,7 +562,7 @@ class AppEventTracker(private val context: Context) {
         context.engagementDataStore.edit { prefs ->
             prefs[Keys.LAST_DONATION_BANNER_DISMISSED_MS] = nowMs
         }
-        logEvent(AppEventType.DONATION_BANNER_DISMISSED, detail = "14d_cooldown", nowMs = nowMs)
+        logEvent(AppEventType.DONATION_BANNER_DISMISSED, detail = "45d_cooldown", nowMs = nowMs)
     }
 
     suspend fun markActiveSupporter(channelDetail: String, nowMs: Long = System.currentTimeMillis()) {

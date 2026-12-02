@@ -160,7 +160,7 @@
     <string name="settings_telemetry_toggle_show">Xem nhật ký sự kiện (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Ẩn nhật ký sự kiện</string>
     <string name="settings_telemetry_summary">Phiên: %1$d · Ngày hoạt động: %2$d · Điểm gắn kết: %3$d</string>
-    <string name="settings_telemetry_guardrails">Bảo vệ chống làm phiền: Không hiện khi mở app · Tối đa 1 lần/phiên · Cách nhau 72 giờ · Chờ 24 giờ sau lỗi</string>
+    <string name="settings_telemetry_guardrails">Bảo vệ chống làm phiền: Không hiện khi mở app · Tối đa 1 lần/phiên · Cách nhau 21 ngày · Chờ 72 giờ sau lỗi</string>
     <string name="settings_update_up_to_date">Bạn đang dùng phiên bản mới nhất (%1$s).</string>
     <string name="privacy_policy_title">Chính sách Quyền riêng tư ExamForge</string>
     <string name="common_close">Đóng</string>

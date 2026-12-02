@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">Показать журнал событий (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Скрыть журнал событий</string>
     <string name="settings_telemetry_summary">Сессии: %1$d · Активные дни: %2$d · Баллы вовлечения: %3$d</string>
-    <string name="settings_telemetry_guardrails">Ограничения окон: никогда при запуске · макс. 1/сессия · пауза 72 ч · 24 ч без ошибок</string>
+    <string name="settings_telemetry_guardrails">Ограничения окон: никогда при запуске · макс. 1/сессия · пауза 21 дн. · 72 ч без ошибок</string>
     <string name="settings_update_up_to_date">Установлена последняя версия (%1$s).</string>
     <string name="privacy_policy_title">Политика конфиденциальности ExamForge</string>
     <string name="common_close">Закрыть</string>

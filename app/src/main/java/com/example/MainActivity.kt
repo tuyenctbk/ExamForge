@@ -79,7 +79,10 @@ import com.example.data.analytics.AppEventTracker
 import com.example.data.analytics.EngagementPromptEngine
 import com.example.data.firebase.authStateFlow
 import com.example.data.firebase.configureAppCheck
+import com.example.data.firebase.getConfiguredFirestore
 import com.example.data.firebase.isFirebaseConfigured
+import com.example.data.firebase.isGoogleSignInReady
+import com.example.data.firebase.onGoogleSignInClicked
 import com.example.data.firebase.signOutUser
 import com.example.data.local.AppDatabase
 import com.example.data.local.PreferencesRepository
@@ -111,7 +114,6 @@ import com.example.ui.viewmodel.FlashcardViewModel
 import com.google.firebase.Firebase
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.auth.auth
-import com.google.firebase.firestore.FirebaseFirestore
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.launch
 
@@ -211,21 +213,26 @@ private fun ExamForgeRoot(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val firebaseAvailable = remember(context) { isFirebaseConfigured(context) }
+    val googleSignInAvailable = remember(context) { isGoogleSignInReady(context) }
     val auth = remember(firebaseAvailable) {
         if (firebaseAvailable) runCatching { Firebase.auth }.getOrNull() else null
     }
     val authFlow = remember(auth) { auth?.authStateFlow() ?: flowOf<FirebaseUser?>(null) }
     val currentUser by authFlow.collectAsStateWithLifecycle(initialValue = auth?.currentUser)
     val isLocalGuestMode by prefsRepo.localGuestMode.collectAsStateWithLifecycle(initialValue = false)
+    var suppressNextAutoSignIn by rememberSaveable { mutableStateOf(false) }
 
     val user = currentUser
     if (user == null && !isLocalGuestMode) {
         AuthScreen(
-            firebaseAvailable = firebaseAvailable,
+            firebaseAvailable = googleSignInAvailable,
+            allowAutoSignIn = !suppressNextAutoSignIn,
             onAuthSuccess = {
+                suppressNextAutoSignIn = false
                 scope.launch { prefsRepo.setLocalGuestMode(false) }
             },
             onContinueOffline = {
+                suppressNextAutoSignIn = false
                 scope.launch { prefsRepo.setLocalGuestMode(true) }
             }
         )
@@ -237,11 +244,13 @@ private fun ExamForgeRoot(
                 hostActivity = hostActivity,
                 currentUserId = effectiveUserId,
                 isCloudSignedIn = isCloudSignedIn,
+                googleSignInAvailable = googleSignInAvailable,
                 userEmail = user?.email,
                 userDisplayName = user?.displayName ?: if (isCloudSignedIn) null else stringResource(id = R.string.profile_local_student),
                 prefsRepo = prefsRepo,
                 themeMode = themeMode,
-                oralAutoSpeak = oralAutoSpeak
+                oralAutoSpeak = oralAutoSpeak,
+                onSignedOut = { suppressNextAutoSignIn = true }
             )
         }
     }
@@ -253,11 +262,13 @@ private fun ExamForgeAppShell(
     hostActivity: Activity,
     currentUserId: String,
     isCloudSignedIn: Boolean,
+    googleSignInAvailable: Boolean,
     userEmail: String?,
     userDisplayName: String?,
     prefsRepo: PreferencesRepository,
     themeMode: ThemeMode,
-    oralAutoSpeak: Boolean
+    oralAutoSpeak: Boolean,
+    onSignedOut: () -> Unit
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -265,6 +276,7 @@ private fun ExamForgeAppShell(
     val snackbarHostState = remember { SnackbarHostState() }
     val isTv = rememberIsAndroidTv()
     val hasCamera = rememberHasCameraHardware()
+    var isSettingsSigningIn by remember { mutableStateOf(false) }
 
     val viewModel: ExamForgeViewModel = viewModel(
         key = currentUserId,
@@ -273,14 +285,7 @@ private fun ExamForgeAppShell(
                 val app = checkNotNull(this[APPLICATION_KEY]) {
                     "APPLICATION_KEY missing from CreationExtras"
                 }
-                val firestore = if (isFirebaseConfigured(app)) {
-                    runCatching {
-                        val databaseId = app.getString(R.string.firestore_database_id)
-                        FirebaseFirestore.getInstance(databaseId)
-                    }.getOrNull()
-                } else {
-                    null
-                }
+                val firestore = getConfiguredFirestore(app)
                 val localDb = AppDatabase.getInstance(app)
                 val repo = StudyRepository(
                     appContext = app,
@@ -309,14 +314,7 @@ private fun ExamForgeAppShell(
                 val app = checkNotNull(this[APPLICATION_KEY]) {
                     "APPLICATION_KEY missing from CreationExtras"
                 }
-                val firestore = if (isFirebaseConfigured(app)) {
-                    runCatching {
-                        val databaseId = app.getString(R.string.firestore_database_id)
-                        FirebaseFirestore.getInstance(databaseId)
-                    }.getOrNull()
-                } else {
-                    null
-                }
+                val firestore = getConfiguredFirestore(app)
                 val localDb = AppDatabase.getInstance(app)
                 val repo = StudyRepository(
                     appContext = app,
@@ -851,6 +849,8 @@ private fun ExamForgeAppShell(
                                         MainTab.SETTINGS -> {
                                             SettingsScreen(
                                                 isCloudSignedIn = isCloudSignedIn,
+                                                googleSignInAvailable = googleSignInAvailable,
+                                                isSigningIn = isSettingsSigningIn,
                                                 userEmail = userEmail,
                                                 userDisplayName = userDisplayName,
                                                 profile = profile,
@@ -881,11 +881,31 @@ private fun ExamForgeAppShell(
                                                     scope.launch { prefsRepo.setOralAutoSpeak(enabled) }
                                                 },
                                                 onSyncNow = viewModel::manualSyncPendingReviews,
+                                                onGoogleSignIn = {
+                                                    isSettingsSigningIn = true
+                                                    onGoogleSignInClicked(
+                                                        context = hostActivity,
+                                                        credentialManager = credentialManager,
+                                                        onAuthSuccess = {
+                                                            isSettingsSigningIn = false
+                                                            scope.launch { prefsRepo.setLocalGuestMode(false) }
+                                                        },
+                                                        onAuthError = { msg ->
+                                                            isSettingsSigningIn = false
+                                                            scope.launch { snackbarHostState.showSnackbar(msg) }
+                                                        },
+                                                        scope = scope,
+                                                        onAuthCancelled = {
+                                                            isSettingsSigningIn = false
+                                                        }
+                                                    )
+                                                },
                                                 onSignOut = {
+                                                    onSignedOut()
                                                     signOutUser(
                                                         credentialManager = credentialManager,
                                                         scope = scope,
-                                                        beforeSignOut = {
+                                                        afterSignOut = {
                                                             prefsRepo.setActiveUserId(null)
                                                             prefsRepo.setLocalGuestMode(false)
                                                         }

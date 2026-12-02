@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">Tampilkan Log Aktivitas (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Sembunyikan Log Aktivitas</string>
     <string name="settings_telemetry_summary">Sesi: %1$d · Hari Aktif: %2$d · Skor Keterlibatan: %3$d</string>
-    <string name="settings_telemetry_guardrails">Aturan pop-up: Tidak saat mulai · Maks 1/sesi · Jeda 72 jam · Hening 24 jam pasca error</string>
+    <string name="settings_telemetry_guardrails">Aturan pop-up: Tidak saat mulai · Maks 1/sesi · Jeda 21 hari · Hening 72 jam pasca error</string>
     <string name="settings_update_up_to_date">Anda sudah menggunakan versi terbaru (%1$s).</string>
     <string name="privacy_policy_title">Kebijakan Privasi ExamForge</string>
     <string name="common_close">Tutup</string>

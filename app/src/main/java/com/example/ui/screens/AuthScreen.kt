@@ -67,6 +67,7 @@ import com.example.ui.util.tvFocusHighlight
 @Composable
 fun AuthScreen(
     firebaseAvailable: Boolean = true,
+    allowAutoSignIn: Boolean = true,
     onAuthSuccess: () -> Unit,
     onContinueOffline: () -> Unit = {}
 ) {
@@ -76,11 +77,11 @@ fun AuthScreen(
     val isTv = rememberIsAndroidTv()
 
     var isSigningIn by remember { mutableStateOf(false) }
-    var isCheckingSilent by remember { mutableStateOf(firebaseAvailable) }
+    var isCheckingSilent by remember { mutableStateOf(firebaseAvailable && allowAutoSignIn) }
     var errorMessage by remember { mutableStateOf<String?>(null) }
 
-    LaunchedEffect(firebaseAvailable) {
-        if (!firebaseAvailable) {
+    LaunchedEffect(firebaseAvailable, allowAutoSignIn) {
+        if (!firebaseAvailable || !allowAutoSignIn) {
             isCheckingSilent = false
             return@LaunchedEffect
         }
@@ -94,7 +95,8 @@ fun AuthScreen(
             onUnauthenticated = {
                 isCheckingSilent = false
             },
-            scope = scope
+            scope = scope,
+            allowAutoSignIn = allowAutoSignIn
         )
     }
 

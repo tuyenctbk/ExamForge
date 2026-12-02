@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">Toon activiteitenlog (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Verberg activiteitenlog</string>
     <string name="settings_telemetry_summary">Sessies: %1$d · Actieve dagen: %2$d · Betrokkenheidsscore: %3$d</string>
-    <string name="settings_telemetry_guardrails">Pop-upregels: nooit bij opstarten · max 1/sessie · 72u pauze · 24u rust na foutmelding</string>
+    <string name="settings_telemetry_guardrails">Pop-upregels: nooit bij opstarten · max 1/sessie · 21d pauze · 72u rust na foutmelding</string>
     <string name="settings_update_up_to_date">Je gebruikt de nieuwste versie (%1$s).</string>
     <string name="privacy_policy_title">ExamForge Privacybeleid</string>
     <string name="common_close">Sluiten</string>

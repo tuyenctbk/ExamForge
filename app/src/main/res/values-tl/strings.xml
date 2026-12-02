@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">Ipakita ang Event Log (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Itago ang Event Log</string>
     <string name="settings_telemetry_summary">Mga Sesyon: %1$d · Aktibong Araw: %2$d · Iskor ng Aktibidad: %3$d</string>
-    <string name="settings_telemetry_guardrails">Mga panuntunan ng pop-up: Hindi sa pagsisimula · Max 1/sesyon · 72h pahinga · 24h pahinga matapos ang error</string>
+    <string name="settings_telemetry_guardrails">Mga panuntunan ng pop-up: Hindi sa pagsisimula · Max 1/sesyon · 21 araw na pahinga · 72h pahinga matapos ang error</string>
     <string name="settings_update_up_to_date">Nasa pinakabagong bersyon ka na (%1$s).</string>
     <string name="privacy_policy_title">Patakaran sa Privacy ng ExamForge</string>
     <string name="common_close">Isara</string>

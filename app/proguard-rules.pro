@@ -19,3 +19,9 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Keep AndroidX Credential Manager & Google Identity Services classes for Google Sign-In
+-keep class androidx.credentials.** { *; }
+-keep class com.google.android.libraries.identity.googleid.** { *; }
+-keep class com.example.data.model.*Firestore { *; }
+-keepclassmembers class com.example.data.model.*Firestore { *; }

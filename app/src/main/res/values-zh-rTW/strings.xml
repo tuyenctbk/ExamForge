@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">顯示事件日誌 (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">隱藏事件日誌</string>
     <string name="settings_telemetry_summary">工作階段：%1$d · 活躍天數：%2$d · 互動分數：%3$d</string>
-    <string name="settings_telemetry_guardrails">彈窗保護：啟動時不彈出 · 每次最多 1 次 · 72 小時冷卻 · 錯誤後暫停 24 小時</string>
+    <string name="settings_telemetry_guardrails">彈窗保護：啟動時不彈出 · 每次最多 1 次 · 21 天冷卻 · 錯誤後暫停 72 小時</string>
     <string name="settings_update_up_to_date">您已使用最新版本（%1$s）。</string>
     <string name="privacy_policy_title">ExamForge 隱私權政策</string>
     <string name="common_close">關閉</string>

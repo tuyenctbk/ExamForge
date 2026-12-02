@@ -160,7 +160,7 @@
     <string name="settings_telemetry_toggle_show">Ereignisprotokoll (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Protokoll ausblenden</string>
     <string name="settings_telemetry_summary">Sitzungen: %1$d · Aktive Tage: %2$d · Score: %3$d</string>
-    <string name="settings_telemetry_guardrails">Anti-Spam-Schutz: Nie beim Start · Max 1/Sitzung · 72h globale Pause · 24h fehlerfreies Fenster</string>
+    <string name="settings_telemetry_guardrails">Anti-Spam-Schutz: Nie beim Start · Max 1/Sitzung · 21 Tage globale Pause · 72h fehlerfreies Fenster</string>
     <string name="settings_update_up_to_date">Du nutzt bereits die neueste Version (%1$s).</string>
     <string name="privacy_policy_title">ExamForge Datenschutzerklärung</string>
     <string name="common_close">Schließen</string>

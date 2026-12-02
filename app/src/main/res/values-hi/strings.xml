@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">इवेंट लॉग दिखाएं (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">इवेंट लॉग छिपाएं</string>
     <string name="settings_telemetry_summary">सत्र: %1$d · सक्रिय दिन: %2$d · सहभागिता स्कोर: %3$d</string>
-    <string name="settings_telemetry_guardrails">पॉपअप नियम: ऐप शुरू होते ही नहीं · प्रति सत्र अधिकतम 1 · 72 घंटे अंतराल · त्रुटि के बाद 24 घंटे विराम</string>
+    <string name="settings_telemetry_guardrails">पॉपअप नियम: ऐप शुरू होते ही नहीं · प्रति सत्र अधिकतम 1 · 21 दिन अंतराल · त्रुटि के बाद 72 घंटे विराम</string>
     <string name="settings_update_up_to_date">आप नवीनतम संस्करण (%1$s) पर हैं।</string>
     <string name="privacy_policy_title">ExamForge गोपनीयता नीति</string>
     <string name="common_close">बंद करें</string>

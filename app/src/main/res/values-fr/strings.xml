@@ -160,7 +160,7 @@
     <string name="settings_telemetry_toggle_show">Voir le journal (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">Masquer le journal</string>
     <string name="settings_telemetry_summary">Sessions : %1$d · Jours actifs : %2$d · Score : %3$d</string>
-    <string name="settings_telemetry_guardrails">Garde-fous anti-spam : Jamais au démarrage · Max 1/session · Pause globale 72h · Pause 24h après erreur</string>
+    <string name="settings_telemetry_guardrails">Garde-fous anti-spam : Jamais au démarrage · Max 1/session · Pause globale 21 jours · Pause 72h après erreur</string>
     <string name="settings_update_up_to_date">Vous utilisez déjà la dernière version (%1$s).</string>
     <string name="privacy_policy_title">Politique de confidentialité ExamForge</string>
     <string name="common_close">Fermer</string>

@@ -4,6 +4,7 @@ import android.content.Context
 import android.util.Log
 import com.example.R
 import com.example.data.firebase.OperationType
+import com.example.data.firebase.getConfiguredFirestore
 import com.example.data.firebase.handleFirestoreError
 import com.example.data.firebase.isFirebaseConfigured
 import com.example.data.local.AppDatabase
@@ -55,15 +56,7 @@ class StudyRepository(
 ) {
     constructor(context: Context, ownerUserId: String = LOCAL_GUEST_USER_ID, preferencesRepository: PreferencesRepository? = null) : this(
         appContext = context.applicationContext,
-        db = if (isFirebaseConfigured(context.applicationContext)) {
-            runCatching {
-                FirebaseFirestore.getInstance(
-                    context.applicationContext.getString(R.string.firestore_database_id)
-                )
-            }.getOrNull()
-        } else {
-            null
-        },
+        db = getConfiguredFirestore(context.applicationContext),
         localDb = AppDatabase.getInstance(context.applicationContext),
         ownerUserId = ownerUserId,
         preferencesRepository = preferencesRepository
@@ -71,6 +64,22 @@ class StudyRepository(
 
     private val deckDao = localDb.deckDao()
     private val flashcardDao = localDb.flashcardDao()
+
+    /**
+     * Migrates any study decks and flashcards created while in Offline Guest mode
+     * (`LOCAL_GUEST_USER_ID`) into the newly signed-in Google account's UID and marks
+     * migrated cards pending sync so they back up to Firestore without data loss.
+     */
+    suspend fun migrateGuestDataToCloudUser(targetUserId: String): Pair<Int, Int> {
+        if (targetUserId.isBlank() || targetUserId == LOCAL_GUEST_USER_ID) return 0 to 0
+        val movedDecks = deckDao.migrateUserDecks(LOCAL_GUEST_USER_ID, targetUserId)
+        val movedCards = flashcardDao.migrateUserCards(LOCAL_GUEST_USER_ID, targetUserId)
+        if (movedDecks > 0 || movedCards > 0) {
+            Log.i(TAG, "Migrated $movedDecks offline guest decks and $movedCards cards to user $targetUserId")
+            FlashcardWidgetUpdater.refreshAll(appContext)
+        }
+        return movedDecks to movedCards
+    }
 
     private fun activeUserId(): String =
         auth?.currentUser?.uid?.takeIf { it.isNotBlank() } ?: ownerUserId

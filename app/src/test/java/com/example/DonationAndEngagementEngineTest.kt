@@ -57,40 +57,63 @@ class DonationAndEngagementEngineTest {
     @Test
     fun homeDonationBannerRespectsSatisfactionAndCooldownGuardrails() {
         val freshUser = EngagementTelemetryState(
-            firstInstallTimestampMs = nowMs - (1 * dayMs),
-            sessionCount = 4,
-            decksForged = 2,
-            studySessionsCompleted = 2
+            firstInstallTimestampMs = nowMs - (5 * dayMs),
+            sessionCount = 12,
+            decksForged = 8,
+            studySessionsCompleted = 8
         )
         assertFalse(
-            "New user (<2 days) must not see home banner",
+            "User installed <14 days must not see home banner",
             EngagementPromptEngine.shouldShowHomeDonationBanner(freshUser, nowMs)
+        )
+        assertFalse(
+            "User installed <14 days must not see post-op support card",
+            EngagementPromptEngine.shouldShowPostOperationSupportCard(freshUser, nowMs)
+        )
+
+        val lowUsageUser = freshUser.copy(
+            firstInstallTimestampMs = nowMs - (20 * dayMs),
+            sessionCount = 6,
+            decksForged = 4,
+            studySessionsCompleted = 4
+        )
+        assertFalse(
+            "User with <15 ops or <10 sessions must not see home banner",
+            EngagementPromptEngine.shouldShowHomeDonationBanner(lowUsageUser, nowMs)
         )
 
         val satisfiedUser = freshUser.copy(
-            firstInstallTimestampMs = nowMs - (3 * dayMs),
-            sessionCount = 3,
-            decksForged = 2,
-            studySessionsCompleted = 1
+            firstInstallTimestampMs = nowMs - (20 * dayMs),
+            sessionCount = 10,
+            decksForged = 8,
+            studySessionsCompleted = 7
         )
         assertTrue(
-            "Satisfied user (3+ ops, 3+ sessions, 2+ days) should see home banner",
+            "Satisfied user (15+ ops, 10+ sessions, 14+ days) should see home banner",
             EngagementPromptEngine.shouldShowHomeDonationBanner(satisfiedUser, nowMs)
+        )
+        assertTrue(
+            "Satisfied user (10+ ops, 14+ days) may see post-op support card",
+            EngagementPromptEngine.shouldShowPostOperationSupportCard(satisfiedUser, nowMs)
         )
 
         val dismissedRecently = satisfiedUser.copy(
-            lastDonationBannerDismissedMs = nowMs - (5 * dayMs)
+            lastDonationBannerDismissedMs = nowMs - (20 * dayMs)
         )
         assertFalse(
-            "Dismissing banner must silence it for 14 days",
+            "Dismissing banner must silence it for 45 days",
             EngagementPromptEngine.shouldShowHomeDonationBanner(dismissedRecently, nowMs)
+        )
+        assertFalse(
+            "Dismissing support card must silence post-op card for 30 days",
+            EngagementPromptEngine.shouldShowPostOperationSupportCard(dismissedRecently, nowMs)
         )
 
         val dismissedLongAgo = satisfiedUser.copy(
-            lastDonationBannerDismissedMs = nowMs - (15 * dayMs)
+            lastDonationBannerDismissedMs = nowMs - (46 * dayMs)
         )
         assertTrue(
-            "Banner may return after 14-day cooldown",
+            "Banner may return after 45-day cooldown",
             EngagementPromptEngine.shouldShowHomeDonationBanner(dismissedLongAgo, nowMs)
         )
 
@@ -106,15 +129,15 @@ class DonationAndEngagementEngineTest {
     }
 
     @Test
-    fun donationAutoPromptNeverShowsAtAppStartAndEnforcesAllGuards() {
+    fun donationAutoPromptNeverShowsAtAppStartAndEnforcesMinimalGuardrails() {
         val milestoneUser = EngagementTelemetryState(
-            firstInstallTimestampMs = nowMs - (5 * dayMs),
-            sessionCount = 6,
-            distinctActiveDays = 4,
-            positiveScore = 30,
-            decksForged = 4,
-            studySessionsCompleted = 4,
-            matchBlitzGamesCompleted = 2, // 10 total core ops -> Milestone 10!
+            firstInstallTimestampMs = nowMs - (20 * dayMs),
+            sessionCount = 12,
+            distinctActiveDays = 10,
+            positiveScore = 50,
+            decksForged = 8,
+            studySessionsCompleted = 8,
+            matchBlitzGamesCompleted = 4, // 20 total core ops -> Milestone 20!
             rateCompleted = true,
             shareOptedOut = true
         )
@@ -124,30 +147,18 @@ class DonationAndEngagementEngineTest {
             EngagementPromptEngine.evaluateBestPopup(
                 state = milestoneUser,
                 moment = PopupTriggerMoment.APP_START,
-                sessionAgeMs = 120_000L,
+                sessionAgeMs = 300_000L,
                 promptShownThisSession = false,
                 currentVersionCode = 1,
                 nowMs = nowMs
             )
         )
 
-        // NEVER within first 45s
+        // NEVER within first 3 minutes (180s)
         assertNull(
             EngagementPromptEngine.evaluateBestPopup(
                 state = milestoneUser,
                 moment = PopupTriggerMoment.STUDY_COMPLETED,
-                sessionAgeMs = 10_000L,
-                promptShownThisSession = false,
-                currentVersionCode = 1,
-                nowMs = nowMs
-            )
-        )
-
-        // NEVER within 24h of an error
-        assertNull(
-            EngagementPromptEngine.evaluateBestPopup(
-                state = milestoneUser.copy(lastErrorTimestampMs = nowMs - (2 * 60 * 60 * 1000L)),
-                moment = PopupTriggerMoment.STUDY_COMPLETED,
                 sessionAgeMs = 120_000L,
                 promptShownThisSession = false,
                 currentVersionCode = 1,
@@ -155,29 +166,68 @@ class DonationAndEngagementEngineTest {
             )
         )
 
-        // Fires cleanly at Milestone 10 after positive study victory
+        // NEVER within 72h of an error
+        assertNull(
+            EngagementPromptEngine.evaluateBestPopup(
+                state = milestoneUser.copy(lastErrorTimestampMs = nowMs - (48L * 60L * 60L * 1000L)),
+                moment = PopupTriggerMoment.STUDY_COMPLETED,
+                sessionAgeMs = 300_000L,
+                promptShownThisSession = false,
+                currentVersionCode = 1,
+                nowMs = nowMs
+            )
+        )
+
+        // NEVER within 21-day global cooldown after any prior popup
+        assertNull(
+            EngagementPromptEngine.evaluateBestPopup(
+                state = milestoneUser.copy(lastAnyPopupShownMs = nowMs - (14 * dayMs)),
+                moment = PopupTriggerMoment.STUDY_COMPLETED,
+                sessionAgeMs = 300_000L,
+                promptShownThisSession = false,
+                currentVersionCode = 1,
+                nowMs = nowMs
+            )
+        )
+
+        // NEVER without an uncelebrated milestone (e.g. 19 core ops < 20)
+        assertNull(
+            EngagementPromptEngine.evaluateBestPopup(
+                state = milestoneUser.copy(matchBlitzGamesCompleted = 3),
+                moment = PopupTriggerMoment.STUDY_COMPLETED,
+                sessionAgeMs = 300_000L,
+                promptShownThisSession = false,
+                currentVersionCode = 1,
+                nowMs = nowMs
+            )
+        )
+
+        // Fires cleanly at Milestone 20 after positive study victory
         val suggestion = EngagementPromptEngine.evaluateBestPopup(
             state = milestoneUser,
             moment = PopupTriggerMoment.STUDY_COMPLETED,
-            sessionAgeMs = 120_000L,
+            sessionAgeMs = 300_000L,
             promptShownThisSession = false,
             currentVersionCode = 1,
             nowMs = nowMs
         )
         assertNotNull(suggestion)
         assertEquals(AutoPopupType.DONATE_SUPPORT, suggestion!!.type)
-        assertEquals(10, suggestion.milestoneCount)
+        assertEquals(20, suggestion.milestoneCount)
 
-        // 30-day cooldown respected after showing once
+        // 60-day cooldown respected after showing once
         assertNull(
             EngagementPromptEngine.evaluateBestPopup(
                 state = milestoneUser.copy(
+                    decksForged = 30,
+                    studySessionsCompleted = 20, // 50+ ops -> milestone 50 reached
+                    lastCelebratedMilestone = 20,
                     donationPromptCount = 1,
-                    lastDonationPromptMs = nowMs - (15 * dayMs),
-                    lastAnyPopupShownMs = nowMs - (15 * dayMs)
+                    lastDonationPromptMs = nowMs - (45 * dayMs),
+                    lastAnyPopupShownMs = nowMs - (45 * dayMs)
                 ),
                 moment = PopupTriggerMoment.STUDY_COMPLETED,
-                sessionAgeMs = 120_000L,
+                sessionAgeMs = 300_000L,
                 promptShownThisSession = false,
                 currentVersionCode = 1,
                 nowMs = nowMs
@@ -189,7 +239,54 @@ class DonationAndEngagementEngineTest {
             EngagementPromptEngine.evaluateBestPopup(
                 state = milestoneUser.copy(isActiveSupporter = true),
                 moment = PopupTriggerMoment.STUDY_COMPLETED,
-                sessionAgeMs = 120_000L,
+                sessionAgeMs = 300_000L,
+                promptShownThisSession = false,
+                currentVersionCode = 1,
+                nowMs = nowMs
+            )
+        )
+    }
+
+    @Test
+    fun rateAndSharePromptsEnforceMinimalInstallAgeAndLifetimeCaps() {
+        val earlyUser = EngagementTelemetryState(
+            firstInstallTimestampMs = nowMs - (3 * dayMs),
+            sessionCount = 12,
+            distinctActiveDays = 3,
+            positiveScore = 40,
+            decksForged = 4,
+            studySessionsCompleted = 6
+        )
+        // Too early (<7 days) -> neither Rate nor Share may appear
+        assertNull(
+            EngagementPromptEngine.evaluateBestPopup(
+                state = earlyUser,
+                moment = PopupTriggerMoment.DECK_FORGED,
+                sessionAgeMs = 300_000L,
+                promptShownThisSession = false,
+                currentVersionCode = 1,
+                nowMs = nowMs
+            )
+        )
+
+        // Share prompt capped at max 1 lifetime prompt
+        val retainedUser = EngagementTelemetryState(
+            firstInstallTimestampMs = nowMs - (30 * dayMs),
+            sessionCount = 12,
+            distinctActiveDays = 10,
+            positiveScore = 45,
+            decksForged = 4,
+            studySessionsCompleted = 6,
+            rateCompleted = true,
+            sharePromptCount = 1,
+            lastSharePromptMs = nowMs - (90 * dayMs)
+        )
+        assertNull(
+            "Share prompt must never fire more than once in lifetime",
+            EngagementPromptEngine.evaluateBestPopup(
+                state = retainedUser,
+                moment = PopupTriggerMoment.STUDY_COMPLETED,
+                sessionAgeMs = 300_000L,
                 promptShownThisSession = false,
                 currentVersionCode = 1,
                 nowMs = nowMs

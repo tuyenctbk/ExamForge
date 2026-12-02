@@ -30,6 +30,9 @@ interface DeckDao {
 
     @Query("DELETE FROM decks WHERE userId = :userId")
     suspend fun deleteAllDecksForUser(userId: String)
+
+    @Query("UPDATE decks SET userId = :targetUserId WHERE userId = :sourceUserId")
+    suspend fun migrateUserDecks(sourceUserId: String, targetUserId: String): Int
 }
 
 @Dao
@@ -121,4 +124,7 @@ interface FlashcardDao {
 
     @Query("DELETE FROM flashcards WHERE userId = :userId AND pendingSync = 0")
     suspend fun deleteAllSyncedCardsForUser(userId: String)
+
+    @Query("UPDATE flashcards SET userId = :targetUserId, pendingSync = 1 WHERE userId = :sourceUserId")
+    suspend fun migrateUserCards(sourceUserId: String, targetUserId: String): Int
 }

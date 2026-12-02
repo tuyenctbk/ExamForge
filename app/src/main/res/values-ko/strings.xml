@@ -171,7 +171,7 @@
     <string name="settings_telemetry_toggle_show">이벤트 로그 보기 (%1$d)</string>
     <string name="settings_telemetry_toggle_hide">이벤트 로그 숨기기</string>
     <string name="settings_telemetry_summary">세션: %1$d · 활동일: %2$d · 참여 점수: %3$d</string>
-    <string name="settings_telemetry_guardrails">팝업 규칙: 앱 시작 시 미표시 · 세션당 최대 1회 · 72시간 간격 · 오류 후 24시간 보류</string>
+    <string name="settings_telemetry_guardrails">팝업 규칙: 앱 시작 시 미표시 · 세션당 최대 1회 · 21일 간격 · 오류 후 72시간 보류</string>
     <string name="settings_update_up_to_date">최신 버전(%1$s)을 사용 중입니다.</string>
     <string name="privacy_policy_title">ExamForge 개인정보처리방침</string>
     <string name="common_close">닫기</string>
