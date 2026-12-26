@@ -36,7 +36,9 @@ fun getConfiguredFirestore(context: Context): FirebaseFirestore? {
         val databaseId = runCatching { context.getString(R.string.firestore_database_id) }
             .getOrDefault("")
             .trim()
-        if (databaseId.isBlank() || databaseId.equals("(default)", ignoreCase = true)) {
+        if (databaseId.isBlank()) {
+            null
+        } else if (databaseId.equals("(default)", ignoreCase = true)) {
             FirebaseFirestore.getInstance()
         } else {
             FirebaseFirestore.getInstance(databaseId)
