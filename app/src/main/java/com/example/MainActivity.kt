@@ -1,5 +1,9 @@
 package com.example
 
+import androidx.activity.result.contract.ActivityResultContracts
+import com.example.update.InAppUpdateController
+import com.example.update.InAppUpdateHost
+
 import android.app.Activity
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -118,9 +122,21 @@ import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
+    private lateinit var inAppUpdateController: InAppUpdateController
+
+    private val inAppUpdateLauncher = registerForActivityResult(
+        ActivityResultContracts.StartIntentSenderForResult()
+    ) { result ->
+        inAppUpdateController.handleActivityResult(result.resultCode)
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        inAppUpdateController = InAppUpdateController(this).also {
+            it.attach(inAppUpdateLauncher)
+        }
+        inAppUpdateController.checkForUpdates(manual = false, autoLaunchFlow = true)
         // STEP 1: Configure Firebase App Check safely before UI, ViewModels, or Firebase calls
         configureAppCheck(this, intent)
 
@@ -128,6 +144,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
 
         setContent {
+            InAppUpdateHost(controller = inAppUpdateController) {
+
             val prefsRepo = remember { PreferencesRepository(applicationContext) }
             val themeMode by prefsRepo.themeMode.collectAsStateWithLifecycle(initialValue = ThemeMode.DARK)
             val oralAutoSpeak by prefsRepo.oralAutoSpeak.collectAsStateWithLifecycle(initialValue = true)
@@ -140,7 +158,29 @@ class MainActivity : ComponentActivity() {
                     oralAutoSpeak = oralAutoSpeak
                 )
             }
+        
+            }
         }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onStart()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.resumeStalledUpdateIfNeeded()
+    }
+
+    override fun onStop() {
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onStop()
+        super.onStop()
+    }
+
+    override fun onDestroy() {
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onDestroy()
+        super.onDestroy()
     }
 }
 

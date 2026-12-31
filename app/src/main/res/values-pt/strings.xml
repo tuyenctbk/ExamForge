@@ -636,4 +636,16 @@
     <string name="event_support_banner_dismissed">Banner de apoio dispensado</string>
     <string name="event_supporter_verified">Apoiador verificado</string>
     <string name="event_milestone_reached">Marco atingido</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Atualização disponível</string>
+    <string name="in_app_update_available_desc">Uma nova versão está pronta no Google Play.</string>
+    <string name="in_app_update_btn_update">Atualizar agora</string>
+    <string name="in_app_update_downloading">Baixando atualização…</string>
+    <string name="in_app_update_downloading_progress">Baixando atualização (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Atualização pronta para instalar</string>
+    <string name="in_app_update_ready_desc">Reinicie o aplicativo para concluir a atualização.</string>
+    <string name="in_app_update_btn_restart">Reiniciar</string>
+    <string name="in_app_update_btn_dismiss">Fechar</string>
+    <string name="in_app_update_installing">Instalando atualização…</string>
 </resources>

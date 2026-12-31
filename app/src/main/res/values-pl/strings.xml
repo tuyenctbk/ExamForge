@@ -647,4 +647,16 @@
     <string name="event_support_banner_dismissed">Ukryto baner wsparcia</string>
     <string name="event_supporter_verified">Zweryfikowano wspierającego</string>
     <string name="event_milestone_reached">Osiągnięto kamień milowy</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Dostępna aktualizacja</string>
+    <string name="in_app_update_available_desc">Nowsza wersja jest gotowa w Google Play.</string>
+    <string name="in_app_update_btn_update">Aktualizuj teraz</string>
+    <string name="in_app_update_downloading">Pobieranie aktualizacji…</string>
+    <string name="in_app_update_downloading_progress">Pobieranie aktualizacji (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Aktualizacja gotowa do instalacji</string>
+    <string name="in_app_update_ready_desc">Uruchom ponownie aplikację, aby ukończyć aktualizację.</string>
+    <string name="in_app_update_btn_restart">Uruchom ponownie</string>
+    <string name="in_app_update_btn_dismiss">Zamknij</string>
+    <string name="in_app_update_installing">Instalowanie aktualizacji…</string>
 </resources>

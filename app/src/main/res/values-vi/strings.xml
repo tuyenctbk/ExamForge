@@ -636,4 +636,16 @@
     <string name="event_support_banner_dismissed">Đóng biểu ngữ ủng hộ</string>
     <string name="event_supporter_verified">Xác minh người ủng hộ</string>
     <string name="event_milestone_reached">Đạt cột mốc</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Có bản cập nhật mới</string>
+    <string name="in_app_update_available_desc">Phiên bản mới hơn đã sẵn sàng trên Google Play.</string>
+    <string name="in_app_update_btn_update">Cập nhật ngay</string>
+    <string name="in_app_update_downloading">Đang tải bản cập nhật…</string>
+    <string name="in_app_update_downloading_progress">Đang tải bản cập nhật (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Bản cập nhật đã sẵn sàng cài đặt</string>
+    <string name="in_app_update_ready_desc">Khởi động lại ứng dụng để hoàn tất cập nhật.</string>
+    <string name="in_app_update_btn_restart">Khởi động lại</string>
+    <string name="in_app_update_btn_dismiss">Đóng</string>
+    <string name="in_app_update_installing">Đang cài đặt bản cập nhật…</string>
 </resources>
